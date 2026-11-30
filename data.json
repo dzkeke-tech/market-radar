@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-11-29 18:22 (北京时间)",
+  "updated_at": "2026-11-30 08:28 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,257 +9,12 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-11-29 18:22 (北京时间)",
-    "new_count": 2,
+    "at": "2026-11-30 08:28 (北京时间)",
+    "new_count": 0,
     "degraded": 0,
-    "input_missing": false
+    "input_missing": true
   },
   "items": [
-    {
-      "id": "a9c58d882725809e",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "A"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "国常会定调后A股大幅放量上涨，超3000只个股飘红，科技成长领涨",
-      "summary": "11月27日A股大幅放量反弹，超3000只个股上涨，成交明显放量，科技成长类板块领涨。国常会政策信号与融资保证金调整叠加，市场对流动性改善预期大幅升温。",
-      "why": "A股量价齐升确认政策拐点信号；对持有腾讯、阿里、美团等港股消费科技标的的投资者有外溢正面效应；若此次政策信号持续，隐含波动率可能在短期冲高后回落，有利于远月 sell put 策略。",
-      "source": "21世纪经济报道",
-      "verified": true,
-      "keywords": [
-        "A股",
-        "国常会",
-        "科技成长",
-        "融资",
-        "资本市场"
-      ],
-      "translated": false,
-      "url": "https://www.21jingji.com/article/20261129/herald/f86fae29454078aa8c4c06e5baa028f6.html",
-      "published_date": "2026-11-29",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "440a596a64e0f066",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "16:00",
-      "group": "个股",
-      "title": "Nvidia Blackwell Chips Found at China Data Center Tied to Alice Huang",
-      "summary": "Bloomberg reported Nov 27 that Blackwell hardware including a GB300 NVL72 rack appeared at a Shanghai data center linked to Megaspeed, a company tied to Alice Huang. This contradicts earlier statements that the racks were too large to smuggle. A congressional hearing on the matter is scheduled for December 3. Nvidia also separately halted server shipments to four Southeast Asian countries.",
-      "why": "出口合规风险再度曝光叠刀12月03日国会听证会，可能推高短期隐含波动率；若监管行动升级（如进一步出口限制），将压缩英伟达数据中心业务收入预期，对持有NVDA仓位的 covered call 和 sell put 策略均需重新评估行权价。延续报道：Bloomberg Nov 27首发，Senate将举行听证。",
-      "source": "Bloomberg",
-      "verified": false,
-      "keywords": [
-        "英伟达",
-        "Nvidia",
-        "Blackwell",
-        "NVDA",
-        "出口管制",
-        "AI芒片"
-      ],
-      "translated": false,
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-      "published_date": "2026-11-27",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "主源 bloomberg.com 不可机检且未提供 cross_ref",
-      "first_seen": "2026-11-29",
-      "is_new": true
-    },
-    {
-      "id": "f986812a07b1343c",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "19:00",
-      "group": "大盘头条",
-      "title": "美联储10月会议纪要：官员几乎一致支持进一步加息，两名官员提出12月加息50基点",
-      "summary": "纪要显示几乎所有官员认为在未来数月进一步加息是适当的。两名官员提出12月会议可考虑一次性加息50个基点。理事沃勒于11月18日公开表态明确支持12月加息。当前联邦基金利率目标区间维持3.75%—4%不变。",
-      "why": "12月FOMC成为年内最重要期权事件风险节点；鹰派信号强化利率维持高位预期，对科技成长股估值和sell put策略的隐含波动率定价均有直接影响。延续报道：纪要美东时间11月18日（北京时间11月19日）发布，市场反应持续消化中。",
-      "source": "第一财经",
-      "verified": true,
-      "keywords": [
-        "美联储",
-        "加息",
-        "货币政策",
-        "宏观"
-      ],
-      "translated": false,
-      "url": "https://www.yicai.com/news/103445805.html",
-      "published_date": "2026-11-19",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "id": "ef625298acf3f6e8",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "20:00",
-      "group": "大盘头条",
-      "title": "S&P 500 Correction: Five Forces Behind the Market Sell-Off",
-      "summary": "The S&P 500 and Dow Jones Industrial Average closed in correction territory (down more than 10% from their October highs) on Friday Nov 20. The Nasdaq Composite plunged 5.28% to 22,617.73, erasing all 2026 gains, in its largest one-week pullback since 2020. CNBC identifies five forces: AI capex doubts, Nvidia CEO crisis, Anthropic IPO overhang, Fed rate-hike re-pricing, and rising dollar pressure.",
-      "why": "美股全面进入回调区，AI赛道科技股首当其冲，VIX升至30创近8个月新高；持有英伟达、Intel等科技股及相关sell put期权的投资者需评估下行风险与保证金充足性。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "美股",
-        "纳指",
-        "标普500",
-        "市场回调",
-        "AI selloff",
-        "correction",
-        "VIX"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/11/20/sp-500-correction-market-sell-off.html",
-      "published_date": "2026-11-20",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "id": "b6b70931238e808d",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "18:00",
-      "group": "大盘头条",
-      "title": "Fed's Waller: Central Bank May Need to 'Shock People' With Half-Point Rate Hike",
-      "summary": "Federal Reserve Governor Christopher Waller said the Fed may need to surprise markets with an aggressive 50-basis-point rate increase at the December 8-9 meeting if inflation data remain sticky. He said if core CPI reads close to 0.3%, a 50bp hike should be on the table. CME FedWatch data show roughly 97% probability for at least a 25bp hike in December.",
-      "why": "沃勒放鹰震惊市场50bp信号令隐含波动率抬升；12月加息路径更激进的预期将进一步压制成长股估值，尤其对持有HK/US科技股sell put策略影响显著。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "美联储",
-        "加息",
-        "Fed",
-        "rate hike",
-        "Waller",
-        "通胀",
-        "macro"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html",
-      "published_date": "2026-11-18",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "id": "3f8ba9391dba9a4d",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "00:00",
-      "group": "大盘头条",
-      "title": "Gold Set for Worst Week Since March on Hawkish Fed, AI Selloff",
-      "summary": "Bloomberg reports gold heading for its worst week since March as the Federal Reserve's hawkish signals and AI-spending concerns triggered simultaneous selloffs in equities and precious metals. Tech stocks led the market decline, while the dollar hit a 19-month high.",
-      "why": "AI科技持仓及期权仓位承受双重压力：VIX升破31，隐含波动率大涨令sell put仓位Delta承压；美联储鹰派预期推升折现率，压制科技股估值。延续报道：截至11月20日市场继续下跌。",
-      "source": "Bloomberg",
-      "verified": true,
-      "keywords": [
-        "AI selloff",
-        "Nasdaq",
-        "gold",
-        "Federal Reserve",
-        "hawkish"
-      ],
-      "translated": false,
-      "url": "https://bloomberg.com/news/articles/2026-11-19/gold-set-for-worst-week-since-march-on-hawkish-fed-ai-selloff",
-      "published_date": "2026-11-19",
-      "still_developing": true,
-      "cross_ref": "https://www.cnbc.com/amp/2026/11/20/gold-federal-reserve-price-dollar-metals.html",
-      "_url_check": "主源 bloomberg.com 不可机检，cross_ref URLError",
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "id": "8cc8bd5b71640b6f",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "00:00",
-      "group": "大盘头条",
-      "title": "Gold slides toward worst week in eight months on hawkish Fed outlook",
-      "summary": "CNBC reports New York Federal Reserve President Williams signaled another rate hike is likely needed; CME FedWatch data cited in this article shows markets pricing a 92% probability of a 25bps December hike. The 10-year Treasury yield breached 5.14% and the dollar rose to a 19-month high.",
-      "why": "12月加息92%定价意味着利率路径较此前预期更鹰，对科技股估值（高贴现率）及sell put仓位（高波动率）构成阶段性压力。概率数字出处：CNBC原文引用CME FedWatch数据。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "Federal Reserve",
-        "rate hike",
-        "CME FedWatch",
-        "December hike",
-        "10-year yield"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/amp/2026/11/20/gold-federal-reserve-price-dollar-metals.html",
-      "published_date": "2026-11-20",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "id": "a3e434cd26d357c9",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "HK",
-        "A"
-      ],
-      "time": "15:00",
-      "group": "大盘头条",
-      "title": "恒生科技指数跌至2024年9月以来新低，较去年高点回撤约43%",
-      "summary": "新浪财经报道，恒生科技指数已跌至2024年9月以来新低，较2025年高点回撤约43%；同一时期A股银行股则连创新高，分析认为这更像避险资金抱团。",
-      "why": "港股科技仓位在全球AI降温背景下持续估值重估；若持有腾讯、阿里、美团等港股科技标的，需关注隐含波动率变化及sell put仓位的行权价支撑位。",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "恒生科技",
-        "港股",
-        "AI selloff",
-        "估值"
-      ],
-      "translated": false,
-      "url": "https://k.sina.cn/article_7857201856_1d45362c001908vpj4.html",
-      "published_date": "2026-11-21",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
     {
       "tier": 1,
       "lang": "en",
@@ -1519,6 +1274,67 @@
       "is_new": false
     },
     {
+      "id": "a9c58d882725809e",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "A"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "国常会定调后A股大幅放量上涨，超3000只个股飘红，科技成长领涨",
+      "summary": "11月27日A股大幅放量反弹，超3000只个股上涨，成交明显放量，科技成长类板块领涨。国常会政策信号与融资保证金调整叠加，市场对流动性改善预期大幅升温。",
+      "why": "A股量价齐升确认政策拐点信号；对持有腾讯、阿里、美团等港股消费科技标的的投资者有外溢正面效应；若此次政策信号持续，隐含波动率可能在短期冲高后回落，有利于远月 sell put 策略。",
+      "source": "21世纪经济报道",
+      "verified": true,
+      "keywords": [
+        "A股",
+        "国常会",
+        "科技成长",
+        "融资",
+        "资本市场"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261129/herald/f86fae29454078aa8c4c06e5baa028f6.html",
+      "published_date": "2026-11-29",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-11-29",
+      "is_new": false
+    },
+    {
+      "id": "440a596a64e0f066",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "16:00",
+      "group": "个股",
+      "title": "Nvidia Blackwell Chips Found at China Data Center Tied to Alice Huang",
+      "summary": "Bloomberg reported Nov 27 that Blackwell hardware including a GB300 NVL72 rack appeared at a Shanghai data center linked to Megaspeed, a company tied to Alice Huang. This contradicts earlier statements that the racks were too large to smuggle. A congressional hearing on the matter is scheduled for December 3. Nvidia also separately halted server shipments to four Southeast Asian countries.",
+      "why": "出口合规风险再度曝光叠刀12月03日国会听证会，可能推高短期隐含波动率；若监管行动升级（如进一步出口限制），将压缩英伟达数据中心业务收入预期，对持有NVDA仓位的 covered call 和 sell put 策略均需重新评估行权价。延续报道：Bloomberg Nov 27首发，Senate将举行听证。",
+      "source": "Bloomberg",
+      "verified": false,
+      "keywords": [
+        "英伟达",
+        "Nvidia",
+        "Blackwell",
+        "NVDA",
+        "出口管制",
+        "AI芒片"
+      ],
+      "translated": false,
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
+      "published_date": "2026-11-27",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "主源 bloomberg.com 不可机检且未提供 cross_ref",
+      "first_seen": "2026-11-29",
+      "is_new": false
+    },
+    {
       "id": "a83f2825b8c0cb9d",
       "tier": 1,
       "lang": "en",
@@ -1548,130 +1364,6 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-11-29",
-      "is_new": false
-    },
-    {
-      "id": "997da43c4e8d0ce8",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "20:00",
-      "group": "大盘头条",
-      "title": "Warsh Wants Fed to Talk Less, But Rate-Hike Signals Keep Coming",
-      "summary": "Fed Chair Kevin Warsh has advocated for curbing forward guidance, but regional Fed officials (Waller, Bullard) have been making increasingly explicit rate-hike remarks ahead of the December meeting. Warsh himself has remained deliberately vague on the rate path, while emphasizing the Fed will achieve price stability.",
-      "why": "美联储主席沃什主动收窄前瞻指引但难阻鹰派声音，市场不确定性上升；12月会议前波动率预计维持高位，对期权卖出策略（sell put）构成持续压力。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "美联储",
-        "Fed",
-        "Kevin Warsh",
-        "加息",
-        "forward guidance",
-        "macro",
-        "美股"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html",
-      "published_date": "2026-11-20",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "id": "20f0b9e972a59cdb",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "18:00",
-      "group": "个股",
-      "title": "Intel Signs First External Customer for Advanced 18A Chipmaking Process",
-      "summary": "Intel CEO Lip-Bu Tan announced at the TomorrowX Summit in Austin that Intel has signed its first outside customer for the 18A process node. The client identity was not disclosed; CTO Pushkar Ranade later said it signed for 18A-P, the improved variant in risk production since June. Intel also named Microsoft as its first publicly announced EMIB advanced packaging customer.",
-      "why": "Intel 18A外部客户突破是代工转型里程碑，有助修复市场对INTC晶圆代工前景的信心；Intel在此次美股大盘回调中因此消息一度逆市上涨，值得持续关注。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "Intel",
-        "英特尔",
-        "18A",
-        "代工",
-        "foundry",
-        "INTC",
-        "半导体"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/11/18/intel-first-18a-foundry-customer.html",
-      "published_date": "2026-11-18",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "id": "f4df30dfa79a9c40",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "00:00",
-      "group": "大盘头条",
-      "title": "Gold drops to 14-month low as dollar, yields rise on hawkish Fed rhetoric",
-      "summary": "Spot gold fell to its lowest level since September 2025, hitting a 14-month low as the stronger dollar and rising Treasury yields increased the opportunity cost of holding the non-yielding metal.",
-      "why": "延续报道：金价至11月20日仍继续下跌。老铺黄金（6181.HK）库存不做套保，金价下行直接压缩毛利；如持有贵金属相关仓位，需评估此轮下跌深度。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "gold price",
-        "14-month low",
-        "Federal Reserve",
-        "老铺黄金",
-        "dollar"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/11/18/gold-slides-to-over-one-year-low-on-firm-dollar-us-rate-outlook.html",
-      "published_date": "2026-11-18",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-22",
-      "is_new": false
-    },
-    {
-      "id": "d297f53e14557292",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "01:00",
-      "group": "大盘头条",
-      "title": "特朗普再批美联储利率过高，两年期美债站上4.8%、美元连续第四周收涨",
-      "summary": "新浪财经报道，特朗普于11月20日再度批评美联储称当前利率水平过高；同期两年期美债收益率站上4.8%，10年期一度突破5.14%，美元连续第四周收涨，金价同期大幅下跌。",
-      "why": "政治与货币政策双重不确定性对风险资产构成压力；高收益率环境对估值偏高的科技股估值有压制，同时债市波动影响期权定价基准利率。",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "Trump",
-        "Federal Reserve",
-        "Treasury yield",
-        "美元",
-        "加息"
-      ],
-      "translated": false,
-      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908vrcm.html",
-      "published_date": "2026-11-22",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-22",
       "is_new": false
     },
     {
