@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-11-30 18:19 (北京时间)",
+  "updated_at": "2026-12-01 08:13 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,318 +9,195 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-11-30 18:19 (北京时间)",
-    "new_count": 4,
+    "at": "2026-12-01 08:13 (北京时间)",
+    "new_count": 6,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "0e25b49bd85bdd92",
+      "id": "dc2ee63d6156510e",
       "tier": 1,
-      "lang": "zh",
+      "lang": "en",
       "markets": [
-        "A"
+        "US"
       ],
       "time": "09:00",
       "group": "大盘头条",
-      "title": "国务院常务会议重磅定调资本市场：加力发挥国家队、推动分红回购、完善中长期资金入市机制",
-      "summary": "国务院常务会议（11月27日）提出要持续完善资本市场稳市机制，优化央行类平准基金功能，完善保险、企业年金、社保基金等中长期资金入市支持政策，推动上市公司加大分红回购力度，并鼓励发行更多浮动费率基金及多资产指数基金。",
-      "why": "政策信号明确：稳市底线与机制化结合，配合今日融资保证金新规落地，双重利好A股情绪；上市公司增加分红回购方向与持仓策略高度契合。",
-      "source": "21财经",
-      "verified": true,
-      "keywords": [
-        "国务院",
-        "资本市场",
-        "增量政策",
-        "回购",
-        "分红",
-        "宏观"
-      ],
-      "translated": false,
-      "url": "https://www.21jingji.com/article/20261130/herald/696b6b25154bd13e6f53fd473e7e8cb4.html",
-      "published_date": "2026-11-30",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-30",
-      "is_new": true
-    },
-    {
-      "id": "9cb4ea03c5d593c1",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "22:00",
-      "group": "大盘头条",
-      "title": "美联储12月加息概率接近80%：10月PCE通胀升至3.8%，主席沃什未给前瞻指引",
-      "summary": "美国10月PCE通胀同比升至3.8%、核心PCE同比升至3.3%，高于市场预期。美联储当前利率目标区间为3.75%至4.00%，市场目前定价12月会议加息25基点概率约为80%。美联储主席沃什（Kevin Warsh）未给出12月路线图，强调依赖数据。12月9日议息会议为下一关键节点。",
-      "why": "加息预期升温将抑制科技成长股估值，同时冲击利率敏感资产；短期sell put策略需留意12月9日议息会议前后的波动率变化。",
-      "source": "财联社",
-      "verified": true,
-      "keywords": [
-        "美联储",
-        "加息",
-        "PCE",
-        "通胀",
-        "macro"
-      ],
-      "translated": false,
-      "url": "https://www.cls.cn/detail/2520107",
-      "published_date": "2026-11-25",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-30",
-      "is_new": true
-    },
-    {
-      "id": "ecc9b159cc5c67cd",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "05:00",
-      "group": "大盘头条",
-      "title": "Memory Stocks Surge: SanDisk +16%, Micron +7.6%, SK Hynix Up; AI Could Consume 32% of DRAM Capacity in 2027",
-      "summary": "SanDisk surged 16% and Micron rose 7.6% on Nov 27 as memory stocks rebounded. Overnight on Nov 30, Micron, SanDisk and SK Hynix extended gains after KB Securities estimated AI memory could account for 32% of the three largest DRAM makers' wafer capacity in 2027, up from 22% in 2026.",
-      "why": "延续报道：SK海力士(7709.HK)、美光(MU)、闪迪(SNDK)均在标的持仓或关注范围；AI memory需求预期提升可影响HBM/DRAM相关估值，对期权含义亦值得关注。",
-      "source": "富途牛牛",
-      "verified": true,
-      "keywords": [
-        "SanDisk",
-        "Micron",
-        "SK Hynix",
-        "HBM",
-        "DRAM",
-        "AI芯片",
-        "存储芯片"
-      ],
-      "translated": false,
-      "url": "https://news.futunn.com/en/post/1005873900/top-20-by-trading-volume-sandisk-surges-16-micron-rises",
-      "published_date": "2026-11-27",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-30",
-      "is_new": true
-    },
-    {
-      "id": "9999d3163444faa4",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "15:00",
-      "group": "大盘头条",
-      "title": "国际金价亚市重返3700美元关口，触及3703美元",
-      "summary": "国际现货金价于2026年11月30日亚洲早盘一度触及3703.09美元/盎司，重返3700美元整数关口；此前11月下旬金价曾大幅下跌，最低触及约3426美元附近创约15个月新低后反弹。",
-      "why": "金价反弹对老铺黄金(06181.HK)构成阶段性支撑；但年内该股累计跌幅近56%，机构目标价普遍下调，行权价设置需审慎评估。",
-      "source": "新浪财经贵金属",
-      "verified": false,
-      "keywords": [
-        "金价",
-        "黄金",
-        "老铺黄金",
-        "6181.HK",
-        "宏观"
-      ],
-      "translated": false,
-      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wdqo.html",
-      "published_date": "2026-11-30",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-30",
-      "is_new": true
-    },
-    {
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "16:00",
-      "group": "大盘头条",
-      "title": "Anthropic's record IPO collides with tech's worst week on Wall Street since 2020",
-      "summary": "美股遭遇两年半以来最长连跌——标普500/道指连跌6个交易日，从高点回调逾10%进入技术性熊市。道指单日暴跌超1100点，纳斯达克周跌幅为2020年以来最大。Anthropic创纪录IPO未能提振市场，AI板块抛售持续，投资者对AI回报能力和巨额借贷的疑虑积压。",
-      "why": "美股处于技术性回调区间，AI/科技板块承压，隐含波动率持续高企；期权卖方需警惕Gamma风险及delta风险放大效应，建议暂缓新开sell put仓位，等待市场企稳信号。",
+      "title": "Jensen Huang faces Congress this week: closed-door briefing Dec 1, public Senate hearing Dec 3 on chip export controls to China",
+      "summary": "Nvidia CEO Jensen Huang is scheduled for a closed-door transcribed briefing Dec 1 before the House Foreign Affairs, House Intelligence and House Select Committee on the CCP, followed by a public Senate Banking Committee hearing Dec 3. The hearing covers alleged chip diversions to China and U.S. export control compliance. Nvidia stock is down over 35% from its October peak; Melius Research cut target to $185.",
+      "why": "英伟达核心事件：CEO黄仁勋今日接受国会闭门听证，涉嫌芯片出口违规与国家安全合规，12/3还有参议院公开听证。事件对NVDA隐含波动率有直接推升，若出口管制收紧将影响后续营收预期；与AI芯片禁令挂钩，对SK海力士HBM出口亦有间接影响。",
       "source": "CNBC",
       "verified": true,
       "keywords": [
-        "美股",
-        "技术性回调",
-        "AI",
-        "市场波动",
-        "纳斯达克",
-        "道指"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html",
-      "published_date": "2026-11-21",
-      "still_developing": false,
-      "cross_ref": "",
-      "id": "0382cab26d50b7e7",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-23",
-      "is_new": false
-    },
-    {
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "18:00",
-      "group": "大盘头条",
-      "title": "Wall Street Regulator Probing Nvidia's Accounting, Reuters Says",
-      "summary": "路透社11月20日报道，美国证交会（SEC）对英伟达展开会计核查，重点审查收入确认及与主要客户相关的财务处理；英伟达发言人未予置评，SEC拒绝确认。消息公布后英伟达股价单日下跌约14%至$125.5，单周重挫23%，创2008年10月以来最大单周跌幅。",
-      "why": "延续报道（发布于11月20日）：SEC调查于11月20日曝光，调查仍在进行中。英伟达是核心持仓，SEC调查叠加CEO辞职不确定性极大；高管危机期间隐含波动率居高，不建议裸写深度价外put，待局势明朗后再评估covered call策略。",
-      "source": "Bloomberg",
-      "verified": false,
-      "keywords": [
         "英伟达",
         "Nvidia",
-        "SEC",
-        "会计调查",
-        "NVDA"
+        "NVDA",
+        "黄仁勋",
+        "国会听证",
+        "出口管制",
+        "AI芯片"
       ],
       "translated": false,
-      "url": "https://www.bloomberg.com/news/articles/2026-11-20/wall-street-regulator-probing-nvidia-s-accounting-reuters-says",
-      "published_date": "2026-11-20",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+      "published_date": "2026-11-30",
       "still_developing": true,
       "cross_ref": "",
-      "id": "b11c595d9f04d9c4",
-      "_url_check": "主源 bloomberg.com 不可机检且未提供 cross_ref",
-      "first_seen": "2026-11-23",
-      "is_new": false
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-01",
+      "is_new": true
     },
     {
-      "id": "ea8c2d1ff716b396",
-      "tier": 1,
+      "id": "4764c956be954000",
+      "tier": 2,
       "lang": "zh",
       "markets": [
         "A",
         "HK"
       ],
-      "time": "09:00",
+      "time": "09:30",
       "group": "大盘头条",
-      "title": "中国三大交易所下调融资保证金比例至80%，11月30日起实施",
-      "summary": "经证监会批准，沪深北三大交易所宣布将融资保证金比例下限从100%下调至80%，自11月30日起实施，可释放估算逾4000亿元增量资金，并同步推出降费和做市举措。存量约2.2万亿元融资合约可据此释放约3000亿元。",
-      "why": "A股直接受益：融资杠杆从1倍提升至1.25倍，科技与消费板块的资金承接能力增强。逢全球AI股动荡，政策底意图明显，对持仓个股的 sell put 有心理支撑。需注意杠杆提升也可能加剧下跌时的抛售。",
-      "source": "澎湃新闻",
+      "title": "中国11月制造业PMI升至49.4%，微升0.1个百分点，高技术制造业连续22个月扩张",
+      "summary": "国家统计局12月1日公布，11月制造业PMI为49.4%，比上月提升0.1个百分点，仍在荣枯线以下但景气度改善。高技术制造业保持连续扩张，分析师认为政策效应持续显现，但年末外需或转弱。机构预计12月在国补政策支撑下有望继续回升。",
+      "why": "制造业PMI连续回升是宏观企稳信号，对消费/科技赛道持仓及港股/A股估值修复逻辑提供支撑；但仍在荣枯线下方，12月外需走弱是潜在风险，需关注后续政策发力力度。",
+      "source": "21世纪经济报道",
       "verified": true,
       "keywords": [
-        "A股",
-        "融资保证金",
-        "稳市场",
-        "证监会",
-        "三大交易所"
+        "PMI",
+        "中国制造业",
+        "宏观",
+        "政策",
+        "经济"
       ],
       "translated": false,
-      "url": "https://www.thepaper.cn/newsDetail_forward_34534889",
-      "published_date": "2026-11-22",
+      "url": "https://www.21jingji.com/article/20261201/06a3bcb623d839a984b95fb569d55277.html",
+      "published_date": "2026-12-01",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-23",
-      "is_new": false
+      "first_seen": "2026-12-01",
+      "is_new": true
     },
     {
-      "id": "3d8a82846cd67de9",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "10:30",
-      "group": "大盘头条",
-      "title": "港股AI概念股周一全线走弱，MINIMAX-W跌7%、智谱跌6.65%，恒生科技承压",
-      "summary": "受美国AI泡沫担忧情绪蔓延影响，港股AI概念股周一开盘集体走低：MINIMAX-W跌7.03%，智谱跌6.65%，兆易创新跌5.47%。上周恒生科技指数已累计下跌约8%，恒生指数跌约5%。",
-      "why": "港股AI概念全线承压，持仓的腾讯、美团等科技标的估值受压，隐含波动率可能继续走高；高波动率既是 sell put 收取权利金的机会，也需防范快速跌穿行权价的尾险。",
-      "source": "东方财富",
-      "verified": false,
-      "keywords": [
-        "港股",
-        "AI概念股",
-        "恒生科技",
-        "人工智能"
-      ],
-      "translated": false,
-      "url": "https://finance.eastmoney.com/a/202611233937134192.html",
-      "published_date": "2026-11-23",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-23",
-      "is_new": false
-    },
-    {
-      "id": "a0de41f903317665",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "11:00",
-      "group": "大盘头条",
-      "title": "AI泡沫担忧发酵：纳指上周大跌5.28%，科技板块四周蒸发逾4万亿美元",
-      "summary": "美国科技股上周五（11月20日）遭遇剧烈抛售：纳指跌5.28%、标普500跌3.7%，主因是AI基础设施投资回报存疑叠加美联储加息预期升温。纳指从10月高点已回落约19.8%，逼近技术熊市。周一美股期货反弹约2%-2.4%。",
-      "why": "全球AI估值重置直接压制持仓的科技标的（英伟达、谷歌、腾讯等），高波动率期间 sell put 需谨慎评估行权价设置。周一期货反弹需密切观察能否转化为实盘收复。",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "AI泡沫",
-        "纳指",
-        "科技股",
-        "美股大跌",
-        "英伟达"
-      ],
-      "translated": false,
-      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908vx80.html",
-      "published_date": "2026-11-23",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-23",
-      "is_new": false
-    },
-    {
-      "id": "b6c3c066837b5d84",
-      "tier": 1,
+      "id": "84f12d651eb985be",
+      "tier": 2,
       "lang": "en",
       "markets": [
-        "HK",
         "US"
       ],
-      "time": "07:00",
-      "group": "大盘头条",
-      "title": "Asia Braces for More Volatility After US Selloff: Markets Wrap",
-      "summary": "With Wall Street posting its worst week since March 2020, Asian markets opened Monday Nov 23 on the defensive. Japan closed for Labor Thanksgiving holiday. Australia's ASX futures signaled a lower open, heading for a seventh straight losing session. Hong Kong and China tech stocks expected to extend losses as AI trade sentiment deteriorates and global risk appetite remains under pressure.",
-      "why": "港股周一开盘承压，AI科技股（腾讯、阿里、美团等）将跟随美股调整。需评估当日市场走势是否触发进一步下行风险，以及是否需要调整期权策略（如平仓或调整行权价）。",
-      "source": "Bloomberg",
-      "verified": false,
+      "time": "09:30",
+      "group": "个股",
+      "title": "Sanford C. Bernstein initiates Palantir with Outperform and $274 target; PLTR fell 2.2% to $168.39 on Nov 30 as S&P 500 rose",
+      "summary": "Sanford C. Bernstein initiated coverage of Palantir Technologies (PLTR) with Outperform and $274 price target. Despite the initiation, PLTR fell 2.2% on Nov 30 to $168.39, its largest daily decline since Nov 20, while the S&P 500 rose 0.65%. Q3 2026: revenue $2.31 billion (+96% YoY), EPS $0.44 (beat $0.41 consensus); 2026 guidance raised to $8.53 billion. Earlier, Palantir won a ~$300 million 5-year Poland defense contract.",
+      "why": "Bernstein高目标价$274（较当前溢价约63%）提升中长期看多情绪；但短期股价弱于大盘，可能为sell put入场提供时机。波兰3亿美元国防合同延续政府AI合同拿单势头，业绩与指引均超预期，基本面支撑依然稳固。",
+      "source": "MarketBeat",
+      "verified": true,
       "keywords": [
-        "Asia",
-        "Hong Kong",
-        "stock market",
-        "volatility",
-        "AI selloff"
+        "Palantir",
+        "PLTR",
+        "Bernstein",
+        "目标价",
+        "国防合同"
       ],
       "translated": false,
-      "url": "https://bloomberg.com/news/articles/2026-11-22/asia-braces-for-more-volatility-after-us-selloff-markets-wrap",
-      "published_date": "2026-11-22",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-sanford-c-bernstein-begins-coverage-on-palantir-technologies-nasdaq-pltr-2026-11-30/",
+      "published_date": "2026-11-30",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-01",
+      "is_new": true
+    },
+    {
+      "id": "351cdf45821fcbd1",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "09:00",
+      "group": "个股",
+      "title": "GOOGL securities class action: Dec 1 lead plaintiff deadline over alleged Gemini 3.5 Pro development misrepresentations; stock fell ~4.4% on July 16 disclosure",
+      "summary": "Alphabet faces a securities fraud class action (N.D. Cal.) alleging it misrepresented Gemini 3.5 Pro's development status. After Bloomberg reported on July 16, 2026, that the flagship model was 'months behind schedule,' Alphabet shares fell approximately 4.4%. Class period: May 19–October 28, 2026. Today (Dec 1) is the lead plaintiff deadline, marking formal advancement of the case.",
+      "why": "今日（12/1）是首席原告申请截止日，诉讼进入实质推进阶段；若Gemini 3.5 Pro延迟获法庭认定为重大失实陈述，可能触发较大规模和解赔偿，对GOOGL估值形成不确定性。持有GOOGL仓位需关注诉讼进展；另，同日Alphabet股价因AI股反弹大涨7%+，与诉讼构成对冲（新闻对比鲜明）。",
+      "source": "GlobeNewswire",
+      "verified": true,
+      "keywords": [
+        "谷歌",
+        "Alphabet",
+        "GOOGL",
+        "Gemini",
+        "证券诉讼",
+        "集体诉讼"
+      ],
+      "translated": false,
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412133/3080/en/googl-goog-shareholder-alert-december-1-2026-lead-plaintiff-deadline-in-alphabet-inc-securities-class-action-contact-levi-korsinsky.html",
+      "published_date": "2026-11-30",
       "still_developing": true,
-      "cross_ref": "https://seekingalpha.com/news/4675333-nasdaq-plummets-more-than--5-and-the-sp-500-ends-in-correction-territory",
-      "_url_check": "主源 bloomberg.com 不可机检，cross_ref URLError",
-      "first_seen": "2026-11-23",
-      "is_new": false
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-01",
+      "is_new": true
+    },
+    {
+      "id": "8e39cdd4551c3210",
+      "tier": 3,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "06:30",
+      "group": "大盘头条",
+      "title": "港股夜期12月收报22669点，低水约233点；ADR整体下跌逾1%，恒生指数今日（12/1）预计承压低开",
+      "summary": "12月1日凌晨，恒指12月夜期收报22,669点，较11/30港股收盘22,902点低水约233点（跌约0.9%）。香港ADR综合下跌约1.1%，报22,648点。提示恒生指数今日开盘将承压，与11/30在港股涨0.92%后的夜间走势逆转。",
+      "why": "港股今日开盘预判：夜期低水信号叠加美联储加息预期升温（12/9议息），港股短期存在下行压力；持有港股仓位（腾讯、美团等）需留意盘中波动，或提供sell put入场机会。",
+      "source": "智通财经",
+      "verified": true,
+      "keywords": [
+        "港股",
+        "恒生指数",
+        "夜期",
+        "低水"
+      ],
+      "translated": false,
+      "url": "https://cn.investing.com/news/stock-market-news/article-3692331",
+      "published_date": "2026-12-01",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-01",
+      "is_new": true
+    },
+    {
+      "id": "e6c4a113ebd13283",
+      "tier": 3,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "09:30",
+      "group": "个股",
+      "title": "Jefferies initiates Circle (CRCL) with Hold/$54 target; USDC circulation flat YoY, supply fell ~7% QTD, distribution costs >60% of reserve income",
+      "summary": "Jefferies initiated Circle Internet Group (CRCL) with Hold rating and $54 price target, citing rising stablecoin competition and execution risks from distribution costs consuming >60% of reserve income. Q3 2026 highlights: USDC on-chain volume +49% YoY to $13.9 trillion, but quarter-end circulation nearly flat YoY at $73.9 billion and supply fell ~7% QTD. Circle also acquired Singapore-based Tazapay for $400 million and plans to expand USDC into ~40 emerging markets.",
+      "why": "Circle(CRCL)的稳定币赛道竞争格局加剧（Tether、Binance USDC推广等）；Jefferies持有/$54目标价提示上行空间受限。USDC供应量季度环比降7%是重要风险信号；若此趋势持续，可能触发市场对GENIUS Act落地后竞争格局重估。",
+      "source": "ProactiveInvestors",
+      "verified": true,
+      "keywords": [
+        "Circle",
+        "CRCL",
+        "USDC",
+        "稳定币",
+        "stablecoin",
+        "Jefferies"
+      ],
+      "translated": false,
+      "url": "https://www.proactiveinvestors.com/companies/news/1102679/circle-given-hold-rating-by-jefferies-as-stablecoin-competition-raises-execution-risks-1102679.html",
+      "published_date": "2026-11-30",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-01",
+      "is_new": true
     },
     {
       "id": "ed8d9d8cb9eaf55b",
@@ -1491,6 +1368,67 @@
       "is_new": false
     },
     {
+      "id": "0e25b49bd85bdd92",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "A"
+      ],
+      "time": "09:00",
+      "group": "大盘头条",
+      "title": "国务院常务会议重磅定调资本市场：加力发挥国家队、推动分红回购、完善中长期资金入市机制",
+      "summary": "国务院常务会议（11月27日）提出要持续完善资本市场稳市机制，优化央行类平准基金功能，完善保险、企业年金、社保基金等中长期资金入市支持政策，推动上市公司加大分红回购力度，并鼓励发行更多浮动费率基金及多资产指数基金。",
+      "why": "政策信号明确：稳市底线与机制化结合，配合今日融资保证金新规落地，双重利好A股情绪；上市公司增加分红回购方向与持仓策略高度契合。",
+      "source": "21财经",
+      "verified": true,
+      "keywords": [
+        "国务院",
+        "资本市场",
+        "增量政策",
+        "回购",
+        "分红",
+        "宏观"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261130/herald/696b6b25154bd13e6f53fd473e7e8cb4.html",
+      "published_date": "2026-11-30",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-11-30",
+      "is_new": false
+    },
+    {
+      "id": "9cb4ea03c5d593c1",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "22:00",
+      "group": "大盘头条",
+      "title": "美联储12月加息概率接近80%：10月PCE通胀升至3.8%，主席沃什未给前瞻指引",
+      "summary": "美国10月PCE通胀同比升至3.8%、核心PCE同比升至3.3%，高于市场预期。美联储当前利率目标区间为3.75%至4.00%，市场目前定价12月会议加息25基点概率约为80%。美联储主席沃什（Kevin Warsh）未给出12月路线图，强调依赖数据。12月9日议息会议为下一关键节点。",
+      "why": "加息预期升温将抑制科技成长股估值，同时冲击利率敏感资产；短期sell put策略需留意12月9日议息会议前后的波动率变化。",
+      "source": "财联社",
+      "verified": true,
+      "keywords": [
+        "美联储",
+        "加息",
+        "PCE",
+        "通胀",
+        "macro"
+      ],
+      "translated": false,
+      "url": "https://www.cls.cn/detail/2520107",
+      "published_date": "2026-11-25",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-11-30",
+      "is_new": false
+    },
+    {
       "id": "d6bbbfbf81d7cfae",
       "tier": 1,
       "lang": "en",
@@ -1583,132 +1521,6 @@
       "time": "08:28",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-11-30",
-      "is_new": false
-    },
-    {
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "18:25",
-      "group": "个股",
-      "title": "Walmart (WMT) Q3 2026 earnings: beat on revenue and EPS, raises full-year guidance",
-      "summary": "沃尔玛Q3调整后EPS $0.65（高于预期$0.64）；营收$1888亿（高于预期$1873亿）；全球电商增长17%，美国广告收入增37%；上调全年调整后EPS指引至$2.84-$2.89；但盘后股价下跌约2%，市场对消费前景仍有疑虑。",
-      "why": "延续报道（发布于11月19日）：沃尔玛11月19日披露Q3业绩，分析师估值调整期。沃尔玛业绩稳健且全年指引上调，确认消费韧性；期权covered call执行价可维持，EPS上修降低下行风险。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "沃尔玛",
-        "Walmart",
-        "WMT",
-        "Q3业绩",
-        "电商",
-        "消费"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/11/19/walmart-wmt-q3-2026-earnings.html",
-      "published_date": "2026-11-19",
-      "still_developing": true,
-      "cross_ref": "",
-      "id": "51c5886a825b7dc9",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-23",
-      "is_new": false
-    },
-    {
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "18:25",
-      "group": "个股",
-      "title": "Circle and DBS launch 24/7 USDC minting and redemption for institutional clients across Asia",
-      "summary": "Circle与新加坡DBS银行宣布合作，机构客户可通过DBS在亚洲任意时间7×24小时铸造和赎回USDC稳定币；世界银行与花旗银行同步探索基于USDC的国际支付方案；GENIUS Act稳定币监管规则将于2027年1月生效。",
-      "why": "延续报道（发布于11月18日）：Circle(CRCL)与DBS合作于11月18日宣布，区域金融机构稳定币基础设施仍处构建初期，机构采用进展持续受关注。Circle是持仓标的，DBS合作确立亚洲稳定币基础设施地位；GENIUS Act监管落地为USDC合规使用提供确定性，利好CRCL长期估值。",
-      "source": "The Block",
-      "verified": true,
-      "keywords": [
-        "Circle",
-        "CRCL",
-        "USDC",
-        "DBS",
-        "稳定币",
-        "亚洲"
-      ],
-      "translated": false,
-      "url": "https://theblock.co/news/business/2026-11-18-dbs-circle-usdc-asia-442970",
-      "published_date": "2026-11-18",
-      "still_developing": true,
-      "cross_ref": "",
-      "id": "925bc5bafc719f80",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-23",
-      "is_new": false
-    },
-    {
-      "id": "78157ab9068b466d",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK",
-        "A"
-      ],
-      "time": "11:00",
-      "group": "大盘头条",
-      "title": "亚股周一开盘分化：韩国大跌启动平准基金，台湾逆市涨2.5%，A股沪弱深强",
-      "summary": "周一亚洲股市表现分化：韩国股市跟随全球AI抛售大跌，韩国当局启动股市平准基金；台湾因禁止低于前日收盘价做空，指数反弹约2.5%；A股午间沪指跌约0.96%，深成指涨0.24%，创业板涨1.22%，科技成长板块局部企稳。",
-      "why": "亚股分化反映市场对AI估值修正路径判断不一；A股科技与消费板块相对韧性，以及融资保证金下调带来的情绪改善，为消费科技持仓提供短期支撑；但韩国平准基金入场亦说明市场脆弱性犹存。",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "港股",
-        "A股",
-        "韩国",
-        "台湾",
-        "AI泡沫",
-        "亚股"
-      ],
-      "translated": false,
-      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908vx96.html",
-      "published_date": "2026-11-23",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-23",
-      "is_new": false
-    },
-    {
-      "id": "8e1fef5a7fb123b8",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "11:00",
-      "group": "个股",
-      "title": "英特尔签下18A工艺首个外部客户，Lip-Bu Tan称18A良率达约70%",
-      "summary": "英特尔CEO陈立武（Lip-Bu Tan）于TomorrowX峰会（11月18日，奥斯汀）宣布已签下18A-P先进制程首家外部客户（客户未公开），CTO称18A良率已达约70%。英特尔股价当日盘中涨约7.9%，但仍较6月高点低逾60%。外部晶圆代工季度收入目前仅约4.11亿美元。",
-      "why": "英特尔代工战略转型的关键里程碑，可能缓解市场悲观情绪；若18A良率数据属实，对英特尔(INTC)估值修复有正面意义。与AI芯片需求密切关联，对整个半导体生态均有潜在影响。延续报道：11月19日格隆汇、智通财经均有报道，本轮距今约4天，仍在市场反应期内。",
-      "source": "格隆汇",
-      "verified": false,
-      "keywords": [
-        "英特尔",
-        "Intel",
-        "INTC",
-        "18A",
-        "代工",
-        "晶圆",
-        "Lip-Bu Tan"
-      ],
-      "translated": false,
-      "url": "https://m.gelonghui.com/live/2768712",
-      "published_date": "2026-11-19",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-23",
       "is_new": false
     },
     {
@@ -2562,6 +2374,69 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-11-29",
+      "is_new": false
+    },
+    {
+      "id": "ecc9b159cc5c67cd",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "05:00",
+      "group": "大盘头条",
+      "title": "Memory Stocks Surge: SanDisk +16%, Micron +7.6%, SK Hynix Up; AI Could Consume 32% of DRAM Capacity in 2027",
+      "summary": "SanDisk surged 16% and Micron rose 7.6% on Nov 27 as memory stocks rebounded. Overnight on Nov 30, Micron, SanDisk and SK Hynix extended gains after KB Securities estimated AI memory could account for 32% of the three largest DRAM makers' wafer capacity in 2027, up from 22% in 2026.",
+      "why": "延续报道：SK海力士(7709.HK)、美光(MU)、闪迪(SNDK)均在标的持仓或关注范围；AI memory需求预期提升可影响HBM/DRAM相关估值，对期权含义亦值得关注。",
+      "source": "富途牛牛",
+      "verified": true,
+      "keywords": [
+        "SanDisk",
+        "Micron",
+        "SK Hynix",
+        "HBM",
+        "DRAM",
+        "AI芯片",
+        "存储芯片"
+      ],
+      "translated": false,
+      "url": "https://news.futunn.com/en/post/1005873900/top-20-by-trading-volume-sandisk-surges-16-micron-rises",
+      "published_date": "2026-11-27",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-11-30",
+      "is_new": false
+    },
+    {
+      "id": "9999d3163444faa4",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "15:00",
+      "group": "大盘头条",
+      "title": "国际金价亚市重返3700美元关口，触及3703美元",
+      "summary": "国际现货金价于2026年11月30日亚洲早盘一度触及3703.09美元/盎司，重返3700美元整数关口；此前11月下旬金价曾大幅下跌，最低触及约3426美元附近创约15个月新低后反弹。",
+      "why": "金价反弹对老铺黄金(06181.HK)构成阶段性支撑；但年内该股累计跌幅近56%，机构目标价普遍下调，行权价设置需审慎评估。",
+      "source": "新浪财经贵金属",
+      "verified": false,
+      "keywords": [
+        "金价",
+        "黄金",
+        "老铺黄金",
+        "6181.HK",
+        "宏观"
+      ],
+      "translated": false,
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wdqo.html",
+      "published_date": "2026-11-30",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-11-30",
       "is_new": false
     },
     {
