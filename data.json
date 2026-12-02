@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-02 13:14 (北京时间)",
+  "updated_at": "2026-12-02 18:21 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,66 +9,34 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-02 13:14 (北京时间)",
-    "new_count": 4,
+    "at": "2026-12-02 18:21 (北京时间)",
+    "new_count": 3,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "2f237796fbae57ef",
+      "id": "81030fec629a3291",
       "tier": 1,
-      "lang": "en",
+      "lang": "zh",
       "markets": [
         "US"
       ],
-      "time": "21:00",
+      "time": "00:00",
       "group": "大盘头条",
-      "title": "White House Mulls Government Equity Stake in Nvidia Amid Ongoing AI Race",
-      "summary": "Trump told the NY Post he has 'thought about' the US government taking an equity stake in Nvidia. Senior White House officials told Semafor the idea is 'seriously under review', though no formal talks have begun. Nvidia stock rose ~2.7-5% on the reports. A 10% stake would cost roughly 75 billion. Intel's earlier acquisition of a 9.9% stake for ~.9B was cited as a precedent.",
-      "why": "美国政府可能直接持股英伟达，这将使NVDA兼具国家战略资产属性，从政策面降低出口管制对公司的冲击；若成真，对NVDA估值及隐含波动率均有重大影响；仍属市场传闻阶段，需关注官方确认。",
-      "source": "富途牛牛 (Futunn)",
-      "verified": false,
+      "title": "美联储加息预期全面引爆！10年期美债收益率重新升破5%",
+      "summary": "受强劲JOLTS职位空缺数据与ISM制造业报告提振，美国10年期国债收益率周二升破5%，2年期与30年期收益率同步走高。利率互换市场显示，交易员押注美联储到2027年底至少再加息三次，12月9日议息会议声明及点阵图将成焦点。",
+      "why": "美债收益率突破5%心理关口，对高估值成长股与sell put策略均有直接影响：存续期溢价上升将压制估值倍数，同时推高期权隐含波动率；宜关注持仓期权的Delta/Vega敞口变化。",
+      "source": "21财经",
+      "verified": true,
       "keywords": [
-        "Nvidia",
-        "NVDA",
-        "英伟达",
-        "White House",
-        "Trump",
-        "政府持股",
-        "股权"
+        "美债收益率",
+        "美联储",
+        "加息",
+        "宏观"
       ],
       "translated": false,
-      "url": "https://news.futunn.com/en/post/1006178691/the-trump-administration-is-considering-taking-an-equity-stake-in",
-      "published_date": "2026-12-01",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-02",
-      "is_new": true
-    },
-    {
-      "id": "52f12fb4e4b3a298",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "12:30",
-      "group": "大盘头条",
-      "title": "港股午评：恒生指数跌1.10% 恒生科技指数跌1.92%",
-      "summary": "12月2日午间，恒生指数跌1.10%，恒生科技指数跌1.92%，大型科网股普遍走低，前一交易日收报22,800点。夜期显示恒指期货12月合约报22,679点，低水122点。",
-      "why": "港股午盘跌幅较大，科技股跌幅更显著；结合美联储加息预期升温及美债收益率走高，外部环境偏空；对持有港股消费科技标的（腾讯、美团、泡泡玛特等）的组合有短期压力。",
-      "source": "财联社",
-      "verified": false,
-      "keywords": [
-        "恒生指数",
-        "港股",
-        "恒生科技",
-        "午评"
-      ],
-      "translated": false,
-      "url": "https://shishixinwen.news/news/2550475",
+      "url": "https://m.21jingji.com/article/20261202/herald/5c98739b935fa4c1b2b9afcc3df40ad2.html",
       "published_date": "2026-12-02",
       "still_developing": false,
       "cross_ref": "",
@@ -77,34 +45,31 @@
       "is_new": true
     },
     {
-      "id": "ebbadfe42eed562b",
-      "tier": 2,
-      "lang": "en",
+      "id": "4aa4ad078731980d",
+      "tier": 1,
+      "lang": "zh",
       "markets": [
+        "HK",
         "US"
       ],
-      "time": "17:00",
-      "group": "大盘头条",
-      "title": "Stock market today Dec 1: Nasdaq climbs 1.3%, AI trade rebounds; oil hits 1 on US-Iran escalation",
-      "summary": "US stocks rose December 1: Nasdaq +1.31% to 24,800, S&P 500 +0.81% to 7,404, Dow +0.22%. Nvidia +2.7%, Micron +6%, AMD +8.4%, SanDisk +4.5% led AI chips. Brent crude surged over 4% to ~1/barrel on renewed US-Iran military clashes in the Strait of Hormuz. The 10-year Treasury yield rose back above 5%.",
-      "why": "美股AI芯片板块领涨，对持仓的NVDA、MU有正向支撑；油价飙升和10年期美债收益率突破5%，是加息预期叠加地缘风险的信号，需关注对风险资产估值的双重压制。",
-      "source": "CNBC",
-      "verified": false,
+      "time": "00:00",
+      "group": "个股",
+      "title": "入境游预订高双位数增长 携程2026年三季度净营业收入193亿元",
+      "summary": "携程集团公布2026年Q3业绩：净营业收入192.53亿元，同比增长4.99%；归母净利润48.24亿元，同比下降75.75%（主因上年同期有海外投资处置一次性收益推高比较基数）。国际平台预订量同比增长50%，入境游预订实现高双位数增长。",
+      "why": "净利润大幅下滑系基数效应，剔除后经营基本面稳健；国际预订+50%确认出境/入境游结构性复苏趋势；Q4旺季展望对TCOM/9961.HK仓位及sell put入场时机有正面参考。",
+      "source": "新浪财经",
+      "verified": true,
       "keywords": [
-        "Nasdaq",
-        "S&P 500",
-        "美股",
-        "Nvidia",
-        "Micron",
-        "AMD",
-        "油价",
-        "Brent",
-        "US-Iran",
-        "美债"
+        "携程",
+        "Trip.com",
+        "9961.HK",
+        "TCOM",
+        "入境游",
+        "Q3业绩"
       ],
       "translated": false,
-      "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-      "published_date": "2026-12-01",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-02/doc-inkatrph9367970.shtml",
+      "published_date": "2026-12-02",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
@@ -112,30 +77,30 @@
       "is_new": true
     },
     {
-      "id": "d7772442b1ad1473",
+      "id": "978b3432cc124d2d",
       "tier": 2,
-      "lang": "en",
+      "lang": "zh",
       "markets": [
-        "US"
+        "HK"
       ],
-      "time": "20:30",
+      "time": "00:00",
       "group": "个股",
-      "title": "Marvell Stock Moves Lower After Mixed Q3 Results Despite Data Center Strength",
-      "summary": "Marvell Technology (MRVL) reported fiscal Q3 FY2027 on December 1: revenue .155B (+52% YoY, in line with ~.157B consensus), adj EPS .11 (beats by /bin/bash.01). Data Center revenue +75% YoY. Q4 guidance: adj EPS .47 (above .36 consensus), but revenue guidance may have missed. Stock fell ~5% after hours and weighed on Nasdaq futures December 2.",
-      "why": "MRVL数据中心业务+75%亮眼，但Q4营收指引不及预期，属于季报好但指引差模式；对持仓中数据中心AI芯片板块（Nvidia、SK Hynix、Micron方向标）有参考意义，短期波动率提升，可能影响相关sell put行权概率。",
-      "source": "Benzinga",
-      "verified": false,
+      "title": "腾讯要求员工12月起默认使用混元，非技术岗外部模型额度降至10%",
+      "summary": "据第一财经等多方报道，腾讯通知非技术岗（M族）员工：自2026年12月起外部AI模型调用额度降至总额度10%，须转向自研混元（Hy4）模型；2027年1月起全员原则上默认使用混元。腾讯知情人士回应称此为内部AI生产资源配置的进一步优化，技术岗具体细则仍在讨论。",
+      "why": "内部模型切换既可降低外部AI调用成本、也是检验混元竞争力的关键试验；巩固腾讯AI自主化叙事，配合11月Hy4发布，对0700.HK长期估值偏正面。",
+      "source": "第一财经",
+      "verified": true,
       "keywords": [
-        "Marvell",
-        "MRVL",
-        "earnings",
-        "业绩",
-        "Data Center",
-        "数据中心"
+        "腾讯",
+        "0700.HK",
+        "混元",
+        "元宝",
+        "AI模型",
+        "Hy4"
       ],
       "translated": false,
-      "url": "https://www.benzinga.com/markets/earnings/26/12/63775025/marvell-stock-moves-lower-after-mixed-q3-results-despite-data-center-strength",
-      "published_date": "2026-12-01",
+      "url": "https://www.yicai.com/news/103149337.html",
+      "published_date": "2026-12-02",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
@@ -1499,6 +1464,38 @@
       "is_new": false
     },
     {
+      "id": "2f237796fbae57ef",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "21:00",
+      "group": "大盘头条",
+      "title": "White House Mulls Government Equity Stake in Nvidia Amid Ongoing AI Race",
+      "summary": "Trump told the NY Post he has 'thought about' the US government taking an equity stake in Nvidia. Senior White House officials told Semafor the idea is 'seriously under review', though no formal talks have begun. Nvidia stock rose ~2.7-5% on the reports. A 10% stake would cost roughly 75 billion. Intel's earlier acquisition of a 9.9% stake for ~.9B was cited as a precedent.",
+      "why": "美国政府可能直接持股英伟达，这将使NVDA兼具国家战略资产属性，从政策面降低出口管制对公司的冲击；若成真，对NVDA估值及隐含波动率均有重大影响；仍属市场传闻阶段，需关注官方确认。",
+      "source": "富途牛牛 (Futunn)",
+      "verified": false,
+      "keywords": [
+        "Nvidia",
+        "NVDA",
+        "英伟达",
+        "White House",
+        "Trump",
+        "政府持股",
+        "股权"
+      ],
+      "translated": false,
+      "url": "https://news.futunn.com/en/post/1006178691/the-trump-administration-is-considering-taking-an-equity-stake-in",
+      "published_date": "2026-12-01",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-02",
+      "is_new": false
+    },
+    {
       "tier": 1,
       "lang": "en",
       "markets": [
@@ -2844,6 +2841,101 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-01",
+      "is_new": false
+    },
+    {
+      "id": "52f12fb4e4b3a298",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "12:30",
+      "group": "大盘头条",
+      "title": "港股午评：恒生指数跌1.10% 恒生科技指数跌1.92%",
+      "summary": "12月2日午间，恒生指数跌1.10%，恒生科技指数跌1.92%，大型科网股普遍走低，前一交易日收报22,800点。夜期显示恒指期货12月合约报22,679点，低水122点。",
+      "why": "港股午盘跌幅较大，科技股跌幅更显著；结合美联储加息预期升温及美债收益率走高，外部环境偏空；对持有港股消费科技标的（腾讯、美团、泡泡玛特等）的组合有短期压力。",
+      "source": "财联社",
+      "verified": false,
+      "keywords": [
+        "恒生指数",
+        "港股",
+        "恒生科技",
+        "午评"
+      ],
+      "translated": false,
+      "url": "https://shishixinwen.news/news/2550475",
+      "published_date": "2026-12-02",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-02",
+      "is_new": false
+    },
+    {
+      "id": "ebbadfe42eed562b",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "17:00",
+      "group": "大盘头条",
+      "title": "Stock market today Dec 1: Nasdaq climbs 1.3%, AI trade rebounds; oil hits 1 on US-Iran escalation",
+      "summary": "US stocks rose December 1: Nasdaq +1.31% to 24,800, S&P 500 +0.81% to 7,404, Dow +0.22%. Nvidia +2.7%, Micron +6%, AMD +8.4%, SanDisk +4.5% led AI chips. Brent crude surged over 4% to ~1/barrel on renewed US-Iran military clashes in the Strait of Hormuz. The 10-year Treasury yield rose back above 5%.",
+      "why": "美股AI芯片板块领涨，对持仓的NVDA、MU有正向支撑；油价飙升和10年期美债收益率突破5%，是加息预期叠加地缘风险的信号，需关注对风险资产估值的双重压制。",
+      "source": "CNBC",
+      "verified": false,
+      "keywords": [
+        "Nasdaq",
+        "S&P 500",
+        "美股",
+        "Nvidia",
+        "Micron",
+        "AMD",
+        "油价",
+        "Brent",
+        "US-Iran",
+        "美债"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+      "published_date": "2026-12-01",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-02",
+      "is_new": false
+    },
+    {
+      "id": "d7772442b1ad1473",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "20:30",
+      "group": "个股",
+      "title": "Marvell Stock Moves Lower After Mixed Q3 Results Despite Data Center Strength",
+      "summary": "Marvell Technology (MRVL) reported fiscal Q3 FY2027 on December 1: revenue .155B (+52% YoY, in line with ~.157B consensus), adj EPS .11 (beats by /bin/bash.01). Data Center revenue +75% YoY. Q4 guidance: adj EPS .47 (above .36 consensus), but revenue guidance may have missed. Stock fell ~5% after hours and weighed on Nasdaq futures December 2.",
+      "why": "MRVL数据中心业务+75%亮眼，但Q4营收指引不及预期，属于季报好但指引差模式；对持仓中数据中心AI芯片板块（Nvidia、SK Hynix、Micron方向标）有参考意义，短期波动率提升，可能影响相关sell put行权概率。",
+      "source": "Benzinga",
+      "verified": false,
+      "keywords": [
+        "Marvell",
+        "MRVL",
+        "earnings",
+        "业绩",
+        "Data Center",
+        "数据中心"
+      ],
+      "translated": false,
+      "url": "https://www.benzinga.com/markets/earnings/26/12/63775025/marvell-stock-moves-lower-after-mixed-q3-results-despite-data-center-strength",
+      "published_date": "2026-12-01",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-02",
       "is_new": false
     },
     {
