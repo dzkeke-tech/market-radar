@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-02 08:16 (北京时间)",
+  "updated_at": "2026-12-02 13:14 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,184 +9,135 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-02 08:16 (北京时间)",
-    "new_count": 6,
+    "at": "2026-12-02 13:14 (北京时间)",
+    "new_count": 4,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
+      "id": "2f237796fbae57ef",
       "tier": 1,
       "lang": "en",
       "markets": [
         "US"
       ],
-      "time": "04:00",
+      "time": "21:00",
       "group": "大盘头条",
-      "title": "Warren Buffett, legendary investor, dies at 96",
-      "summary": "Berkshire Hathaway confirmed Warren Buffett died December 1, 2026, at age 96. Howard Buffett becomes non-executive chairman; Greg Abel continues as CEO. BRK.B fell about 1.2% in after-hours trading before narrowing losses. Berkshire was worth approximately $1.2 trillion at Tuesday's close.",
-      "why": "传奇投资人辞世，伯克希尔盘后小幅下跌约1.2%，市场关注格雷格·阿贝尔带领下的策略延续性；对持有价值股和相关sell put策略的投资者心理影响不可忽视。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "Warren Buffett",
-        "Berkshire Hathaway",
-        "BRK"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-      "published_date": "2026-12-01",
-      "still_developing": false,
-      "cross_ref": "",
-      "id": "4d2abafa8912315c",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-02",
-      "is_new": true
-    },
-    {
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "06:30",
-      "group": "大盘头条",
-      "title": "美股12月首个交易日AI股领涨：标普500涨0.81%，纳斯达克涨1.3%",
-      "summary": "12月1日美股收盘，标普500涨0.81%至7,404点，纳斯达克综合指数涨1.3%至24,800点，道指涨0.22%至50,935点，连续第三个交易日上涨。AI科技股领涨，英伟达涨2.7%，11月科技板块大跌后情绪明显修复。",
-      "why": "AI板块企稳修复，风险偏好回升，对持有科技股中长期仓位有利；11月高度恐慌期间卖出的高波动率put期权，delta敞口随市场上行需关注。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "标普500",
-        "纳斯达克",
-        "AI股",
-        "英伟达"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkaspzt2723862.shtml",
-      "published_date": "2026-12-02",
-      "still_developing": false,
-      "cross_ref": "",
-      "id": "a5479c1bf289a89f",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-02",
-      "is_new": true
-    },
-    {
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "06:30",
-      "group": "大盘头条",
-      "title": "美国10年期国债收益率突破5%，为近两周最高",
-      "summary": "12月1日美国10年期国债收益率升至5.058%，日内涨约10个基点，突破5%关口；30年期收益率升至5.41%。经济数据强于预期与美联储12月加息预期叠加共同推动长端利率走高。",
-      "why": "长端利率持续走高压制高估值成长股，12月9日FOMC会议为近期关键变量；若加息落地，sell put策略需关注行权价附近波动率升高风险。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "美国国债",
-        "10年期收益率",
-        "加息预期",
-        "FOMC"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkaspzt2717212.shtml",
-      "published_date": "2026-12-02",
-      "still_developing": false,
-      "cross_ref": "",
-      "id": "8e13959af11a1e8c",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-02",
-      "is_new": true
-    },
-    {
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "Nvidia Launches Kyber Galaxy Orbital AI Server With SpaceX; Jensen Huang Testifies Before Congress",
-      "summary": "Nvidia announced the Kyber Galaxy orbital AI computing platform co-designed with SpaceX at GTC Washington D.C., targeting space-based inference workloads with deployment planned for 2027. CEO Jensen Huang also testified before Congress on chip export controls and national security.",
-      "why": "英伟达发布太空AI平台与SpaceX深度绑定，彰显NVDA硬件生态护城河；国会听证聚焦芯片出口管制，结果将影响未来海外销售空间，对持有NVDA仓位和相关期权均有直接影响。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "英伟达",
-        "Nvidia",
-        "NVDA",
-        "Kyber Galaxy",
-        "SpaceX"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-      "published_date": "2026-12-01",
-      "still_developing": false,
-      "cross_ref": "",
-      "id": "347eaab9bb1071a4",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-02",
-      "is_new": true
-    },
-    {
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "10:00",
-      "group": "个股",
-      "title": "腾讯传削减亏损业务，集中资源购买2027年芯片",
-      "summary": "据《21世纪经济报道》援引接近腾讯的知情人士，腾讯计划砍掉部分长期亏损业务，以释放资源用于2027年的芯片采购和算力建设。腾讯前三季度资本开支已达1661亿元人民币，同比增长179%，算力供应持续受限。腾讯未官方回应。",
-      "why": "消息来自匿名人士，尚未核实（verified: false）；若落实意味着腾讯将为AI基建大幅重组业务格局，对0700.HK估值短期存在不确定性，sell put时需注意行权价下方尾部风险。",
-      "source": "21世纪经济报道（新浪财经转载）",
+      "title": "White House Mulls Government Equity Stake in Nvidia Amid Ongoing AI Race",
+      "summary": "Trump told the NY Post he has 'thought about' the US government taking an equity stake in Nvidia. Senior White House officials told Semafor the idea is 'seriously under review', though no formal talks have begun. Nvidia stock rose ~2.7-5% on the reports. A 10% stake would cost roughly 75 billion. Intel's earlier acquisition of a 9.9% stake for ~.9B was cited as a precedent.",
+      "why": "美国政府可能直接持股英伟达，这将使NVDA兼具国家战略资产属性，从政策面降低出口管制对公司的冲击；若成真，对NVDA估值及隐含波动率均有重大影响；仍属市场传闻阶段，需关注官方确认。",
+      "source": "富途牛牛 (Futunn)",
       "verified": false,
       "keywords": [
-        "腾讯",
-        "Tencent",
-        "0700.HK",
-        "芯片",
-        "AI算力"
+        "Nvidia",
+        "NVDA",
+        "英伟达",
+        "White House",
+        "Trump",
+        "政府持股",
+        "股权"
       ],
       "translated": false,
-      "url": "https://cj.sina.com.cn/articles/view/2868370350/aaf7dbae04001y6lw",
+      "url": "https://news.futunn.com/en/post/1006178691/the-trump-administration-is-considering-taking-an-equity-stake-in",
       "published_date": "2026-12-01",
       "still_developing": false,
       "cross_ref": "",
-      "id": "0c4f247586f0b825",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-02",
       "is_new": true
     },
     {
+      "id": "52f12fb4e4b3a298",
       "tier": 2,
       "lang": "zh",
       "markets": [
         "HK"
       ],
-      "time": "12:00",
-      "group": "个股",
-      "title": "小米YU7 12月购车权益公布，YU7 GT明年起售价上调至40.99万元",
-      "summary": "小米汽车公布YU7系列12月购车权益：YU7 GT当前起售价38.99万元，2027年1月1日起上调至40.99万元，12月31日前下定可锁定现价。同期，SU7 Ultra推出5年0息金融方案，SU7全系提供3年0息现车方案。",
-      "why": "涨价预告制造购车窗口期，可能推动12月交付量冲高，利好小米汽车Q4交付数据；对1810.HK估值有正面支撑，sell put短期内可关注行权价上移空间。",
-      "source": "新浪财经",
-      "verified": true,
+      "time": "12:30",
+      "group": "大盘头条",
+      "title": "港股午评：恒生指数跌1.10% 恒生科技指数跌1.92%",
+      "summary": "12月2日午间，恒生指数跌1.10%，恒生科技指数跌1.92%，大型科网股普遍走低，前一交易日收报22,800点。夜期显示恒指期货12月合约报22,679点，低水122点。",
+      "why": "港股午盘跌幅较大，科技股跌幅更显著；结合美联储加息预期升温及美债收益率走高，外部环境偏空；对持有港股消费科技标的（腾讯、美团、泡泡玛特等）的组合有短期压力。",
+      "source": "财联社",
+      "verified": false,
       "keywords": [
-        "小米",
-        "Xiaomi",
-        "1810.HK",
-        "YU7",
-        "SU7"
+        "恒生指数",
+        "港股",
+        "恒生科技",
+        "午评"
       ],
       "translated": false,
-      "url": "https://finance.sina.cn/tech/2026-12-01/detail-inkaqvsk3106692.d.html",
+      "url": "https://shishixinwen.news/news/2550475",
+      "published_date": "2026-12-02",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-02",
+      "is_new": true
+    },
+    {
+      "id": "ebbadfe42eed562b",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "17:00",
+      "group": "大盘头条",
+      "title": "Stock market today Dec 1: Nasdaq climbs 1.3%, AI trade rebounds; oil hits 1 on US-Iran escalation",
+      "summary": "US stocks rose December 1: Nasdaq +1.31% to 24,800, S&P 500 +0.81% to 7,404, Dow +0.22%. Nvidia +2.7%, Micron +6%, AMD +8.4%, SanDisk +4.5% led AI chips. Brent crude surged over 4% to ~1/barrel on renewed US-Iran military clashes in the Strait of Hormuz. The 10-year Treasury yield rose back above 5%.",
+      "why": "美股AI芯片板块领涨，对持仓的NVDA、MU有正向支撑；油价飙升和10年期美债收益率突破5%，是加息预期叠加地缘风险的信号，需关注对风险资产估值的双重压制。",
+      "source": "CNBC",
+      "verified": false,
+      "keywords": [
+        "Nasdaq",
+        "S&P 500",
+        "美股",
+        "Nvidia",
+        "Micron",
+        "AMD",
+        "油价",
+        "Brent",
+        "US-Iran",
+        "美债"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
       "published_date": "2026-12-01",
       "still_developing": false,
       "cross_ref": "",
-      "id": "156ee63b8163a996",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-02",
+      "is_new": true
+    },
+    {
+      "id": "d7772442b1ad1473",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "20:30",
+      "group": "个股",
+      "title": "Marvell Stock Moves Lower After Mixed Q3 Results Despite Data Center Strength",
+      "summary": "Marvell Technology (MRVL) reported fiscal Q3 FY2027 on December 1: revenue .155B (+52% YoY, in line with ~.157B consensus), adj EPS .11 (beats by /bin/bash.01). Data Center revenue +75% YoY. Q4 guidance: adj EPS .47 (above .36 consensus), but revenue guidance may have missed. Stock fell ~5% after hours and weighed on Nasdaq futures December 2.",
+      "why": "MRVL数据中心业务+75%亮眼，但Q4营收指引不及预期，属于季报好但指引差模式；对持仓中数据中心AI芯片板块（Nvidia、SK Hynix、Micron方向标）有参考意义，短期波动率提升，可能影响相关sell put行权概率。",
+      "source": "Benzinga",
+      "verified": false,
+      "keywords": [
+        "Marvell",
+        "MRVL",
+        "earnings",
+        "业绩",
+        "Data Center",
+        "数据中心"
+      ],
+      "translated": false,
+      "url": "https://www.benzinga.com/markets/earnings/26/12/63775025/marvell-stock-moves-lower-after-mixed-q3-results-despite-data-center-strength",
+      "published_date": "2026-12-01",
+      "still_developing": false,
+      "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-02",
       "is_new": true
@@ -1548,6 +1499,152 @@
       "is_new": false
     },
     {
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "04:00",
+      "group": "大盘头条",
+      "title": "Warren Buffett, legendary investor, dies at 96",
+      "summary": "Berkshire Hathaway confirmed Warren Buffett died December 1, 2026, at age 96. Howard Buffett becomes non-executive chairman; Greg Abel continues as CEO. BRK.B fell about 1.2% in after-hours trading before narrowing losses. Berkshire was worth approximately $1.2 trillion at Tuesday's close.",
+      "why": "传奇投资人辞世，伯克希尔盘后小幅下跌约1.2%，市场关注格雷格·阿贝尔带领下的策略延续性；对持有价值股和相关sell put策略的投资者心理影响不可忽视。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "Warren Buffett",
+        "Berkshire Hathaway",
+        "BRK"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "published_date": "2026-12-01",
+      "still_developing": false,
+      "cross_ref": "",
+      "id": "4d2abafa8912315c",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-02",
+      "is_new": false
+    },
+    {
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "06:30",
+      "group": "大盘头条",
+      "title": "美股12月首个交易日AI股领涨：标普500涨0.81%，纳斯达克涨1.3%",
+      "summary": "12月1日美股收盘，标普500涨0.81%至7,404点，纳斯达克综合指数涨1.3%至24,800点，道指涨0.22%至50,935点，连续第三个交易日上涨。AI科技股领涨，英伟达涨2.7%，11月科技板块大跌后情绪明显修复。",
+      "why": "AI板块企稳修复，风险偏好回升，对持有科技股中长期仓位有利；11月高度恐慌期间卖出的高波动率put期权，delta敞口随市场上行需关注。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "标普500",
+        "纳斯达克",
+        "AI股",
+        "英伟达"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkaspzt2723862.shtml",
+      "published_date": "2026-12-02",
+      "still_developing": false,
+      "cross_ref": "",
+      "id": "a5479c1bf289a89f",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-02",
+      "is_new": false
+    },
+    {
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "06:30",
+      "group": "大盘头条",
+      "title": "美国10年期国债收益率突破5%，为近两周最高",
+      "summary": "12月1日美国10年期国债收益率升至5.058%，日内涨约10个基点，突破5%关口；30年期收益率升至5.41%。经济数据强于预期与美联储12月加息预期叠加共同推动长端利率走高。",
+      "why": "长端利率持续走高压制高估值成长股，12月9日FOMC会议为近期关键变量；若加息落地，sell put策略需关注行权价附近波动率升高风险。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "美国国债",
+        "10年期收益率",
+        "加息预期",
+        "FOMC"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-02/doc-inkaspzt2717212.shtml",
+      "published_date": "2026-12-02",
+      "still_developing": false,
+      "cross_ref": "",
+      "id": "8e13959af11a1e8c",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-02",
+      "is_new": false
+    },
+    {
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "Nvidia Launches Kyber Galaxy Orbital AI Server With SpaceX; Jensen Huang Testifies Before Congress",
+      "summary": "Nvidia announced the Kyber Galaxy orbital AI computing platform co-designed with SpaceX at GTC Washington D.C., targeting space-based inference workloads with deployment planned for 2027. CEO Jensen Huang also testified before Congress on chip export controls and national security.",
+      "why": "英伟达发布太空AI平台与SpaceX深度绑定，彰显NVDA硬件生态护城河；国会听证聚焦芯片出口管制，结果将影响未来海外销售空间，对持有NVDA仓位和相关期权均有直接影响。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "英伟达",
+        "Nvidia",
+        "NVDA",
+        "Kyber Galaxy",
+        "SpaceX"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+      "published_date": "2026-12-01",
+      "still_developing": false,
+      "cross_ref": "",
+      "id": "347eaab9bb1071a4",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-02",
+      "is_new": false
+    },
+    {
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "10:00",
+      "group": "个股",
+      "title": "腾讯传削减亏损业务，集中资源购买2027年芯片",
+      "summary": "据《21世纪经济报道》援引接近腾讯的知情人士，腾讯计划砍掉部分长期亏损业务，以释放资源用于2027年的芯片采购和算力建设。腾讯前三季度资本开支已达1661亿元人民币，同比增长179%，算力供应持续受限。腾讯未官方回应。",
+      "why": "消息来自匿名人士，尚未核实（verified: false）；若落实意味着腾讯将为AI基建大幅重组业务格局，对0700.HK估值短期存在不确定性，sell put时需注意行权价下方尾部风险。",
+      "source": "21世纪经济报道（新浪财经转载）",
+      "verified": false,
+      "keywords": [
+        "腾讯",
+        "Tencent",
+        "0700.HK",
+        "芯片",
+        "AI算力"
+      ],
+      "translated": false,
+      "url": "https://cj.sina.com.cn/articles/view/2868370350/aaf7dbae04001y6lw",
+      "published_date": "2026-12-01",
+      "still_developing": false,
+      "cross_ref": "",
+      "id": "0c4f247586f0b825",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-02",
+      "is_new": false
+    },
+    {
       "id": "a99b4960d2856fd3",
       "tier": 2,
       "lang": "en",
@@ -2747,6 +2844,36 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-01",
+      "is_new": false
+    },
+    {
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "12:00",
+      "group": "个股",
+      "title": "小米YU7 12月购车权益公布，YU7 GT明年起售价上调至40.99万元",
+      "summary": "小米汽车公布YU7系列12月购车权益：YU7 GT当前起售价38.99万元，2027年1月1日起上调至40.99万元，12月31日前下定可锁定现价。同期，SU7 Ultra推出5年0息金融方案，SU7全系提供3年0息现车方案。",
+      "why": "涨价预告制造购车窗口期，可能推动12月交付量冲高，利好小米汽车Q4交付数据；对1810.HK估值有正面支撑，sell put短期内可关注行权价上移空间。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "小米",
+        "Xiaomi",
+        "1810.HK",
+        "YU7",
+        "SU7"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.cn/tech/2026-12-01/detail-inkaqvsk3106692.d.html",
+      "published_date": "2026-12-01",
+      "still_developing": false,
+      "cross_ref": "",
+      "id": "156ee63b8163a996",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-02",
       "is_new": false
     },
     {
