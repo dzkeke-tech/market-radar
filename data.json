@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-03 08:15 (北京时间)",
+  "updated_at": "2026-12-03 13:23 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,191 +9,72 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-03 08:15 (北京时间)",
-    "new_count": 6,
+    "at": "2026-12-03 13:23 (北京时间)",
+    "new_count": 2,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "8b44689a632b3732",
-      "tier": 1,
+      "id": "fa79c242a33fa575",
+      "tier": 2,
       "lang": "zh",
       "markets": [
         "US"
       ],
-      "time": "23:00",
+      "time": "2026-12-03",
       "group": "大盘头条",
-      "title": "道指七连涨！英伟达市值一夜跌去7900亿元",
-      "summary": "12月3日美股收盘，道指逆势收高，录得七连涨，为2025年5月以来最长连涨纪录；英伟达跌约3%，市值蒸发约7900亿元，AI概念股整体回落，拖累纳指和标普500小幅收跌；资金轮动至医疗保健和金融板块。",
-      "why": "英伟达系AI算力主线标的，当日跌幅直接反映国会听证引发的监管情绪；道指/纳指分化或预示资金轮动，对AI板块相关期权隐含波动率有上行压力。",
-      "source": "21世纪经济报道",
-      "verified": false,
+      "title": "全球市场：美股三大指数涨跌不一 道指日线七连涨 国际原油、金银价格走强",
+      "summary": "美股12月2日收盘：道指+0.6%至51,257.32点（七连涨），标普500 -0.04%至7,401.26点，纳指-0.45%受英伟达拖累。国际金价、银价、布伦特和WTI原油全线上涨。价值股领涨，科技股受监管压力偏弱。",
+      "why": "美股结构分化——道指七连涨反映经济韧性，纳指受科技监管压制，AI芯片板块不确定性上升。对整体Sell Put组合而言，大盘宏观环境偏暖但科技Beta存在拖累风险，波动率定价需关注。",
+      "source": "21世纪经济报道（21财经）",
+      "verified": true,
       "keywords": [
-        "英伟达",
-        "NVDA",
+        "美股",
         "道指",
         "纳指",
-        "标普500"
+        "标普500",
+        "七连涨",
+        "市场综述",
+        "gold",
+        "oil"
       ],
       "translated": false,
-      "url": "https://www.21jingji.com/article/20261203/herald/8ba8b055f0c709144ee4ac7a243b10bf.html",
+      "url": "https://m.21jingji.com/article/20261203/herald/aa30381b0f35c2d8329136dce150aeb4.html",
       "published_date": "2026-12-03",
       "still_developing": false,
-      "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-03",
       "is_new": true
     },
     {
-      "id": "91409ab1ad98833e",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "14:00",
-      "group": "大盘头条",
-      "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
-      "summary": "Oil extended gains on December 2 after jumping more than $4 a barrel the previous session as attacks on shipping in the Strait of Hormuz stoked supply concerns. Houthi forces and Iran-backed groups intensified assaults on tankers, pushing crude toward multi-month highs.",
-      "why": "油价飙升加剧通胀预期，对美联储12月9日加息路径形成额外压力；能源价格高企压缩成长股估值空间，对港股/美股消费科技组合期权定价的无风险利率假设构成上行风险。",
-      "source": "CNBC",
-      "verified": false,
-      "keywords": [
-        "原油",
-        "WTI",
-        "霍尔木兹",
-        "中东局势",
-        "通胀"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
-      "published_date": "2026-12-02",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-03",
-      "is_new": true
-    },
-    {
-      "id": "7a0a7a9959178811",
-      "tier": 1,
-      "lang": "en",
+      "id": "c260de1dc030c307",
+      "tier": 2,
+      "lang": "zh",
       "markets": [
         "HK",
-        "US"
+        "A"
       ],
-      "time": "09:00",
-      "group": "个股",
-      "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources",
-      "summary": "Tencent is considering shifting up to half of its 2027 Nvidia chip budget to domestic suppliers, sources told Reuters. Alibaba, which planned more overseas spending on Nvidia chips than Tencent, is also redirecting budget toward domestic chips including its own T-Head unit. ByteDance is making similar adjustments amid escalating US export controls.",
-      "why": "腾讯(0700.HK)、阿里巴巴(9988.HK)直接持仓：算力战略大幅转向国产，对二者云业务成本结构和AI能力演进有深远影响；英伟达面临实质性需求下调风险；事件可能引发港股科技板块情绪波动，影响持仓期权定价。",
-      "source": "SCMP",
-      "verified": false,
-      "keywords": [
-        "腾讯",
-        "阿里巴巴",
-        "英伟达",
-        "国产芯片",
-        "AI芯片",
-        "出口管制"
-      ],
-      "translated": false,
-      "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
-      "published_date": "2026-12-02",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-03",
-      "is_new": true
-    },
-    {
-      "id": "66bce0a86a790ec4",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "22:00",
+      "time": "2026-12-03",
       "group": "大盘头条",
-      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-      "summary": "Iran-backed Houthi forces fired cruise missiles toward Riyadh on December 1, according to the Saudi-led coalition, as Middle East fighting escalated. The attacks are part of an intensifying conflict around the Strait of Hormuz that has disrupted shipping and contributed to sharp oil price gains.",
-      "why": "中东冲突升级是本轮油价大涨的直接驱动，若霍尔木兹局势持续恶化，全球能源供应溢价可能维持，拖延通胀下行进程，对成长股与期权定价有负面影响。",
-      "source": "CNBC",
+      "title": "港股风向标：恒指跌0.60%至22663点，恒生科技跌1.3%，A股算力半导体领涨",
+      "summary": "港股12月2日收盘：恒生指数-0.60%至22,663.35点；恒生科技指数-1.30%至3,540.35点；国企指数-0.92%。A股方面，半导体与AI算力板块领涨，全市场成交额约1.55万亿元人民币。",
+      "why": "港股受美联储加息预期与中美科技博弈双重压制，恒科指下挫对港股科技持仓不利；A股算力板块走强或与国内AI政策预期有关，可关注相关半导体标的。",
+      "source": "华尔街见闻",
       "verified": true,
       "keywords": [
-        "中东局势",
-        "胡塞武装",
-        "地缘风险",
-        "原油"
+        "港股",
+        "恒生指数",
+        "恒生科技",
+        "A股",
+        "算力",
+        "半导体",
+        "市场综述"
       ],
       "translated": false,
-      "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
-      "published_date": "2026-12-01",
+      "url": "https://wallstreetcn.com/articles/3787227",
+      "published_date": "2026-12-03",
       "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-03",
-      "is_new": true
-    },
-    {
-      "id": "386b54bb8fc4749b",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "14:00",
-      "group": "大盘头条",
-      "title": "Dollar holds near 21-month high, yen faces rising intervention risk",
-      "summary": "The US Dollar Index held near a 21-month high on December 2, supported by strong economic data and elevated rate-hike expectations ahead of the December 9 FOMC meeting. The yen weakened to levels that analysts say are increasing the risk of Japanese currency intervention.",
-      "why": "强美元抬升港股/中概股汇率折算成本，对以港元计价的持仓有压制；若日元干预落地，可能触发全球套利仓位去化，波动率短暂上行风险加大。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "美元",
-        "美元指数",
-        "汇率",
-        "日元",
-        "美联储"
-      ],
-      "translated": false,
-      "url": "https://cnbc.com/2026/12/02/dollar-yen-intervention-federal-reserve-forex.html",
-      "published_date": "2026-12-02",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-03",
-      "is_new": true
-    },
-    {
-      "id": "fc642e261da2d2b5",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "15:00",
-      "group": "个股",
-      "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
-      "summary": "CNBC outlines key investor questions as Tesla holds its annual shareholder meeting on December 3 against the backdrop of ongoing SpaceX merger talks. Per WSJ reporting, an all-stock deal could close by year-end or early 2027. No merger vote is on the December 3 ballot; shareholders vote on board directors including chair Robyn Denholm, who leads Tesla's merger committee. ISS and Glass Lewis oppose Denholm's re-election.",
-      "why": "延续报道：特斯拉(TSLA)-SpaceX并购谈判自11月持续发酵，今日（12月3日）股东大会为阶段性节点；若并购落地将是重大估值重估事件；Denholm表决结果或影响谈判进展；结果将在8-K文件中披露，可能引发隐含波动率变化。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "特斯拉",
-        "Tesla",
-        "TSLA",
-        "SpaceX",
-        "并购"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
-      "published_date": "2026-11-30",
-      "still_developing": true,
-      "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-03",
       "is_new": true
@@ -1545,6 +1426,99 @@
       "is_new": false
     },
     {
+      "id": "8b44689a632b3732",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "23:00",
+      "group": "大盘头条",
+      "title": "道指七连涨！英伟达市值一夜跌去7900亿元",
+      "summary": "12月3日美股收盘，道指逆势收高，录得七连涨，为2025年5月以来最长连涨纪录；英伟达跌约3%，市值蒸发约7900亿元，AI概念股整体回落，拖累纳指和标普500小幅收跌；资金轮动至医疗保健和金融板块。",
+      "why": "英伟达系AI算力主线标的，当日跌幅直接反映国会听证引发的监管情绪；道指/纳指分化或预示资金轮动，对AI板块相关期权隐含波动率有上行压力。",
+      "source": "21世纪经济报道",
+      "verified": false,
+      "keywords": [
+        "英伟达",
+        "NVDA",
+        "道指",
+        "纳指",
+        "标普500"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261203/herald/8ba8b055f0c709144ee4ac7a243b10bf.html",
+      "published_date": "2026-12-03",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
+      "id": "91409ab1ad98833e",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "14:00",
+      "group": "大盘头条",
+      "title": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+      "summary": "Oil extended gains on December 2 after jumping more than $4 a barrel the previous session as attacks on shipping in the Strait of Hormuz stoked supply concerns. Houthi forces and Iran-backed groups intensified assaults on tankers, pushing crude toward multi-month highs.",
+      "why": "油价飙升加剧通胀预期，对美联储12月9日加息路径形成额外压力；能源价格高企压缩成长股估值空间，对港股/美股消费科技组合期权定价的无风险利率假设构成上行风险。",
+      "source": "CNBC",
+      "verified": false,
+      "keywords": [
+        "原油",
+        "WTI",
+        "霍尔木兹",
+        "中东局势",
+        "通胀"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html",
+      "published_date": "2026-12-02",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
+      "id": "7a0a7a9959178811",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "HK",
+        "US"
+      ],
+      "time": "09:00",
+      "group": "个股",
+      "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources",
+      "summary": "Tencent is considering shifting up to half of its 2027 Nvidia chip budget to domestic suppliers, sources told Reuters. Alibaba, which planned more overseas spending on Nvidia chips than Tencent, is also redirecting budget toward domestic chips including its own T-Head unit. ByteDance is making similar adjustments amid escalating US export controls.",
+      "why": "腾讯(0700.HK)、阿里巴巴(9988.HK)直接持仓：算力战略大幅转向国产，对二者云业务成本结构和AI能力演进有深远影响；英伟达面临实质性需求下调风险；事件可能引发港股科技板块情绪波动，影响持仓期权定价。",
+      "source": "SCMP",
+      "verified": false,
+      "keywords": [
+        "腾讯",
+        "阿里巴巴",
+        "英伟达",
+        "国产芯片",
+        "AI芯片",
+        "出口管制"
+      ],
+      "translated": false,
+      "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources",
+      "published_date": "2026-12-02",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
       "id": "233ca8021dbec7d9",
       "tier": 2,
       "lang": "zh",
@@ -2653,6 +2627,96 @@
       "id": "156ee63b8163a996",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-02",
+      "is_new": false
+    },
+    {
+      "id": "66bce0a86a790ec4",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "22:00",
+      "group": "大盘头条",
+      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+      "summary": "Iran-backed Houthi forces fired cruise missiles toward Riyadh on December 1, according to the Saudi-led coalition, as Middle East fighting escalated. The attacks are part of an intensifying conflict around the Strait of Hormuz that has disrupted shipping and contributed to sharp oil price gains.",
+      "why": "中东冲突升级是本轮油价大涨的直接驱动，若霍尔木兹局势持续恶化，全球能源供应溢价可能维持，拖延通胀下行进程，对成长股与期权定价有负面影响。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "中东局势",
+        "胡塞武装",
+        "地缘风险",
+        "原油"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+      "published_date": "2026-12-01",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
+      "id": "386b54bb8fc4749b",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "14:00",
+      "group": "大盘头条",
+      "title": "Dollar holds near 21-month high, yen faces rising intervention risk",
+      "summary": "The US Dollar Index held near a 21-month high on December 2, supported by strong economic data and elevated rate-hike expectations ahead of the December 9 FOMC meeting. The yen weakened to levels that analysts say are increasing the risk of Japanese currency intervention.",
+      "why": "强美元抬升港股/中概股汇率折算成本，对以港元计价的持仓有压制；若日元干预落地，可能触发全球套利仓位去化，波动率短暂上行风险加大。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "美元",
+        "美元指数",
+        "汇率",
+        "日元",
+        "美联储"
+      ],
+      "translated": false,
+      "url": "https://cnbc.com/2026/12/02/dollar-yen-intervention-federal-reserve-forex.html",
+      "published_date": "2026-12-02",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
+      "id": "fc642e261da2d2b5",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "15:00",
+      "group": "个股",
+      "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
+      "summary": "CNBC outlines key investor questions as Tesla holds its annual shareholder meeting on December 3 against the backdrop of ongoing SpaceX merger talks. Per WSJ reporting, an all-stock deal could close by year-end or early 2027. No merger vote is on the December 3 ballot; shareholders vote on board directors including chair Robyn Denholm, who leads Tesla's merger committee. ISS and Glass Lewis oppose Denholm's re-election.",
+      "why": "延续报道：特斯拉(TSLA)-SpaceX并购谈判自11月持续发酵，今日（12月3日）股东大会为阶段性节点；若并购落地将是重大估值重估事件；Denholm表决结果或影响谈判进展；结果将在8-K文件中披露，可能引发隐含波动率变化。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "特斯拉",
+        "Tesla",
+        "TSLA",
+        "SpaceX",
+        "并购"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html",
+      "published_date": "2026-11-30",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
       "is_new": false
     },
     {
