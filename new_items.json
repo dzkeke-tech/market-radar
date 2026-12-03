@@ -1,92 +1,330 @@
 [
   {
-    "id": "3078bb6f326adcb7",
-    "tier": 1,
-    "lang": "en",
-    "markets": ["HK", "A"],
-    "time": "",
-    "group": "大盘头条",
-    "title": "China's Factory Activity Returns to Contraction in October as NBS Manufacturing PMI Falls to 49.3",
-    "summary": "China's official NBS manufacturing PMI fell to 49.3 in October, below the 50-point expansion threshold and missing the consensus estimate of 50.0. The composite PMI also dropped to 49.7, with both manufacturing and non-manufacturing activity contracting simultaneously.",
-    "why": "中国制造业与非制造业PMI双双跌破50，为罕见全面收缩信号；周一A股/港股开盘面临抛压，若引发稳增长政策预期可关注估值修复机会；期权策略需警惕短线波动加剧。",
-    "url": "http://en.people.cn/n3/2026/1031/c90000-20514322.html",
-    "source": "People's Daily (NBS official data)",
-    "verified": true,
-    "keywords": ["PMI", "宏观", "macro", "A股"],
-    "published_date": "2026-10-31",
-    "still_developing": false,
-    "cross_ref": ""
-  },
-  {
-    "id": "4bb07d42f9109b27",
+    "id": "184a41d6a519e271",
     "tier": 1,
     "lang": "zh",
-    "markets": ["US", "HK", "A"],
-    "time": "",
+    "markets": [
+      "US"
+    ],
+    "time": "12:00",
     "group": "大盘头条",
-    "title": "美联储10月会议维持利率3.75%-4%，主席沃什：暂停并非见顶，12月加息概率72%",
-    "summary": "FOMC以10比2投票维持联邦基金利率目标区间3.75%-4%不变，两位反对票（库克、哈马克）主张加息25bp。主席沃什表示暂停是为等待更多数据、并非周期见顶；CME「美联储观察」显示市场定价12月加息25bp概率为72%。",
-    "why": "鹰派暂停叠加72%的12月加息预期将继续压制科技股估值；美债收益率维持高位对港股科技股构成压力；Sell Put策略需关注行权价附近的尾部风险，建议回避短期高IV期权卖出。",
-    "url": "https://m.21jingji.com/article/20261030/herald/242aba6ca0aa1891b9dfceef32eec989.html",
+    "title": "美联储12月加息25bp概率升至91.2%，花旗预测连续紧缩，ADP就业略弱于预期",
+    "summary": "11月ADP私营就业7.6万人，低于预期8万人；CME美联储观察显示12月9日加息25bp概率91.2%（来自ADP数据公布前的快照）。花旗调整预测，预计12月及2027年1月将连续加息。美国10年期国债收益率重返5%上方，市场加息路径预期进一步升温。",
+    "why": "加息预期升温压制估值，整体隐含波动率可能短期抬升；期权组合宜复核行权价安全边际，尤其关注高估值成长股持仓的被指派风险。",
     "source": "21世纪经济报道",
-    "verified": false,
-    "keywords": ["美联储", "利率", "宏观", "macro"],
-    "published_date": "2026-10-30",
+    "verified": true,
+    "keywords": [
+      "美联储",
+      "加息",
+      "ADP就业",
+      "利率",
+      "macro"
+    ],
+    "translated": false,
+    "url": "https://m.21jingji.com/article/20261202/herald/b3d2135e32707f11bc78b7d86506e7bb.html",
+    "published_date": "2026-12-02",
     "still_developing": false,
     "cross_ref": ""
   },
   {
-    "id": "945642cb40ba0752",
+    "id": "7f869d6bc7cab7a8",
+    "tier": 1,
+    "lang": "zh",
+    "markets": [
+      "US"
+    ],
+    "time": "13:00",
+    "group": "大盘头条",
+    "title": "花旗预测美联储将连续加息，12月+1月均上调25bp，市场博弈2027年Q1进一步收紧",
+    "summary": "花旗最新预测显示，美联储将在12月9日和2027年1月会议上各加息25个基点，市场目前还在博弈2027年一季度是否进一步收紧。此前市场对加息路径的预期仅限于12月单次，连续加息预期为近期新变量。",
+    "why": "连续加息预期重塑权益资产折现率，影响持仓估值及sell put策略安全空间，建议重审明年Q1到期合约的行权价设置。",
+    "source": "21世纪经济报道",
+    "verified": true,
+    "keywords": [
+      "美联储",
+      "加息",
+      "花旗",
+      "利率",
+      "macro"
+    ],
+    "translated": false,
+    "url": "https://m.21jingji.com/article/20261203/herald/6a97f9ef56434ee9313dc85570e105cb.html",
+    "published_date": "2026-12-03",
+    "still_developing": false,
+    "cross_ref": ""
+  },
+  {
+    "id": "64b6a097edbd40c4",
     "tier": 1,
     "lang": "en",
-    "markets": ["US"],
-    "time": "",
+    "markets": [
+      "US"
+    ],
+    "time": "10:00",
     "group": "大盘头条",
-    "title": "Intel stock has worst day since 1970s, falling 29% as AI spending concerns fuel tech rout",
-    "summary": "US stocks plunged Friday as disappointing tech earnings fueled AI spending concerns. Intel shares tumbled 29% after weak Q4 guidance, their worst single-day loss since the 1970s. The Nasdaq fell roughly 2.9%, and Alphabet extended its record Thursday loss. Markets are questioning whether massive AI capex investments will deliver returns.",
-    "why": "科技股历史性单日暴跌，叠加AI资本支出回报质疑，将压制整体科技板块估值；英伟达等半导体相关标的期权隐含波动率预计大幅升高；持仓需关注相关产品估值重估风险。",
-    "url": "https://www.cnbc.com/2026/10/30/amazon-intel-earnings-big-tech-ai-spending-concerns.html",
+    "title": "Jensen Huang testifies before Senate Banking Committee on Nvidia chip export controls and China ties",
+    "summary": "Nvidia CEO Jensen Huang appeared before the Senate Banking Committee on Dec. 3 for a public hearing on US export controls and alleged chip diversion to China via Singapore company Megaspeed. In prepared remarks, Huang said he did not believe Megaspeed was diverting chips. He had given nearly 12 hours of closed-door testimony to House panels on Dec. 2; lawmakers said his answers were 'certainly not satisfactory.' NVDA faced selling pressure amid the scrutiny.",
+    "why": "Export-control risk rising for Nvidia; if regulations tighten it could directly curb Blackwell/Rubin sales to Chinese hyperscalers (Tencent, Alibaba) and weigh on the semiconductor supply chain broadly. Watch for further regulatory actions.",
     "source": "CNBC",
     "verified": true,
-    "keywords": ["英特尔", "Intel", "INTC", "宏观", "AI芯片"],
-    "published_date": "2026-10-30",
+    "keywords": [
+      "英伟达",
+      "Nvidia",
+      "黄仁勋",
+      "出口管制",
+      "AI芯片"
+    ],
+    "translated": false,
+    "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
+    "published_date": "2026-12-03",
     "still_developing": false,
     "cross_ref": ""
   },
   {
-    "id": "740aaa4a0f201b64",
+    "id": "dbaefb011746c473",
     "tier": 2,
     "lang": "en",
-    "markets": ["HK"],
-    "time": "",
+    "markets": [
+      "US"
+    ],
+    "time": "16:30",
     "group": "大盘头条",
-    "title": "Hong Kong Stocks Lose a Key Backer as Chinese Investors Head for Exit",
-    "summary": "Onshore Chinese traders sold a net HK$24 billion ($3.1 billion) of Hong Kong shares through the Stock Connect trading link in October through Thursday, which would be the biggest monthly southbound outflow since 2021. The Hang Seng has fallen more than 12% this year despite state-backed ETF buying.",
-    "why": "南向资金创2021年来最大月度净流出，显示内地投资者对港股信心不足；结合美联储鹰派姿态与科技股暴跌，港股短期内面临多重压力；看涨期权时间价值加速衰减，Sell Put需谨慎。",
-    "url": "https://bloomberg.com/news/articles/2026-10-30/hk-stocks-lose-a-key-backer-as-chinese-investors-head-for-exit",
-    "source": "Bloomberg",
-    "verified": false,
-    "keywords": ["港股", "恒生指数", "宏观"],
-    "published_date": "2026-10-30",
+    "title": "Salesforce Q3 FY27 beats but Q4 revenue guidance misses, shares fall ~11% after hours",
+    "summary": "Salesforce reported Q3 FY2027 adjusted EPS of $4.14 vs. est. $3.44, revenue $11.63B (+13% YoY, est. $11.47B). Q4 revenue guidance of $12.14-12.29B missed the $12.34B consensus; Q4 EPS guide of $3.39-3.41 also trailed $3.56 est. The company raised full-year FY27 revenue forecast. AI-driven growth optimism was tempered; shares fell roughly 11% in extended trading.",
+    "why": "Salesforce weak Q4 guide weighs on broader AI software sentiment; could lift implied vol across SaaS/AI names and affect Palantir and other AI platform positions in the portfolio.",
+    "source": "SEC EDGAR",
+    "verified": true,
+    "keywords": [
+      "Salesforce",
+      "CRM",
+      "AI",
+      "SaaS",
+      "earnings"
+    ],
+    "translated": false,
+    "url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+    "published_date": "2026-12-02",
     "still_developing": false,
     "cross_ref": ""
   },
   {
-    "id": "1303250904ce1cc3",
+    "id": "131683370414780b",
+    "tier": 2,
+    "lang": "zh",
+    "markets": [
+      "A"
+    ],
+    "time": "17:00",
+    "group": "大盘头条",
+    "title": "A股午后三大指数微幅收跌，创业板指跌0.8%",
+    "summary": "12月3日，A股三大指数收盘均小幅下跌：沪指跌0.1%，深成指跌0.25%，创业板指跌0.8%。中国特种化工集团获批组建，江南化工、北化股份披露实控权将变更为该集团。当日限售股解禁合计市值约223.53亿元，以中国铀业解禁规模最大。",
+    "why": "创业板跌幅较大，科技/消费成长股面临压力；关注A股持仓中解禁减持压力及相关期权保证金变化。",
+    "source": "新浪财经",
+    "verified": true,
+    "keywords": [
+      "A股",
+      "创业板",
+      "市场",
+      "解禁"
+    ],
+    "translated": false,
+    "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wkzi.html",
+    "published_date": "2026-12-03",
+    "still_developing": false,
+    "cross_ref": ""
+  },
+  {
+    "id": "a7164f9d8654f3a5",
+    "tier": 2,
+    "lang": "zh",
+    "markets": [
+      "US"
+    ],
+    "time": "11:00",
+    "group": "大盘头条",
+    "title": "美股AI软件财报分化：Snowflake营收超预期大涨，C3.ai撤回年度指引盘后跌约20%",
+    "summary": "12月2日美股盘后，Snowflake Q3营收$1.74B超预期($1.65B)，股价盘后涨逾10%；同日，C3.ai Q2营收较去年同期下降约29%至$5320万，以转型C3 Code业务模型为由撤回FY2027全年指引，股价盘后跌约20%。道指连涨七日，纳指因英伟达及AI股回调而收跌。",
+    "why": "AI软件商业化节奏分化，企业数据平台强，AI决策软件转型期能见度低；对PLTR持仓的隐含波动率可参考本次市场反应判断期权定价合理性。",
+    "source": "新浪财经",
+    "verified": false,
+    "keywords": [
+      "Snowflake",
+      "C3.ai",
+      "AI",
+      "SaaS",
+      "earnings",
+      "美股"
+    ],
+    "translated": false,
+    "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wkcz.html",
+    "published_date": "2026-12-03",
+    "still_developing": false,
+    "cross_ref": ""
+  },
+  {
+    "id": "8f38bc7cf9cb37dd",
+    "tier": 2,
+    "lang": "zh",
+    "markets": [
+      "US"
+    ],
+    "time": "10:00",
+    "group": "大盘头条",
+    "title": "ADP就业数据弱于预期后金价短线走强，避险情绪与加息预期角力",
+    "summary": "12月2日ADP私营就业7.6万人略低于预期后，黄金现货价格短线拉升，COMEX黄金期货升至$3,650上方。市场对12月美联储加息25bp已几乎充分定价，金价反弹主要反映就业数据偏弱带来的避险买盘。周五非农就业数据将是下一关键观察节点。",
+    "why": "金价短期反弹有利于老铺黄金（6181.HK）估值支撑；宏观不确定性叠加加息压力可能维持隐含波动率偏高，宜保持适度保护性仓位。",
+    "source": "新浪财经",
+    "verified": false,
+    "keywords": [
+      "金价",
+      "黄金",
+      "ADP就业",
+      "避险",
+      "macro",
+      "老铺黄金"
+    ],
+    "translated": false,
+    "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wk8p.html",
+    "published_date": "2026-12-03",
+    "still_developing": false,
+    "cross_ref": ""
+  },
+  {
+    "id": "14c5d326e6d17283",
+    "tier": 1,
+    "lang": "zh",
+    "markets": [
+      "HK"
+    ],
+    "time": "08:00",
+    "group": "个股",
+    "title": "美团Q3营收1156亿元同比+21.6%，外卖UE持续为正；Keeta沙特盈利，巴西12月1日上线",
+    "summary": "美团第三季度营收1156亿元，同比增长21.6%，外卖单位经济持续为正，新业务增速超30%，业绩好于预期，净利润实现扭亏为盈。据汇丰研报，Keeta沙特第三季已实现盈利；美团旗下Keeta于12月1日正式在巴西圣保罗上线，是美团海外五年投入计划的重要里程碑。",
+    "why": "业绩全面超预期，核心本地商业毛利改善；海外Keeta沙特率先盈利为重大里程碑，支撑中长期出海叙事。对持仓3690.HK的covered call策略，宜适当上调虚值程度防止被强行行权。",
+    "source": "新浪财经",
+    "verified": true,
+    "keywords": [
+      "美团",
+      "Meituan",
+      "Keeta",
+      "外卖",
+      "即时零售"
+    ],
+    "translated": false,
+    "url": "https://finance.sina.com.cn/stock/observe/2026-12-01/doc-inkarnqa3001527.shtml",
+    "published_date": "2026-12-01",
+    "still_developing": false,
+    "cross_ref": ""
+  },
+  {
+    "id": "80b489e626a859f8",
+    "tier": 2,
+    "lang": "zh",
+    "markets": [
+      "HK"
+    ],
+    "time": "14:00",
+    "group": "个股",
+    "title": "小米YU7获2026新能源十佳动力及最佳续航奖，GT 2027年1月起售价上调至40.99万元",
+    "summary": "雷军发文称，小米YU7获中汽信科颁发的2026新能源十佳动力车型及纯电最佳续航奖，CLTC续航最高835km。小米汽车宣布YU7 GT将于2027年1月1日起售价上调至40.99万元（当前38.99万元），12月31日前下定可锁定原价及最高8.6万元购车权益，12月新增靛石绿配色限时免费。",
+    "why": "奖项及续航认证提升品牌竞争力，GT涨价意味着需求旺盛，支撑小米汽车毛利改善预期；对1810.HK持仓的sell put策略，短期催化剂有望维持股价强势，行权价设置可保持偏激进。",
+    "source": "新浪科技",
+    "verified": true,
+    "keywords": [
+      "小米",
+      "YU7",
+      "小米汽车",
+      "新能源",
+      "雷军"
+    ],
+    "translated": false,
+    "url": "https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkavyui0364423.shtml",
+    "published_date": "2026-12-03",
+    "still_developing": false,
+    "cross_ref": ""
+  },
+  {
+    "id": "87cfe3dd2b8b4004",
+    "tier": 2,
+    "lang": "zh",
+    "markets": [
+      "HK",
+      "A",
+      "US"
+    ],
+    "time": "11:00",
+    "group": "个股",
+    "title": "腾讯/阿里/字节拟将部分英伟达2027采购预算转向国产芯片，混合算力时代开启",
+    "summary": "据媒体引述知情人士消息，腾讯、阿里和字节正调整2027年AI算力预算，拟将部分原定英伟达份额转向燧原科技、天数智芯等国产方案。腾讯考虑将相关预算最多一半转给国内供应商，明年原计划至少投入300亿元采购英伟达芯片。各公司均未官方确认。",
+    "why": "若属实，将实质性影响英伟达对华营收预期（叠加出口管制压力双重利空）；对腾讯而言，国产算力迁移短期有迁移成本，但长期提升算力自主掌控度。腾讯/阿里/英伟达相关期权需关注该消息对波动率的影响。",
+    "source": "新浪微博",
+    "verified": false,
+    "keywords": [
+      "腾讯",
+      "阿里巴巴",
+      "英伟达",
+      "国产芯片",
+      "AI算力",
+      "Nvidia"
+    ],
+    "translated": false,
+    "url": "https://www.sina.cn/weibo/detail/5371869600940131.html",
+    "published_date": "2026-12-03",
+    "still_developing": false,
+    "cross_ref": ""
+  },
+  {
+    "id": "205d5ac15d97a2ec",
     "tier": 2,
     "lang": "en",
-    "markets": ["HK", "US"],
-    "time": "",
+    "markets": [
+      "US"
+    ],
+    "time": "09:00",
     "group": "个股",
-    "title": "Alibaba wins preliminary injunction against Pentagon contract restrictions tied to China blacklist",
-    "summary": "A US federal judge in San Jose granted Alibaba a preliminary injunction, blocking the Pentagon from denying contracts to companies because they do business with Alibaba's lobbying partners. Judge Eumi K. Lee found Alibaba likely to succeed on free-speech grounds. The Chinese military designation itself remains in place as the case continues.",
-    "why": "延续报道：2026-06起诉五角大楼的阶段性进展，法院初步禁令可减轻承包商合规压力，对阿里巴巴企业云/政府合同业务构成利好；但军事名单尚存、最终判决未出，不宜过度解读；期权隐含波动率短期内可能因此小幅回落。",
-    "url": "https://www.scmp.com/news/us/article/3372356/alibaba-wins-preliminary-injunction-against-pentagon-lobbying-rule",
-    "source": "South China Morning Post",
-    "verified": false,
-    "keywords": ["阿里巴巴", "Alibaba", "BABA", "9988.HK"],
-    "published_date": "2026-10-27",
+    "title": "Tesla-SpaceX all-stock merger talks advance toward year-end; Denholm faces proxy-adviser opposition at Dec. 3 annual meeting",
+    "summary": "CLSA upgraded Tesla to Outperform with $520 target citing SpaceX merger potential. WSJ reported the all-stock deal could close by year-end or early 2027; Tesla shareholders would own roughly half the combined entity. At Tesla's Dec. 3 annual meeting, board chair Robyn Denholm — who leads the special committee overseeing merger talks — faces re-election with ISS and Glass Lewis recommending a vote against her, widely watched as a signal of shareholder sentiment on the deal.",
+    "why": "延续报道：12月3日特斯拉年度股东大会举行，Denholm票数结果将成为合并谈判公众信任度的重要信号。SpaceX合并若落地将大幅重塑特斯拉估值框架，对TSLA sell put策略需高度关注尾部事件风险；任何合并公告前后将带来剧烈波动。",
+    "source": "CNBC",
+    "verified": true,
+    "keywords": [
+      "特斯拉",
+      "Tesla",
+      "SpaceX",
+      "合并",
+      "Musk"
+    ],
+    "translated": false,
+    "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-clsa-upgrade.html",
+    "published_date": "2026-11-30",
     "still_developing": true,
+    "cross_ref": ""
+  },
+  {
+    "id": "fa6c7d4b5e1a23cd",
+    "tier": 3,
+    "lang": "zh",
+    "markets": [
+      "HK"
+    ],
+    "time": "12:00",
+    "group": "个股",
+    "title": "腾讯混元Hy4系列单日Tokens调用量首次突破100万亿，刷新历史纪录",
+    "summary": "腾讯混元12月2日宣布，Hy4系列大模型单日Tokens调用量首次突破100万亿，刷新历史纪录。Hy4和Hy4flash分别于11月4日和11月16日发布，新版混元大模型调用需求快速增长，混元总调用量加速提升。",
+    "why": "调用量里程碑印证腾讯AI商业化加速，有助于维持估值支撑；但需注意腾讯同期削减亏损业务、为购置算力腾挪资源，说明对先进芯片依赖度仍高，出口管制风险不容忽视。",
+    "source": "新浪微博",
+    "verified": false,
+    "keywords": [
+      "腾讯",
+      "混元",
+      "AI",
+      "大模型",
+      "WeChat"
+    ],
+    "translated": false,
+    "url": "https://www.sina.cn/weibo/detail/5371764144081852.html",
+    "published_date": "2026-12-02",
+    "still_developing": false,
     "cross_ref": ""
   }
 ]
