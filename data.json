@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-03 13:23 (北京时间)",
+  "updated_at": "2026-12-03 18:15 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,72 +9,221 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-03 13:23 (北京时间)",
-    "new_count": 2,
+    "at": "2026-12-03 18:15 (北京时间)",
+    "new_count": 7,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "fa79c242a33fa575",
-      "tier": 2,
+      "id": "184a41d6a519e271",
+      "tier": 1,
       "lang": "zh",
       "markets": [
         "US"
       ],
-      "time": "2026-12-03",
+      "time": "12:00",
       "group": "大盘头条",
-      "title": "全球市场：美股三大指数涨跌不一 道指日线七连涨 国际原油、金银价格走强",
-      "summary": "美股12月2日收盘：道指+0.6%至51,257.32点（七连涨），标普500 -0.04%至7,401.26点，纳指-0.45%受英伟达拖累。国际金价、银价、布伦特和WTI原油全线上涨。价值股领涨，科技股受监管压力偏弱。",
-      "why": "美股结构分化——道指七连涨反映经济韧性，纳指受科技监管压制，AI芯片板块不确定性上升。对整体Sell Put组合而言，大盘宏观环境偏暖但科技Beta存在拖累风险，波动率定价需关注。",
-      "source": "21世纪经济报道（21财经）",
+      "title": "美联储12月加息25bp概率升至91.2%，花旗预测连续紧缩，ADP就业略弱于预期",
+      "summary": "11月ADP私营就业7.6万人，低于预期8万人；CME美联储观察显示12月9日加息25bp概率91.2%（来自ADP数据公布前的快照）。花旗调整预测，预计12月及2027年1月将连续加息。美国10年期国债收益率重返5%上方，市场加息路径预期进一步升温。",
+      "why": "加息预期升温压制估值，整体隐含波动率可能短期抬升；期权组合宜复核行权价安全边际，尤其关注高估值成长股持仓的被指派风险。",
+      "source": "21世纪经济报道",
       "verified": true,
       "keywords": [
-        "美股",
-        "道指",
-        "纳指",
-        "标普500",
-        "七连涨",
-        "市场综述",
-        "gold",
-        "oil"
+        "美联储",
+        "加息",
+        "ADP就业",
+        "利率",
+        "macro"
       ],
       "translated": false,
-      "url": "https://m.21jingji.com/article/20261203/herald/aa30381b0f35c2d8329136dce150aeb4.html",
-      "published_date": "2026-12-03",
+      "url": "https://m.21jingji.com/article/20261202/herald/b3d2135e32707f11bc78b7d86506e7bb.html",
+      "published_date": "2026-12-02",
       "still_developing": false,
+      "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-03",
       "is_new": true
     },
     {
-      "id": "c260de1dc030c307",
+      "id": "7f869d6bc7cab7a8",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "13:00",
+      "group": "大盘头条",
+      "title": "花旗预测美联储将连续加息，12月+1月均上调25bp，市场博弈2027年Q1进一步收紧",
+      "summary": "花旗最新预测显示，美联储将在12月9日和2027年1月会议上各加息25个基点，市场目前还在博弈2027年一季度是否进一步收紧。此前市场对加息路径的预期仅限于12月单次，连续加息预期为近期新变量。",
+      "why": "连续加息预期重塑权益资产折现率，影响持仓估值及sell put策略安全空间，建议重审明年Q1到期合约的行权价设置。",
+      "source": "21世纪经济报道",
+      "verified": true,
+      "keywords": [
+        "美联储",
+        "加息",
+        "花旗",
+        "利率",
+        "macro"
+      ],
+      "translated": false,
+      "url": "https://m.21jingji.com/article/20261203/herald/6a97f9ef56434ee9313dc85570e105cb.html",
+      "published_date": "2026-12-03",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": true
+    },
+    {
+      "id": "dbaefb011746c473",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "16:30",
+      "group": "大盘头条",
+      "title": "Salesforce Q3 FY27 beats but Q4 revenue guidance misses, shares fall ~11% after hours",
+      "summary": "Salesforce reported Q3 FY2027 adjusted EPS of $4.14 vs. est. $3.44, revenue $11.63B (+13% YoY, est. $11.47B). Q4 revenue guidance of $12.14-12.29B missed the $12.34B consensus; Q4 EPS guide of $3.39-3.41 also trailed $3.56 est. The company raised full-year FY27 revenue forecast. AI-driven growth optimism was tempered; shares fell roughly 11% in extended trading.",
+      "why": "Salesforce weak Q4 guide weighs on broader AI software sentiment; could lift implied vol across SaaS/AI names and affect Palantir and other AI platform positions in the portfolio.",
+      "source": "SEC EDGAR",
+      "verified": true,
+      "keywords": [
+        "Salesforce",
+        "CRM",
+        "AI",
+        "SaaS",
+        "earnings"
+      ],
+      "translated": false,
+      "url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+      "published_date": "2026-12-02",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": true
+    },
+    {
+      "id": "131683370414780b",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "A"
+      ],
+      "time": "17:00",
+      "group": "大盘头条",
+      "title": "A股午后三大指数微幅收跌，创业板指跌0.8%",
+      "summary": "12月3日，A股三大指数收盘均小幅下跌：沪指跌0.1%，深成指跌0.25%，创业板指跌0.8%。中国特种化工集团获批组建，江南化工、北化股份披露实控权将变更为该集团。当日限售股解禁合计市值约223.53亿元，以中国铀业解禁规模最大。",
+      "why": "创业板跌幅较大，科技/消费成长股面临压力；关注A股持仓中解禁减持压力及相关期权保证金变化。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "A股",
+        "创业板",
+        "市场",
+        "解禁"
+      ],
+      "translated": false,
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wkzi.html",
+      "published_date": "2026-12-03",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": true
+    },
+    {
+      "id": "a7164f9d8654f3a5",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "11:00",
+      "group": "大盘头条",
+      "title": "美股AI软件财报分化：Snowflake营收超预期大涨，C3.ai撤回年度指引盘后跌约20%",
+      "summary": "12月2日美股盘后，Snowflake Q3营收$1.74B超预期($1.65B)，股价盘后涨逾10%；同日，C3.ai Q2营收较去年同期下降约29%至$5320万，以转型C3 Code业务模型为由撤回FY2027全年指引，股价盘后跌约20%。道指连涨七日，纳指因英伟达及AI股回调而收跌。",
+      "why": "AI软件商业化节奏分化，企业数据平台强，AI决策软件转型期能见度低；对PLTR持仓的隐含波动率可参考本次市场反应判断期权定价合理性。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "Snowflake",
+        "C3.ai",
+        "AI",
+        "SaaS",
+        "earnings",
+        "美股"
+      ],
+      "translated": false,
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wkcz.html",
+      "published_date": "2026-12-03",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": true
+    },
+    {
+      "id": "87cfe3dd2b8b4004",
       "tier": 2,
       "lang": "zh",
       "markets": [
         "HK",
-        "A"
+        "A",
+        "US"
       ],
-      "time": "2026-12-03",
-      "group": "大盘头条",
-      "title": "港股风向标：恒指跌0.60%至22663点，恒生科技跌1.3%，A股算力半导体领涨",
-      "summary": "港股12月2日收盘：恒生指数-0.60%至22,663.35点；恒生科技指数-1.30%至3,540.35点；国企指数-0.92%。A股方面，半导体与AI算力板块领涨，全市场成交额约1.55万亿元人民币。",
-      "why": "港股受美联储加息预期与中美科技博弈双重压制，恒科指下挫对港股科技持仓不利；A股算力板块走强或与国内AI政策预期有关，可关注相关半导体标的。",
-      "source": "华尔街见闻",
-      "verified": true,
+      "time": "11:00",
+      "group": "个股",
+      "title": "腾讯/阿里/字节拟将部分英伟达2027采购预算转向国产芯片，混合算力时代开启",
+      "summary": "据媒体引述知情人士消息，腾讯、阿里和字节正调整2027年AI算力预算，拟将部分原定英伟达份额转向燧原科技、天数智芯等国产方案。腾讯考虑将相关预算最多一半转给国内供应商，明年原计划至少投入300亿元采购英伟达芯片。各公司均未官方确认。",
+      "why": "若属实，将实质性影响英伟达对华营收预期（叠加出口管制压力双重利空）；对腾讯而言，国产算力迁移短期有迁移成本，但长期提升算力自主掌控度。腾讯/阿里/英伟达相关期权需关注该消息对波动率的影响。",
+      "source": "新浪微博",
+      "verified": false,
       "keywords": [
-        "港股",
-        "恒生指数",
-        "恒生科技",
-        "A股",
-        "算力",
-        "半导体",
-        "市场综述"
+        "腾讯",
+        "阿里巴巴",
+        "英伟达",
+        "国产芯片",
+        "AI算力",
+        "Nvidia"
       ],
       "translated": false,
-      "url": "https://wallstreetcn.com/articles/3787227",
+      "url": "https://www.sina.cn/weibo/detail/5371869600940131.html",
       "published_date": "2026-12-03",
       "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": true
+    },
+    {
+      "id": "fa6c7d4b5e1a23cd",
+      "tier": 3,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "12:00",
+      "group": "个股",
+      "title": "腾讯混元Hy4系列单日Tokens调用量首次突破100万亿，刷新历史纪录",
+      "summary": "腾讯混元12月2日宣布，Hy4系列大模型单日Tokens调用量首次突破100万亿，刷新历史纪录。Hy4和Hy4flash分别于11月4日和11月16日发布，新版混元大模型调用需求快速增长，混元总调用量加速提升。",
+      "why": "调用量里程碑印证腾讯AI商业化加速，有助于维持估值支撑；但需注意腾讯同期削减亏损业务、为购置算力腾挪资源，说明对先进芯片依赖度仍高，出口管制风险不容忽视。",
+      "source": "新浪微博",
+      "verified": false,
+      "keywords": [
+        "腾讯",
+        "混元",
+        "AI",
+        "大模型",
+        "WeChat"
+      ],
+      "translated": false,
+      "url": "https://www.sina.cn/weibo/detail/5371764144081852.html",
+      "published_date": "2026-12-02",
+      "still_developing": false,
+      "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-03",
       "is_new": true
@@ -2627,6 +2776,70 @@
       "id": "156ee63b8163a996",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-02",
+      "is_new": false
+    },
+    {
+      "id": "fa79c242a33fa575",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "2026-12-03",
+      "group": "大盘头条",
+      "title": "全球市场：美股三大指数涨跌不一 道指日线七连涨 国际原油、金银价格走强",
+      "summary": "美股12月2日收盘：道指+0.6%至51,257.32点（七连涨），标普500 -0.04%至7,401.26点，纳指-0.45%受英伟达拖累。国际金价、银价、布伦特和WTI原油全线上涨。价值股领涨，科技股受监管压力偏弱。",
+      "why": "美股结构分化——道指七连涨反映经济韧性，纳指受科技监管压制，AI芯片板块不确定性上升。对整体Sell Put组合而言，大盘宏观环境偏暖但科技Beta存在拖累风险，波动率定价需关注。",
+      "source": "21世纪经济报道（21财经）",
+      "verified": true,
+      "keywords": [
+        "美股",
+        "道指",
+        "纳指",
+        "标普500",
+        "七连涨",
+        "市场综述",
+        "gold",
+        "oil"
+      ],
+      "translated": false,
+      "url": "https://m.21jingji.com/article/20261203/herald/aa30381b0f35c2d8329136dce150aeb4.html",
+      "published_date": "2026-12-03",
+      "still_developing": false,
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
+      "id": "c260de1dc030c307",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK",
+        "A"
+      ],
+      "time": "2026-12-03",
+      "group": "大盘头条",
+      "title": "港股风向标：恒指跌0.60%至22663点，恒生科技跌1.3%，A股算力半导体领涨",
+      "summary": "港股12月2日收盘：恒生指数-0.60%至22,663.35点；恒生科技指数-1.30%至3,540.35点；国企指数-0.92%。A股方面，半导体与AI算力板块领涨，全市场成交额约1.55万亿元人民币。",
+      "why": "港股受美联储加息预期与中美科技博弈双重压制，恒科指下挫对港股科技持仓不利；A股算力板块走强或与国内AI政策预期有关，可关注相关半导体标的。",
+      "source": "华尔街见闻",
+      "verified": true,
+      "keywords": [
+        "港股",
+        "恒生指数",
+        "恒生科技",
+        "A股",
+        "算力",
+        "半导体",
+        "市场综述"
+      ],
+      "translated": false,
+      "url": "https://wallstreetcn.com/articles/3787227",
+      "published_date": "2026-12-03",
+      "still_developing": false,
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
       "is_new": false
     },
     {
