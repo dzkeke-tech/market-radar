@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-03 18:15 (北京时间)",
+  "updated_at": "2026-12-04 08:16 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,531 +9,103 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-03 18:15 (北京时间)",
-    "new_count": 7,
+    "at": "2026-12-04 08:16 (北京时间)",
+    "new_count": 3,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "184a41d6a519e271",
+      "id": "87cb889003579ebb",
       "tier": 1,
       "lang": "zh",
       "markets": [
         "US"
       ],
-      "time": "12:00",
+      "time": "08:00",
       "group": "大盘头条",
-      "title": "美联储12月加息25bp概率升至91.2%，花旗预测连续紧缩，ADP就业略弱于预期",
-      "summary": "11月ADP私营就业7.6万人，低于预期8万人；CME美联储观察显示12月9日加息25bp概率91.2%（来自ADP数据公布前的快照）。花旗调整预测，预计12月及2027年1月将连续加息。美国10年期国债收益率重返5%上方，市场加息路径预期进一步升温。",
-      "why": "加息预期升温压制估值，整体隐含波动率可能短期抬升；期权组合宜复核行权价安全边际，尤其关注高估值成长股持仓的被指派风险。",
-      "source": "21世纪经济报道",
-      "verified": true,
-      "keywords": [
-        "美联储",
-        "加息",
-        "ADP就业",
-        "利率",
-        "macro"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261202/herald/b3d2135e32707f11bc78b7d86506e7bb.html",
-      "published_date": "2026-12-02",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-03",
-      "is_new": true
-    },
-    {
-      "id": "7f869d6bc7cab7a8",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "13:00",
-      "group": "大盘头条",
-      "title": "花旗预测美联储将连续加息，12月+1月均上调25bp，市场博弈2027年Q1进一步收紧",
-      "summary": "花旗最新预测显示，美联储将在12月9日和2027年1月会议上各加息25个基点，市场目前还在博弈2027年一季度是否进一步收紧。此前市场对加息路径的预期仅限于12月单次，连续加息预期为近期新变量。",
-      "why": "连续加息预期重塑权益资产折现率，影响持仓估值及sell put策略安全空间，建议重审明年Q1到期合约的行权价设置。",
-      "source": "21世纪经济报道",
-      "verified": true,
-      "keywords": [
-        "美联储",
-        "加息",
-        "花旗",
-        "利率",
-        "macro"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261203/herald/6a97f9ef56434ee9313dc85570e105cb.html",
-      "published_date": "2026-12-03",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-03",
-      "is_new": true
-    },
-    {
-      "id": "dbaefb011746c473",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "16:30",
-      "group": "大盘头条",
-      "title": "Salesforce Q3 FY27 beats but Q4 revenue guidance misses, shares fall ~11% after hours",
-      "summary": "Salesforce reported Q3 FY2027 adjusted EPS of $4.14 vs. est. $3.44, revenue $11.63B (+13% YoY, est. $11.47B). Q4 revenue guidance of $12.14-12.29B missed the $12.34B consensus; Q4 EPS guide of $3.39-3.41 also trailed $3.56 est. The company raised full-year FY27 revenue forecast. AI-driven growth optimism was tempered; shares fell roughly 11% in extended trading.",
-      "why": "Salesforce weak Q4 guide weighs on broader AI software sentiment; could lift implied vol across SaaS/AI names and affect Palantir and other AI platform positions in the portfolio.",
-      "source": "SEC EDGAR",
-      "verified": true,
-      "keywords": [
-        "Salesforce",
-        "CRM",
-        "AI",
-        "SaaS",
-        "earnings"
-      ],
-      "translated": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm",
-      "published_date": "2026-12-02",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-03",
-      "is_new": true
-    },
-    {
-      "id": "131683370414780b",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "A"
-      ],
-      "time": "17:00",
-      "group": "大盘头条",
-      "title": "A股午后三大指数微幅收跌，创业板指跌0.8%",
-      "summary": "12月3日，A股三大指数收盘均小幅下跌：沪指跌0.1%，深成指跌0.25%，创业板指跌0.8%。中国特种化工集团获批组建，江南化工、北化股份披露实控权将变更为该集团。当日限售股解禁合计市值约223.53亿元，以中国铀业解禁规模最大。",
-      "why": "创业板跌幅较大，科技/消费成长股面临压力；关注A股持仓中解禁减持压力及相关期权保证金变化。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "A股",
-        "创业板",
-        "市场",
-        "解禁"
-      ],
-      "translated": false,
-      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wkzi.html",
-      "published_date": "2026-12-03",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-03",
-      "is_new": true
-    },
-    {
-      "id": "a7164f9d8654f3a5",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "11:00",
-      "group": "大盘头条",
-      "title": "美股AI软件财报分化：Snowflake营收超预期大涨，C3.ai撤回年度指引盘后跌约20%",
-      "summary": "12月2日美股盘后，Snowflake Q3营收$1.74B超预期($1.65B)，股价盘后涨逾10%；同日，C3.ai Q2营收较去年同期下降约29%至$5320万，以转型C3 Code业务模型为由撤回FY2027全年指引，股价盘后跌约20%。道指连涨七日，纳指因英伟达及AI股回调而收跌。",
-      "why": "AI软件商业化节奏分化，企业数据平台强，AI决策软件转型期能见度低；对PLTR持仓的隐含波动率可参考本次市场反应判断期权定价合理性。",
+      "title": "美联储12月加息几无悬念 市场押注12月9日议息加息25基点",
+      "summary": "美联储本轮加息周期最后一次议息会议定于12月8-9日，市场定价加息25基点概率超九成。上周初领失业金人数降至1969年以来最低，支撑加息预期坚定；12月4日发布的11月非农数据成最终关键变量，市场普遍预期新增就业约86-90K，失业率维持4.1%。",
+      "why": "加息落地将直接压制成长股估值倍数，AI/科技持仓面临短期向下压力；sell put策略需关注隐含波动率的节后路径，以及行权价安全边际是否足以覆盖政策不确定性。全球利率风险资产联动效应显著。",
       "source": "新浪财经",
       "verified": false,
       "keywords": [
-        "Snowflake",
-        "C3.ai",
-        "AI",
-        "SaaS",
-        "earnings",
-        "美股"
-      ],
-      "translated": false,
-      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wkcz.html",
-      "published_date": "2026-12-03",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-03",
-      "is_new": true
-    },
-    {
-      "id": "87cfe3dd2b8b4004",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK",
-        "A",
-        "US"
-      ],
-      "time": "11:00",
-      "group": "个股",
-      "title": "腾讯/阿里/字节拟将部分英伟达2027采购预算转向国产芯片，混合算力时代开启",
-      "summary": "据媒体引述知情人士消息，腾讯、阿里和字节正调整2027年AI算力预算，拟将部分原定英伟达份额转向燧原科技、天数智芯等国产方案。腾讯考虑将相关预算最多一半转给国内供应商，明年原计划至少投入300亿元采购英伟达芯片。各公司均未官方确认。",
-      "why": "若属实，将实质性影响英伟达对华营收预期（叠加出口管制压力双重利空）；对腾讯而言，国产算力迁移短期有迁移成本，但长期提升算力自主掌控度。腾讯/阿里/英伟达相关期权需关注该消息对波动率的影响。",
-      "source": "新浪微博",
-      "verified": false,
-      "keywords": [
-        "腾讯",
-        "阿里巴巴",
-        "英伟达",
-        "国产芯片",
-        "AI算力",
-        "Nvidia"
-      ],
-      "translated": false,
-      "url": "https://www.sina.cn/weibo/detail/5371869600940131.html",
-      "published_date": "2026-12-03",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-03",
-      "is_new": true
-    },
-    {
-      "id": "fa6c7d4b5e1a23cd",
-      "tier": 3,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "12:00",
-      "group": "个股",
-      "title": "腾讯混元Hy4系列单日Tokens调用量首次突破100万亿，刷新历史纪录",
-      "summary": "腾讯混元12月2日宣布，Hy4系列大模型单日Tokens调用量首次突破100万亿，刷新历史纪录。Hy4和Hy4flash分别于11月4日和11月16日发布，新版混元大模型调用需求快速增长，混元总调用量加速提升。",
-      "why": "调用量里程碑印证腾讯AI商业化加速，有助于维持估值支撑；但需注意腾讯同期削减亏损业务、为购置算力腾挪资源，说明对先进芯片依赖度仍高，出口管制风险不容忽视。",
-      "source": "新浪微博",
-      "verified": false,
-      "keywords": [
-        "腾讯",
-        "混元",
-        "AI",
-        "大模型",
-        "WeChat"
-      ],
-      "translated": false,
-      "url": "https://www.sina.cn/weibo/detail/5371764144081852.html",
-      "published_date": "2026-12-02",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-03",
-      "is_new": true
-    },
-    {
-      "id": "f08b64a17b6691f4",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "21:30",
-      "group": "大盘头条",
-      "title": "10月PCE同比3.8%、核心PCE3.3%双超预期，美联储12月加息概率约97%",
-      "summary": "美国10月个人消费支出（PCE）价格指数同比上涨3.8%，核心PCE同比3.3%，均高于市场预期，创2023年11月以来新高。据CME美联储观察工具，市场对12月加息25个基点的定价概率约97%。美联储主席沃什此前已明确表示不容忍通胀持续高于目标。",
-      "why": "加息预期锁定对全市场估值形成压制；12月FOMC前持有短期看跌期权的风险偏向下行，sell put需注意行权价选择",
-      "source": "21世纪经济报道",
-      "verified": true,
-      "keywords": [
         "美联储",
-        "PCE",
         "加息",
-        "通胀",
-        "macro"
+        "Fed",
+        "利率",
+        "货币政策",
+        "议息"
       ],
       "translated": false,
-      "url": "https://www.21jingji.com/article/20261125/herald/3f60ac0b5fd022992273a7b6506cd4fd.html",
-      "published_date": "2026-11-25",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrrz0196073.shtml",
+      "published_date": "2026-12-04",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
+      "first_seen": "2026-12-04",
+      "is_new": true
     },
     {
-      "id": "91f51d083ecafb26",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "HK",
-        "A",
-        "US"
-      ],
-      "time": "17:00",
-      "group": "大盘头条",
-      "title": "感恩节美股休市，亚股全线反弹：恒生科技涨2.38%，A股基本平盘；纳斯达克100本月一度进入熊市区域",
-      "summary": "美国因感恩节休市，亚洲市场迎来反弹。恒生指数涨1.81%，恒生科技指数涨2.38%，恒生中国企业指数涨2.07%。A股方面，上证指数微涨0.01%，创业板指涨0.29%，科创50因半导体权重走弱跌1.36%。此前纳斯达克100指数已较10月高点下跌逾20%，一度进入技术性熊市区域。",
-      "why": "港股科技股反弹利好互联网及消费科技持仓；但纳指进入熊市区域对AI板块期权隐含波动率影响深远，covered call到期前需密切关注",
-      "source": "富途牛牛",
-      "verified": false,
-      "keywords": [
-        "港股",
-        "恒生科技",
-        "A股",
-        "纳斯达克",
-        "宏观"
-      ],
-      "translated": false,
-      "url": "https://news.futunn.com/post/1005717396/a-share-market-close-shanghai-composite-index-edges-up-0",
-      "published_date": "2026-11-26",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
-    },
-    {
-      "id": "cf6fae7a1b7911ff",
+      "id": "b9dd7efd43a5feb1",
       "tier": 1,
       "lang": "en",
       "markets": [
         "US"
       ],
-      "time": "09:00",
+      "time": "13:30",
       "group": "大盘头条",
-      "title": "Houthi drone attack on Saudi Arabia's largest oil refinery sends Brent crude up nearly 3% to above $92 a barrel",
-      "summary": "Houthi forces claimed strikes on Saudi Arabia's Ras Tanura oil refinery and Riyadh's financial district on November 25. Saudi Arabia confirmed intercepting four drones over Ras Tanura. Brent crude surged to above $92 per barrel, with some reports placing it near $95 intraday, on higher geopolitical risk premium. Extent of damage to the refinery and impact on Saudi export volumes has not been confirmed.",
-      "why": "油价飙升加剧通胀压力，强化美联储鹰派加息预期；短期对能源板块正面，对科技成长股估值负面",
-      "source": "富途牛牛",
-      "verified": false,
-      "keywords": [
-        "原油",
-        "Brent",
-        "地缘",
-        "macro",
-        "胡塞"
-      ],
-      "translated": false,
-      "url": "https://news.futunn.com/en/post/1005644996/houthi-drone-attack-on-saudi-arabia-s-largest-oil-refinery",
-      "published_date": "2026-11-25",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
-    },
-    {
-      "id": "fa670cda618e8273",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "12:00",
-      "group": "个股",
-      "title": "生死存亡时刻，腾讯AI战略面临深层质疑：元宝承认不及预期，AI重投资压制利润，分析师下调评级",
-      "summary": "腾讯Q3业绩（11月18日发布）显示AI资本开支同比暴增逾500%，自由现金流大幅转负，Non-IFRS经营利润同比下滑6%。管理层在业绩说明会上承认旗下AI应用元宝表现未达初期预期，已大幅削减投入，策略从扩大用户转向能力提升。部分机构随即下调评级，认为AI高投入下回报时间线不确定，叠加美国出口管制对云GPU供应的影响，短期ROI能见度偏低。",
-      "why": "延续报道：腾讯Q3业绩于11月18日发布，该文为11月25日深度分析，新信息：管理层公开承认元宝不及预期、AI战略信心出现动摇，机构下调，对0700.HK持仓影响较大；sell put行权价选择应保守",
-      "source": "21世纪经济报道",
-      "verified": false,
-      "keywords": [
-        "腾讯",
-        "Tencent",
-        "0700.HK",
-        "元宝",
-        "AI",
-        "资本开支"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261125/herald/11fbcdee651466392a637e01b3a14a9a.html",
-      "published_date": "2026-11-25",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
-    },
-    {
-      "id": "2898f32d09faa4f5",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "HK"
-      ],
-      "time": "12:00",
-      "group": "大盘头条",
-      "title": "Asia-Pacific markets rebound Nov 26; Hang Seng +1.9%, Hang Seng Tech +2.6%, tech leads recovery",
-      "summary": "Asia-Pacific equity markets rose broadly on November 26, with the Hang Seng Index gaining approximately 1.9% in morning trading and the Hang Seng Tech Index climbing approximately 2.6%. South Korea's Kospi led regional gains. Markets tracked an overnight Wall Street recovery, with tech and AI stocks rebounding following the prior session's sell-off driven by tariff concerns and hot inflation data. Li Auto's strong Q3 earnings provided additional support to Hong Kong-listed EV and AI stocks. 当日大盘头条确认4条，白名单核实源不足5条，当日确实偏少。",
-      "why": "港股科技板块单日大幅反弹，AI与EV龙头领涨，短线情绪回暖；sell put 策略需关注恒生科技隐含波动率变化，大幅波动前后 IV crush 和 spike 均可能出现。",
+      "title": "November jobs report due Friday — economists expect ~86K-90K payrolls, unemployment steady at 4.1%",
+      "summary": "The November 2026 nonfarm payrolls report is due today (Dec 4) at 8:30am ET — the last major labor reading before the Fed's Dec 8-9 rate decision. Consensus forecasts cluster around 86K-90K new jobs (vs 165K in October), with unemployment expected at 4.1%. ADP private payrolls came in at 76K vs 80K expected.",
+      "why": "非农数据是本周最重要的宏观事件：若数据明显弱于预期（<70K），市场可能重新定价加息路径甚至押注暂停，可能引发债市剧烈波动并波及全球风险资产；若数据接近预期，则基本锁定12月加息。对期权仓位的隐含波动率影响需盘后评估。",
       "source": "CNBC",
-      "verified": true,
+      "verified": false,
       "keywords": [
-        "恒生指数",
-        "港股",
-        "恒生科技",
-        "Hang Seng",
-        "Asia markets",
-        "tech rebound"
+        "非农",
+        "就业",
+        "nonfarm payrolls",
+        "美联储",
+        "宏观",
+        "Fed"
       ],
       "translated": false,
-      "url": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-      "published_date": "2026-11-26",
-      "still_developing": false,
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
-    },
-    {
-      "id": "7e16fd2dc6b88098",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "HK",
-        "US"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "Li Auto Q3 2026: Beats Revenue Guidance, Net Loss Narrows 50%, FCF Turns Positive, Q4 Profitability Guided",
-      "summary": "Li Auto reported Q3 2026 revenue of RMB 28.8bn, above its guidance range of RMB 26.6–28.0bn. Net loss narrowed 50.4% year-over-year to RMB 310M. Free cash flow turned positive at RMB 2.0bn. Vehicle deliveries totaled 110,183 units. Q4 2026 guidance: 110,000–115,000 deliveries, with management targeting a return to profitability. Li Auto shares surged approximately 11.3% in Hong Kong trading on November 25.",
-      "why": "理想汽车利润率回升（毛利率16.7%）、FCF转正是高质量复苏信号；作为EV+大模型相关核心标的，业绩改善对港股EV板块情绪有提振作用；业绩超预期后 IV 收缩，可关注 sell put 时机。",
-      "source": "Li Auto Investor Relations",
-      "verified": true,
-      "keywords": [
-        "Li Auto",
-        "理想汽车",
-        "LI",
-        "EV",
-        "Q3 earnings",
-        "earnings beat",
-        "FCF"
-      ],
-      "translated": false,
-      "url": "https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-announces-unaudited-third-quarter-2026-financial",
-      "published_date": "2026-11-25",
-      "still_developing": false,
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
-    },
-    {
-      "id": "1a0efe11307e04f3",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "09:00",
-      "group": "个股",
-      "title": "腾讯大股东Prosus CEO：AI将产生重大影响，对腾讯极为看好，不会再减持腾讯",
-      "summary": "Prosus首席执行官Fabricio Bloisi在业绩发布会上表示，AI将对行业产生重大影响，对腾讯（0700.HK）极为看好，认为腾讯有望在AI竞争中脱颖而出，相比美国科技股其估值仍有提升空间。Bloisi还表示，Prosus将通过出售其他资产进行股份回购，尽量避免进一步减持腾讯股份。",
-      "why": "大股东公开表态不减持并背书腾讯AI前景，短期可能提振市场情绪；Prosus减持压力减轻对腾讯股价支撑有正面意义，持有腾讯期权仓位者可关注隐含波动率变化。",
-      "source": "第一财经",
-      "verified": true,
-      "keywords": [
-        "腾讯",
-        "Tencent",
-        "0700.HK",
-        "Prosus",
-        "大股东",
-        "AI",
-        "减持"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261125/herald/98106561e6ff8b93f3136e52c16244d0.html",
-      "published_date": "2026-11-25",
-      "still_developing": false,
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
-    },
-    {
-      "id": "382458efab8f77f2",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "美股感恩节前夕大幅震荡：纳指100一度跌破历史高位20%逼近技术性熊市，英伟达重挫近4%",
-      "summary": "11月25日（感恩节前夕）美股大幅震荡，纳斯达克100指数盘中一度较历史收盘高点下跌逾20%，逼近技术性熊市门槛，随后低位买盘入场回升。三大指数收盘分化：道指涨0.33%，标普500跌0.25%，纳指跌0.62%。费城半导体指数大幅承压，英伟达收跌约4%（盘中一度跌近9%）；亚马逊跌3.14%。11月26日（感恩节）美股全日休市，27日提前至下午1点收盘，流动性偏低。",
-      "why": "纳指100技术性熊市确认将压制科技股估值；感恩节前后低流动性放大波动，卖出期权的时间价值消耗在此期间加速，但Gamma风险也同步上升，须警惕隐波跳升侵蚀权利金收益。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "纳斯达克100",
-        "英伟达",
-        "芯片股",
-        "美股",
-        "感恩节"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/roll/2026-11-26/doc-inizzftt3828986.shtml",
-      "published_date": "2026-11-26",
-      "still_developing": false,
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "published_date": "2026-12-03",
+      "still_developing": true,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
+      "first_seen": "2026-12-04",
+      "is_new": true
     },
     {
-      "id": "9f6f68c376e8c4f2",
-      "tier": 1,
-      "lang": "zh",
+      "id": "86599dd598a96770",
+      "tier": 2,
+      "lang": "en",
       "markets": [
-        "US"
+        "HK"
       ],
       "time": "10:00",
       "group": "大盘头条",
-      "title": "S&P将英伟达AA评级列入负面信用观察，管治风险与出口管控隐患引发降级警告",
-      "summary": "标普全球评级11月25日将英伟达AA级发行人评级及高级无担保债务评级列入负面信用观察，观察期约90天。理由包括：董事会独立性薄弱、长期任职董事多、缺乏正式继任计划，以及中国出口管控合规存在潜在不确定性。若下调最多一档至AA-，仍属投资级。英伟达5年期信用违约互换（CDS）利差升至历史高点147个基点。",
-      "why": "信用降级警告将压制机构资金流入，同时治理争议拉高隐含波动率（NVDA盘中波动近9%印证）；卖出NVDA Put的投资者须评估隐波跳升是否需要调整行权价或平仓。",
-      "source": "Bloomberg / S&P Global",
-      "verified": false,
-      "keywords": [
-        "英伟达",
-        "NVDA",
-        "S&P",
-        "信用评级",
-        "管治"
-      ],
-      "translated": false,
-      "url": "https://www.bloomberg.com/news/articles/2026-11-25/s-p-says-it-may-downgrade-nvidia-s-ratings-on-governance-worries",
-      "published_date": "2026-11-25",
-      "still_developing": false,
-      "cross_ref": "https://uk.finance.yahoo.com/news/p-global-warns-nvidia-credit-205320758.html",
-      "_url_check": "主源 bloomberg.com 不可机检，cross_ref URLError",
-      "first_seen": "2026-11-26",
-      "is_new": false
-    },
-    {
-      "id": "fc7716a2e50bce2e",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "09:00",
-      "group": "个股",
-      "title": "理想汽车Q3 2026业绩超预期：收入288亿元人民币高于指引上限，非GAAP亏损收窄68.6%，股价涨约11%",
-      "summary": "理想汽车（LI/2015.HK）2026年11月25日公布Q3业绩：总收入约288亿元人民币（约43亿美元），超出公司指引266–280亿元上限；Q3交付99,964辆汽车，接近指引上限；GAAP净亏损3.097亿元人民币，非GAAP净亏损1.129亿元人民币，同比大幅收窄68.6%，优于此前市场预期。业绩推动美股ADS盘后上涨约11%。",
-      "why": "亏损持续快速收窄，收入超预期——若Q4毛利率进一步改善或交付量提速，可能触发估值重估；股价大涨11%意味着持有或卖出Put的投资者均需重新评估行权价合理性。",
-      "source": "理想汽车（SEC 6-K 2026-11-25）",
+      "title": "HKEX weighs 15½-hour trading day, proposes early morning and evening sessions in consultation paper",
+      "summary": "HKEX published a discussion paper on Dec 3 proposing to extend securities trading to up to 15.5 hours per day by adding an early morning session (6am-9am) and an evening session (6pm-1am next day), up from the current 5.5 hours. The public consultation closes January 29, 2027. No decision has been made yet.",
+      "why": "港交所交易时段延长将显著改善港股与美欧市场的价格联动效率，有望吸引更多国际机构参与；若获批，港股流动性将大幅提升，对长期持有港股仓位的投资者和港股期权市场均有正面意义；日内波动率分布结构也将发生变化。",
+      "source": "SCMP",
       "verified": true,
       "keywords": [
-        "理想汽车",
-        "LI",
-        "2015.HK",
-        "电动车",
-        "Q3业绩"
+        "港交所",
+        "HKEX",
+        "交易时段",
+        "港股",
+        "流动性"
       ],
       "translated": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/0001791706/000110465926131768/tm2630657d1_ex99-1.htm",
-      "published_date": "2026-11-25",
+      "url": "https://www.scmp.com/business/markets/article/3376740/hkex-weighs-15-1/2-hour-trading-day-amid-turf-war-over-nasdaqs-nearly-round-clock-plan",
+      "published_date": "2026-12-03",
       "still_developing": false,
-      "cross_ref": "",
+      "cross_ref": "https://m.21jingji.com/article/20261203/herald/2386bacd58f9b50d586eb5cebb859d28.html",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
+      "first_seen": "2026-12-04",
+      "is_new": true
     },
     {
       "id": "315b8610cec69f60",
@@ -1575,6 +1147,66 @@
       "is_new": false
     },
     {
+      "id": "184a41d6a519e271",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "12:00",
+      "group": "大盘头条",
+      "title": "美联储12月加息25bp概率升至91.2%，花旗预测连续紧缩，ADP就业略弱于预期",
+      "summary": "11月ADP私营就业7.6万人，低于预期8万人；CME美联储观察显示12月9日加息25bp概率91.2%（来自ADP数据公布前的快照）。花旗调整预测，预计12月及2027年1月将连续加息。美国10年期国债收益率重返5%上方，市场加息路径预期进一步升温。",
+      "why": "加息预期升温压制估值，整体隐含波动率可能短期抬升；期权组合宜复核行权价安全边际，尤其关注高估值成长股持仓的被指派风险。",
+      "source": "21世纪经济报道",
+      "verified": true,
+      "keywords": [
+        "美联储",
+        "加息",
+        "ADP就业",
+        "利率",
+        "macro"
+      ],
+      "translated": false,
+      "url": "https://m.21jingji.com/article/20261202/herald/b3d2135e32707f11bc78b7d86506e7bb.html",
+      "published_date": "2026-12-02",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
+      "id": "7f869d6bc7cab7a8",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "13:00",
+      "group": "大盘头条",
+      "title": "花旗预测美联储将连续加息，12月+1月均上调25bp，市场博弈2027年Q1进一步收紧",
+      "summary": "花旗最新预测显示，美联储将在12月9日和2027年1月会议上各加息25个基点，市场目前还在博弈2027年一季度是否进一步收紧。此前市场对加息路径的预期仅限于12月单次，连续加息预期为近期新变量。",
+      "why": "连续加息预期重塑权益资产折现率，影响持仓估值及sell put策略安全空间，建议重审明年Q1到期合约的行权价设置。",
+      "source": "21世纪经济报道",
+      "verified": true,
+      "keywords": [
+        "美联储",
+        "加息",
+        "花旗",
+        "利率",
+        "macro"
+      ],
+      "translated": false,
+      "url": "https://m.21jingji.com/article/20261203/herald/6a97f9ef56434ee9313dc85570e105cb.html",
+      "published_date": "2026-12-03",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
       "id": "8b44689a632b3732",
       "tier": 1,
       "lang": "zh",
@@ -1665,157 +1297,6 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-03",
-      "is_new": false
-    },
-    {
-      "id": "233ca8021dbec7d9",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "10:00",
-      "group": "大盘头条",
-      "title": "黄金大幅修正：COMEX期金较11月9日高点逾4100美元下跌约15%，机构：12月美联储决议是下一关键节点",
-      "summary": "COMEX黄金期货11月9日高点约4,129美元/盎司，受美联储加息预期升温、美元走强双重打压，价格持续下行，11月25日盘中低点约3,457美元/盎司，累计跌幅逾15%。国内机构认为，黄金技术面深度超卖，但在12月美联储会议前下行风险仍在。",
-      "why": "对老铺黄金（6181.HK）构成直接压力；若黄金继续走弱，持有老铺黄金者需评估下行风险；对sell put行权价选择形成制约",
-      "source": "21世纪经济报道",
-      "verified": false,
-      "keywords": [
-        "黄金",
-        "金价",
-        "老铺黄金",
-        "美联储",
-        "macro"
-      ],
-      "translated": false,
-      "url": "https://www.21jingji.com/article/20261126/herald/462ee612f57f394f0246257c5fa9ee64.html",
-      "published_date": "2026-11-26",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
-    },
-    {
-      "id": "3c67be8615de384e",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "13:00",
-      "group": "大盘头条",
-      "title": "港股科网龙头卖空仓位骤降：腾讯卖空股数单日大跌70%，小米、阿里、快手同步回落",
-      "summary": "11月25日，腾讯控股卖空股数由24日的565万股骤降至170万股，降幅约70%；阿里巴巴、小米、快手卖空规模同步明显萎缩。空头仓位大幅回落通常是短线空头获利回吐或市场情绪改善的早期信号。",
-      "why": "港股科技股空头仓位集体回落，配合今日恒生科技+2.38%的反弹走势，对腾讯、小米、阿里等标的短期情绪利好；sell put可关注近期行权价支撑力度",
-      "source": "21世纪经济报道",
-      "verified": false,
-      "keywords": [
-        "腾讯",
-        "阿里巴巴",
-        "小米",
-        "港股",
-        "卖空"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261126/herald/d65b046085e125392d52903f489880e2.html",
-      "published_date": "2026-11-26",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
-    },
-    {
-      "id": "284f5b8ce02006df",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "HK"
-      ],
-      "time": "10:00",
-      "group": "个股",
-      "title": "Laopu Gold (6181.HK) falls ~3% on gold price weakness; down ~56% year-to-date",
-      "summary": "Laopu Gold (6181.HK) dropped approximately 3% in recent trading, weighed down by weakness in gold prices. The stock has fallen approximately 56% year-to-date. The company's zero-hedging policy means its performance is closely tied to gold price movements, amplifying both upside and downside versus hedged peers. JPMorgan maintained a Buy rating with a HKD 400 target price, noting no second price increase was planned in the near term.",
-      "why": "老铺黄金零对冲策略放大金价波动对股价的影响；金价若持续低迷，sell put风险较大；若金价触底反弹，标的弹性也较大，波动率策略需密切跟踪黄金走势。",
-      "source": "富途牛牛",
-      "verified": false,
-      "keywords": [
-        "老铺黄金",
-        "Laopu Gold",
-        "6181.HK",
-        "黄金",
-        "金价",
-        "JPMorgan"
-      ],
-      "translated": false,
-      "url": "https://news.futunn.com/en/post/1005576495/hk-stock-market-watch-laopu-gold-06181-falls-nearly-3",
-      "published_date": "2026-11-25",
-      "still_developing": false,
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
-    },
-    {
-      "id": "ed0084b4e063e5cd",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "11:00",
-      "group": "大盘头条",
-      "title": "英伟达SEC 8-K正式确认：董事会恢复黄仁勋CEO职务，同步成立国家安全与出口管控监督委员会",
-      "summary": "英伟达11月23日在SEC提交8-K文件，官方宣布董事会已恢复黄仁勋担任总裁、CEO及董事职务，称已获美国政府高层背书、确认复职不构成国家安全风险；董事会主席Harvey Jones留任，Colette Kress重回CFO职位。公司同日宣布成立国家安全与出口管控监督委员会，由独立董事Suzanne Nora Johnson主持；针对黄仁勋的调查将继续进行至完成。",
-      "why": "延续报道：黄仁勋11月12日辞职，11月23日SEC 8-K正式确认复职，11月25日标普已因此事采取信用评级行动，事件仍在发酵；公司治理不确定性短期内将持续压制股价估值。",
-      "source": "英伟达（SEC 8-K 2026-11-23）",
-      "verified": true,
-      "keywords": [
-        "英伟达",
-        "NVDA",
-        "黄仁勋",
-        "CEO",
-        "国家安全"
-      ],
-      "translated": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
-      "published_date": "2026-11-23",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
-      "is_new": false
-    },
-    {
-      "id": "d5756f2b39c4ac96",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "08:30",
-      "group": "大盘头条",
-      "title": "中概股金龙指数涨1.87%，BOSS直聘大涨逾12%、理想汽车涨11%，中国资产逆势走强",
-      "summary": "11月25日美股盘中，尽管整体市场受科技股重创，纳斯达克中国金龙指数逆市上涨1.87%。BOSS直聘（Kanzhun）大涨逾12%，理想汽车涨约11%（同日公布Q3业绩），中国资产整体表现稳健，形成与美股主板的明显分化。",
-      "why": "港股美股中概股在美股整体下行背景下逆势走强，说明机构资金对中国资产有独立信心；持有港股消费与科技标的的投资者无需过度担忧本轮美国芯片股调整的传染效应。",
-      "source": "Longbridge",
-      "verified": false,
-      "keywords": [
-        "中概股",
-        "金龙指数",
-        "BOSS直聘",
-        "理想汽车",
-        "中国资产"
-      ],
-      "translated": false,
-      "url": "https://longbridge.com/en/news/306832692",
-      "published_date": "2026-11-26",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-26",
       "is_new": false
     },
     {
@@ -2779,6 +2260,129 @@
       "is_new": false
     },
     {
+      "id": "dbaefb011746c473",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "16:30",
+      "group": "大盘头条",
+      "title": "Salesforce Q3 FY27 beats but Q4 revenue guidance misses, shares fall ~11% after hours",
+      "summary": "Salesforce reported Q3 FY2027 adjusted EPS of $4.14 vs. est. $3.44, revenue $11.63B (+13% YoY, est. $11.47B). Q4 revenue guidance of $12.14-12.29B missed the $12.34B consensus; Q4 EPS guide of $3.39-3.41 also trailed $3.56 est. The company raised full-year FY27 revenue forecast. AI-driven growth optimism was tempered; shares fell roughly 11% in extended trading.",
+      "why": "Salesforce weak Q4 guide weighs on broader AI software sentiment; could lift implied vol across SaaS/AI names and affect Palantir and other AI platform positions in the portfolio.",
+      "source": "SEC EDGAR",
+      "verified": true,
+      "keywords": [
+        "Salesforce",
+        "CRM",
+        "AI",
+        "SaaS",
+        "earnings"
+      ],
+      "translated": false,
+      "url": "https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+      "published_date": "2026-12-02",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
+      "id": "131683370414780b",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "A"
+      ],
+      "time": "17:00",
+      "group": "大盘头条",
+      "title": "A股午后三大指数微幅收跌，创业板指跌0.8%",
+      "summary": "12月3日，A股三大指数收盘均小幅下跌：沪指跌0.1%，深成指跌0.25%，创业板指跌0.8%。中国特种化工集团获批组建，江南化工、北化股份披露实控权将变更为该集团。当日限售股解禁合计市值约223.53亿元，以中国铀业解禁规模最大。",
+      "why": "创业板跌幅较大，科技/消费成长股面临压力；关注A股持仓中解禁减持压力及相关期权保证金变化。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "A股",
+        "创业板",
+        "市场",
+        "解禁"
+      ],
+      "translated": false,
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wkzi.html",
+      "published_date": "2026-12-03",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
+      "id": "a7164f9d8654f3a5",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "11:00",
+      "group": "大盘头条",
+      "title": "美股AI软件财报分化：Snowflake营收超预期大涨，C3.ai撤回年度指引盘后跌约20%",
+      "summary": "12月2日美股盘后，Snowflake Q3营收$1.74B超预期($1.65B)，股价盘后涨逾10%；同日，C3.ai Q2营收较去年同期下降约29%至$5320万，以转型C3 Code业务模型为由撤回FY2027全年指引，股价盘后跌约20%。道指连涨七日，纳指因英伟达及AI股回调而收跌。",
+      "why": "AI软件商业化节奏分化，企业数据平台强，AI决策软件转型期能见度低；对PLTR持仓的隐含波动率可参考本次市场反应判断期权定价合理性。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "Snowflake",
+        "C3.ai",
+        "AI",
+        "SaaS",
+        "earnings",
+        "美股"
+      ],
+      "translated": false,
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wkcz.html",
+      "published_date": "2026-12-03",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
+      "id": "87cfe3dd2b8b4004",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK",
+        "A",
+        "US"
+      ],
+      "time": "11:00",
+      "group": "个股",
+      "title": "腾讯/阿里/字节拟将部分英伟达2027采购预算转向国产芯片，混合算力时代开启",
+      "summary": "据媒体引述知情人士消息，腾讯、阿里和字节正调整2027年AI算力预算，拟将部分原定英伟达份额转向燧原科技、天数智芯等国产方案。腾讯考虑将相关预算最多一半转给国内供应商，明年原计划至少投入300亿元采购英伟达芯片。各公司均未官方确认。",
+      "why": "若属实，将实质性影响英伟达对华营收预期（叠加出口管制压力双重利空）；对腾讯而言，国产算力迁移短期有迁移成本，但长期提升算力自主掌控度。腾讯/阿里/英伟达相关期权需关注该消息对波动率的影响。",
+      "source": "新浪微博",
+      "verified": false,
+      "keywords": [
+        "腾讯",
+        "阿里巴巴",
+        "英伟达",
+        "国产芯片",
+        "AI算力",
+        "Nvidia"
+      ],
+      "translated": false,
+      "url": "https://www.sina.cn/weibo/detail/5371869600940131.html",
+      "published_date": "2026-12-03",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
       "id": "fa79c242a33fa575",
       "tier": 2,
       "lang": "zh",
@@ -3118,6 +2722,36 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-01",
+      "is_new": false
+    },
+    {
+      "id": "fa6c7d4b5e1a23cd",
+      "tier": 3,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "12:00",
+      "group": "个股",
+      "title": "腾讯混元Hy4系列单日Tokens调用量首次突破100万亿，刷新历史纪录",
+      "summary": "腾讯混元12月2日宣布，Hy4系列大模型单日Tokens调用量首次突破100万亿，刷新历史纪录。Hy4和Hy4flash分别于11月4日和11月16日发布，新版混元大模型调用需求快速增长，混元总调用量加速提升。",
+      "why": "调用量里程碑印证腾讯AI商业化加速，有助于维持估值支撑；但需注意腾讯同期削减亏损业务、为购置算力腾挪资源，说明对先进芯片依赖度仍高，出口管制风险不容忽视。",
+      "source": "新浪微博",
+      "verified": false,
+      "keywords": [
+        "腾讯",
+        "混元",
+        "AI",
+        "大模型",
+        "WeChat"
+      ],
+      "translated": false,
+      "url": "https://www.sina.cn/weibo/detail/5371764144081852.html",
+      "published_date": "2026-12-02",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-03",
       "is_new": false
     }
   ]
