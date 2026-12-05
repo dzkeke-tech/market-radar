@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-04 18:17 (北京时间)",
+  "updated_at": "2026-12-05 08:16 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,402 +9,76 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-04 18:17 (北京时间)",
-    "new_count": 5,
+    "at": "2026-12-05 08:16 (北京时间)",
+    "new_count": 2,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "828bc0472345f0e5",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "09:00",
-      "group": "大盘头条",
-      "title": "港交所发布讨论文件，拟新增早晨（6-9时）及晚间（18时-翌日凌晨1时）交易时段",
-      "summary": "港交所12月3日发布市场讨论文件，提出在现有5.5小时交易时段外新增两个时段：早晨时段（06:00-09:00）和晚间时段（18:00-翌日01:00），合计可延长约10小时至15.5小时。午休安排不在讨论范围内。意见征集截至2027年1月29日，当前尚无实施时间表。",
-      "why": "港股交易时间若大幅延长将改变流动性分布，增加做市成本，并可能影响港股（腾讯、泡泡玛特、小米、美团等）的隐含波动率定价机制；sell put仓位需关注时段扩展后流动性薄弱时段的滑点风险。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "港交所",
-        "交易时间",
-        "港股",
-        "HK"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkawfaf0307680.shtml",
-      "published_date": "2026-12-03",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": true
-    },
-    {
-      "id": "7c4d194db6a62714",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "08:30",
-      "group": "大盘头条",
-      "title": "特斯拉与SpaceX合并谈判据悉加速，目标圣诞节前宣布交易",
-      "summary": "据知情人士，特斯拉与SpaceX正进行激烈谈判，目标在圣诞节前就条款达成协议。特斯拉董事会主席Robyn Denholm确认谈判正在推进但无法保证成功。两家公司均已成立特别委员会，马斯克因利益冲突不直接参与。SpaceX估值约1.9万亿美元，特斯拉约1.7万亿美元，合并后体量约3.5万亿美元。",
-      "why": "若合并落地将催生全球最大科技集团之一，TSLA短期隐含波动率将急剧上升；持有TSLA仓位的covered call需密切关注行权区间并考虑提前平仓或调整行权价。消息为知情人士说法，尚无官方确认，verified=false。",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "特斯拉",
-        "Tesla",
-        "TSLA",
-        "SpaceX",
-        "马斯克",
-        "Musk"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/wm/2026-12-04/doc-inkaxtck8647342.shtml",
-      "published_date": "2026-12-04",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": true
-    },
-    {
-      "id": "c7df1bc92a661190",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "10:00",
-      "group": "大盘头条",
-      "title": "Anthropic（ANT.US）确认12月21日加入纳斯达克100，摩根大通估计将引逾120亿美元被动买盘",
-      "summary": "纳斯达克宣布Anthropic（代码ANT）将于12月21日纳入纳斯达克100指数，适用快速纳入规定（fast-entry rule），为继SpaceX之后第二例。纳斯达克将于12月11日收盘后公布完整年度调整名单。摩根大通分析师Min Moon在原文中估计相关被动基金将带来逾120亿美元的配置需求。",
-      "why": "Anthropic纳入纳斯达克100是AI板块里程碑事件，被动买盘将在12月21日前集中入场；对持有NVDA、谷歌等AI仓位有间接带动效应，同时可能推高AI板块整体波动率，影响相关sell put机会窗口。",
-      "source": "21财经",
-      "verified": true,
-      "keywords": [
-        "Anthropic",
-        "纳斯达克100",
-        "AI",
-        "美股",
-        "ANT"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261204/herald/da6f09856b1310724ec38a83ab8deba5.html",
-      "published_date": "2026-12-04",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": true
-    },
-    {
-      "id": "39db7fe568ae0074",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "07:00",
-      "group": "大盘头条",
-      "title": "【早报】美股光通信及存储板块夜盘全线大涨；特朗普呼吁美联储降息；黄金走强，原油大跌",
-      "summary": "21财经12月4日早报：美股夜盘，光通信及存储板块全线大涨；特朗普公开呼吁美联储应降低利率，与市场对12月9-10日议息会议加息的普遍预期形成对立；国际油价大幅下跌，黄金价格走强。",
-      "why": "光通信/存储大涨对SK海力士、美光等存储仓位有指引意义；特朗普促降息与美联储鹰派立场（当前利率3.75%-4.00%，市场普遍预期本月加息至4.00%-4.25%）形成博弈，12月议息会议前市场不确定性加大；黄金走强利好老铺黄金（06181.HK）。注：本轮英伟达听证（CNBC原文）及美联储加息预期（新浪财经原文）两条id已在seen.json中，导致大盘头条本轮实际新增4条，特此说明。",
-      "source": "21财经",
-      "verified": false,
-      "keywords": [
-        "美股",
-        "光通信",
-        "存储",
-        "特朗普",
-        "美联储",
-        "黄金",
-        "原油"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261204/herald/0f9ad58acf87bf3ff4af7010d5788bb5.html",
-      "published_date": "2026-12-04",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": true
-    },
-    {
-      "id": "841764d028e23fdc",
-      "tier": 3,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "11:00",
-      "group": "个股",
-      "title": "小米12月新品密集亮相：小米18系列本月发布，AI眼镜Pro或12月10日推出",
-      "summary": "小米集团卢伟冰确认小米18旗舰系列及4款家电旗舰新品将于本月集中发布；据报道小米AI眼镜Pro可能于12月10日推出，官方旗舰店已开启预约。此外，YU7 GT车型价格将于2027年1月1日起上涨2万元人民币。",
-      "why": "新品密集发布期通常带动1810.HK情绪短期走高；YU7 GT涨价反映定价力，可关注汽车业务对估值的正面信号；对持有小米仓位的covered call，需评估发布窗口期波动率上升风险。",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "小米",
-        "Xiaomi",
-        "1810.HK",
-        "小米18",
-        "AI眼镜",
-        "YU7",
-        "雷军"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkaxtci1868227.shtml",
-      "published_date": "2026-12-04",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": true
-    },
-    {
-      "id": "315b8610cec69f60",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "A",
-        "HK"
-      ],
-      "time": "13:00",
-      "group": "大盘头条",
-      "title": "国常会首提「国家队」稳市，A股创业板指涨11.61%，科创50涨超15%",
-      "summary": "11月27日国务院常务会议研究深化资本市场投融资综合改革，首次在国常会新闻稿中出现「国家队」表述，提出加力发挥「国家队」稳市作用、优化中央汇金类平准基金功能，并要求推动上市公司加大分红回购力度、完善中长期资金入市支持政策。消息于午间发布，午后A股大幅拉升：沪指涨3.73%，深证成指涨7.24%，创业板指涨11.61%，科创50涨超15%，全市成交额2.02万亿元，超5300只个股飘红。",
-      "why": "顶层政策稳市信号创新高度，「国家队」首入国常会新闻稿，或推动保险资金、社保基金、企业年金加速入市；短期market beta大幅上行，持有A股/港股多头仓位受益；高beta科技名单短期做空压力减小，covered call 执行价可考虑上调。",
-      "source": "澎湃新闻",
-      "verified": true,
-      "keywords": [
-        "国常会",
-        "A股",
-        "创业板",
-        "国家队",
-        "资本市场"
-      ],
-      "translated": false,
-      "url": "https://www.thepaper.cn/newsDetail_forward_34574976",
-      "published_date": "2026-11-27",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "22b4e4e601d0ad9d",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "16:30",
-      "group": "大盘头条",
-      "title": "恒生科技指数收涨6.45%，恒指涨2.1%，受国常会政策及关税缓和双重提振",
-      "summary": "11月27日港股大幅走强，恒生科技指数收涨6.45%至3637.88点，为今年以来单日最大涨幅之一；恒生指数收涨2.11%至22694点；主板成交额2571亿港元，北水净流入46亿元。科技、半导体、光通信板块领涨，驱动因素为国常会稳市表态叠加全球关税担忧边际缓和。本周恒指累涨1.27%，恒科指数累涨3.61%。",
-      "why": "港股科技名单（腾讯、阿里、美团、小米等）整体大涨，持仓多头受益；高隐含波动率背景下sell put 权利金丰厚，但需注意大涨后若转头回落可能迅速降低权利金价值；关注是否有政策持续兑现以支撑涨幅。",
-      "source": "21财经",
-      "verified": true,
-      "keywords": [
-        "恒生科技",
-        "港股",
-        "恒生指数",
-        "国常会"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261127/herald/34ef04c5c3ba508fd865a3ddca7d107e.html",
-      "published_date": "2026-11-27",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "f1cd4e40b1683650",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "07:00",
-      "group": "大盘头条",
-      "title": "美联储12月加息几成定局，机构预测利率峰值4.25%-4.75%",
-      "summary": "多位美联储官员释放鹰派信号，市场定价12月加息25bp概率超90%（CME FedWatch数据）。10月会议维持3.75%-4%不变，两票支持加息。高盛、摩根士丹利、瑞银预测2026年12月及2027年3月各再加息25bp，峰值4.25%-4.5%；摩根大通、美银、德银预测峰值更高，达4.5%-4.75%。通胀居高不下、就业接近57年低点为加息提供支撑。",
-      "why": "加息预期升温对高估值科技股估值形成持续压制；无风险利率上行同时提高sell put 策略的理论支撑价值，但也加大正股下行压力——需再评估持仓标的的利率敏感性；12月9-10日FOMC会议是关键观察节点。",
-      "source": "21财经",
-      "verified": true,
-      "keywords": [
-        "美联储",
-        "加息",
-        "宏观",
-        "利率",
-        "FOMC"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261127/e94dedf51a93908276d9f92d22fd939f.html",
-      "published_date": "2026-11-27",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "02d65ac20e4b9535",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US",
-        "HK",
-        "A"
-      ],
-      "time": "08:30",
-      "group": "大盘头条",
-      "title": "美国拟对中国等14个贸易伙伴征收新Section 301关税，中国面临最高约40%税率",
-      "summary": "美国USTR完成8个月产能过剩调查后，于11月25-26日提议对包括中国、欧盟、日本、韩国、越南等14个贸易伙伴启动新Section 301关税。中国面临最高约40%税率，欧盟、韩国、台湾约15%。方案尚在意见征询阶段，最快明年1月生效；中国警告避免「关税战」，欧盟拒绝接受前提。",
-      "why": "全球贸易格局重大冲击，涉及中国出口赛道；港股、A股对外需敏感标的承压，消费科技赛道受双向影响；关税不确定性可能推高隐含波动率，影响期权策略定价，宜适当增加安全边际。",
-      "source": "CNBC",
-      "verified": false,
-      "keywords": [
-        "Section 301",
-        "关税「, 」美中贸易「, 」贸易战「, 」宏观"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/11/26/us-tariffs-hike-trade-agreement.html",
-      "published_date": "2026-11-26",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "2db9fe244458646f",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "08:35",
-      "group": "大盘头条",
-      "title": "美联储褐皮书出炉显示通胀具粘性，12月8-9日议息加息25bp预期几成定局",
-      "summary": "美联储11月26日发布褐皮书，显示经济温和增长、通胀具粘性，10月核心PCE同比+3.3%超预期，三季度实际GDP年化增长4.3%。市场对12月加息25bp的概率定价极高；理事沃勒提出可考虑加息50bp，纽约联储主席称不需要「戏剧性动作」。高盛预计首次降息延至2027年12月。",
-      "why": "美联储紧缩路径直接压制成长股估值，高利率周期延续增强港元联系汇率压力。对sell put策略而言，更高的无风险利率支撑期权权利金水平，但需警惕加息超预期带来的市场回调。",
-      "source": "21世纪经济报道",
-      "verified": true,
-      "keywords": [
-        "美联储「, 」加息",
-        "FOMC",
-        "利率「, 」褐皮书「, 」宏观"
-      ],
-      "translated": false,
-      "url": "https://www.21jingji.com/article/20261126/herald/3e88e037ea70f88cbad8f4beb1fc816e.html",
-      "published_date": "2026-11-26",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "2b8b0d157081ae6b",
+      "id": "6d873e0e9df8ff3a",
       "tier": 1,
       "lang": "en",
       "markets": [
         "US"
       ],
-      "time": "08:50",
-      "group": "个股",
-      "title": "Nvidia brought Jensen Huang back. But the investigations aren't over",
-      "summary": "Nvidia reinstated Jensen Huang as President and CEO on Nov. 23, 11 days after his resignation amid a spy scandal. Moody's lowered its outlook on Nvidia from positive to stable citing governance uncertainty. SEC has opened a civil inquiry into Nvidia's investor disclosures. California AG has also issued an investigative subpoena.",
-      "why": "延续报道：黄仁勋复职及多重调查仍在持续发酵。NVDA是AI芯片核心标的，管理层不确定性与监管风险叠加导致股价剧烈波动；高波动利好期权卖方权利金，但需警惕重大调查结果导致的缺口下行风险，建议维持低delta的sell put策略、增加安全边际。",
+      "time": "12:30",
+      "group": "大盘头条",
+      "title": "OpenAI revenue said to fall short of Q4 target, sparking global AI selloff",
+      "summary": "WSJ reported OpenAI's annualized revenue was ~$50B as of late November, roughly 20% below its internal Q4 target, with growth stalling since end of Q3. Nasdaq 100 futures fell 2.2%, semiconductor/AI ETFs dropped ~5%, and Bitcoin fell below $50,000 for the first time since 2024. November non-farm payrolls shed 6,000 jobs, complicating the Fed's rate path.",
+      "why": "AI板块系统性回调；半导体/存储ETF大跌约5%对英伟达、美光等持仓构成压力；比特币跌破5万美元属近两年新低，Circle/USDC相关波动率急升；11月非农意外转负，对下周FOMC加息路径产生不确定性。",
+      "source": "CoinDesk",
+      "verified": false,
+      "keywords": [
+        "AI芯片",
+        "英伟达",
+        "Nvidia",
+        "NVDA",
+        "Circle",
+        "USDC",
+        "比特币",
+        "美联储"
+      ],
+      "translated": false,
+      "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+      "published_date": "2026-12-04",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-05",
+      "is_new": true
+    },
+    {
+      "id": "a342564d531d34ac",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "09:00",
+      "group": "大盘头条",
+      "title": "How the U.S. crackdown on China is reshaping the market for Nvidia's chips",
+      "summary": "New US rules tighten limits on Chinese companies' remote access to Nvidia GPU compute at overseas data centres. Nvidia GPUs once earmarked for Chinese clients are being remarketed to other providers. Congressional lawmakers are demanding Nvidia submit customer info, shipment destinations and tax details by December 14.",
+      "why": "英伟达（NVDA）中国市场被彻底封锁，算力租赁需求重新流向非中国服务商；国会审查带来合规不确定性，收入下调风险可能未完全定价；短期sell put须注意下行风险。",
       "source": "CNBC",
       "verified": false,
       "keywords": [
         "英伟达",
+        "Nvidia",
         "NVDA",
-        "黄仁勋",
-        "SEC",
-        "AI芯片「, 」监管「, 」穆迪"
+        "GPU",
+        "AI芯片",
+        "数据中心",
+        "出口管制"
       ],
       "translated": false,
-      "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ceo-return.html",
-      "published_date": "2026-11-24",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "e648927bf1e42944",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "12:10",
-      "group": "个股",
-      "title": "美团三季度业绩今日盘后公布，盘中涨逾5%，市场预期业绩扭亏为盈",
-      "summary": "美团（3690.HK）定于11月27日港股收盘后公布三季度业绩。市场预期营收约1130亿元（同比+18%~19%），调整后净利润约21亿元（同比大幅扭亏），毛利率预期约31.6%。盘中股价涨逾5%，显示市场对业绩好转有较大期待。",
-      "why": "美团是核心港股持仓，三季度能否实现盈利扭转是关键观察点；若业绩超预期，股价上涨利好持仓，同时为covered call提供行权机会。期权持仓者需高度关注盘后结果可能带来的大幅波动。",
-      "source": "富途牛牛",
-      "verified": false,
-      "keywords": [
-        "美团「, 」三季度「, 」业绩「, 」港股「, 」外卖「, 」即时零售"
-      ],
-      "translated": false,
-      "url": "https://news.futunn.com/en/post/1005802004/hong-kong-stocks-move-meituan-w-03690-rises-over-5",
-      "published_date": "2026-11-27",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+      "published_date": "2026-12-03",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "1e67f5e53bf4997b",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US",
-        "HK",
-        "A"
-      ],
-      "time": "08:26",
-      "group": "大盘头条",
-      "title": "Trump Expands Section 301 Tariffs on 14 Trading Partners, Rattling Global Markets",
-      "summary": "The Trump administration announced Section 301 tariff expansion targeting 14 trading partners, escalating trade tensions ahead of the year-end. The measures raise import costs across consumer goods and technology products, directly threatening Chinese cross-border e-commerce platforms (Temu/PDD, Alibaba) and pressuring risk assets globally.",
-      "why": "宏观：Section 301条款关税直接压制中概股与港股，尤其是拼多多/Temu、阿里跨境业务；叠加年底美联储加息预期，对科技股估值构成双重压力；关税范围扩大至14个贸易伙伴意味着供应链成本全面上升，不利于消费板块。",
-      "url": "https://www.cnbc.com/2026/11/25/us-tariffs-trump-section-301.html",
-      "source": "CNBC",
-      "verified": false,
-      "keywords": [
-        "关税",
-        "贸易战",
-        "Section 301",
-        "拼多多",
-        "Temu",
-        "阿里巴巴",
-        "宏观"
-      ],
-      "published_date": "2026-11-25",
-      "still_developing": false,
-      "cross_ref": "",
-      "translated": false,
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
+      "first_seen": "2026-12-05",
+      "is_new": true
     },
     {
       "id": "e42b35a21e8195ac",
@@ -1362,6 +1036,66 @@
       "is_new": false
     },
     {
+      "id": "828bc0472345f0e5",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "09:00",
+      "group": "大盘头条",
+      "title": "港交所发布讨论文件，拟新增早晨（6-9时）及晚间（18时-翌日凌晨1时）交易时段",
+      "summary": "港交所12月3日发布市场讨论文件，提出在现有5.5小时交易时段外新增两个时段：早晨时段（06:00-09:00）和晚间时段（18:00-翌日01:00），合计可延长约10小时至15.5小时。午休安排不在讨论范围内。意见征集截至2027年1月29日，当前尚无实施时间表。",
+      "why": "港股交易时间若大幅延长将改变流动性分布，增加做市成本，并可能影响港股（腾讯、泡泡玛特、小米、美团等）的隐含波动率定价机制；sell put仓位需关注时段扩展后流动性薄弱时段的滑点风险。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "港交所",
+        "交易时间",
+        "港股",
+        "HK"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkawfaf0307680.shtml",
+      "published_date": "2026-12-03",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-04",
+      "is_new": false
+    },
+    {
+      "id": "7c4d194db6a62714",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "08:30",
+      "group": "大盘头条",
+      "title": "特斯拉与SpaceX合并谈判据悉加速，目标圣诞节前宣布交易",
+      "summary": "据知情人士，特斯拉与SpaceX正进行激烈谈判，目标在圣诞节前就条款达成协议。特斯拉董事会主席Robyn Denholm确认谈判正在推进但无法保证成功。两家公司均已成立特别委员会，马斯克因利益冲突不直接参与。SpaceX估值约1.9万亿美元，特斯拉约1.7万亿美元，合并后体量约3.5万亿美元。",
+      "why": "若合并落地将催生全球最大科技集团之一，TSLA短期隐含波动率将急剧上升；持有TSLA仓位的covered call需密切关注行权区间并考虑提前平仓或调整行权价。消息为知情人士说法，尚无官方确认，verified=false。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "特斯拉",
+        "Tesla",
+        "TSLA",
+        "SpaceX",
+        "马斯克",
+        "Musk"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/wm/2026-12-04/doc-inkaxtck8647342.shtml",
+      "published_date": "2026-12-04",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-04",
+      "is_new": false
+    },
+    {
       "id": "a614f5746f2eb90f",
       "tier": 1,
       "lang": "en",
@@ -1486,183 +1220,6 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "ac22be8de91566cc",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "16:00",
-      "group": "大盘头条",
-      "title": "AI stocks sink again on Nov 25; Anthropic struggles to hold above IPO price as November shapes up as worst month for tech in years",
-      "summary": "US tech stocks fell sharply on Nov 25 as investor concerns over AI spending returns and Fed rate hike expectations mounted. Nvidia fell 3.9% to $149.30. Anthropic, which IPO'd Nov 19 at $83, has struggled to stay above its issue price. November is tracking as the worst month for technology stocks in recent years, driven by fears of a premature end to the AI datacenter boom, SEC and regulatory scrutiny of Nvidia, and persistent inflation data.",
-      "why": "AI科技股本月持续抛售压制持仓中的NVDA和整个科技名单；高隐含波动率背景下sell put 权利金丰厚但行权风险同步升高；Anthropic破发是市场对AI投资回报预期降温的信号，需重新审视AI相关持仓的中期估值假设。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "英伟达",
-        "Nvidia",
-        "NVDA",
-        "AI",
-        "科技股",
-        "美股",
-        "Anthropic"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html",
-      "published_date": "2026-11-25",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "62bdeb72533b2d8c",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "08:40",
-      "group": "大盘头条",
-      "title": "Global stocks rally as investors shrug off U.S. tariffs and AI jitters to 'fish for bargains'",
-      "summary": "Global equities rose on Thanksgiving holiday Thursday despite new U.S. tariff proposals and AI-spending concerns. Germany's DAX +1.9%, Japan's Nikkei +0.9%, France's CAC +1.8%. Investors bought AI-linked tech stocks on the dip, though some gains were pared by profit-taking toward session end.",
-      "why": "全球市场对关税冲击消化好于预期，AI科技股反弹利好港股恒科指持仓，可能阶段性压缩sell put保护价值；但波动性仍高，期权隐含波动率维持偏高水平，宜留意后续意见征询期的市场反应。",
-      "source": "CNBC",
-      "verified": false,
-      "keywords": [
-        "全球股市「, 」感恩节",
-        "AI科技股「, 」反弹「, 」关税「, 」美股"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/11/26/stock-markets-today-.html",
-      "published_date": "2026-11-26",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "16365ef987451aaa",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "A"
-      ],
-      "time": "12:00",
-      "group": "大盘头条",
-      "title": "A股科技板块全面爆发，科创50涨约3.8%，半导体设备ETF大涨6%",
-      "summary": "11月27日午盘，A股科技板块全线大涨：科创50指数涨约3.79%，北证50涨约3.66%，半导体设备ETF涨幅扩大至6%，华为昇腾、HBM、华为云等概念股走强。两市合计成交额约9205亿元，放量明显。",
-      "why": "半导体板块大涨与持仓的SK海力士HBM主题高度相关，A股科技浪潮可能带动港股恒科指同向运动，对相关标的期权持仓有潜在正面影响；但科技股高波动也可能扩大期权定价风险。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "A股「, 」半导体「, 」科创50",
-        "科技板块",
-        "HBM",
-        "华为昇腾"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/jjxw/2026-11-27/doc-inkacvhq5640574.shtml",
-      "published_date": "2026-11-27",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "0316a8ccf5269316",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "12:05",
-      "group": "大盘头条",
-      "title": "港股午盘回暖，恒生科技指数大幅上涨，腾讯、理想盘中走强",
-      "summary": "11月27日午盘，港股整体回暖，恒生科技指数大幅上涨，科技股领涨；腾讯控股（0700.HK）、理想汽车盘中明显走强。A股冲高后回落震荡，港股表现相对强于内地。南向资金延续净买入态势。",
-      "why": "港股科技股回暖直接利好核心持仓（腾讯等），恒科指上涨有助于covered call期权标的价格支撑；若连续反弹则需关注call被行权的风险，可考虑适时上调行权价。",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "港股「, 」恒生科技「, 」腾讯「, 」南向资金「, 」恒科指"
-      ],
-      "translated": false,
-      "url": "https://k.sina.cn/article_5953189932_162d6782c06705584j.html",
-      "published_date": "2026-11-27",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "430df44b1fb2fdcd",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK",
-        "A"
-      ],
-      "time": "08:26",
-      "group": "大盘头条",
-      "title": "金银遭遇深度回调，贵金属板块普遍承压",
-      "summary": "11月27日，受美元走强及特朗普关税预期影响，金银大幅回调，贵金属板块整体承压。黄金期货跌幅显著，直接影响港股贵金属概念股走势，老铺黄金(6181.HK)等相关标的面临较大估值压力。",
-      "why": "直接影响老铺黄金(6181.HK)等贵金属概念股估值；金价急跌是大宗商品情绪风向标，对港股资源及消费升级板块均构成压力；关注金价技术支撑位是否有效",
-      "url": "https://www.21jingji.com/article/20261127/be29a1be05f952eecc62a6c5e741eec9.html",
-      "source": "21世纪经济报道",
-      "verified": false,
-      "keywords": [
-        "黄金",
-        "金价",
-        "贵金属",
-        "老铺黄金",
-        "大宗商品"
-      ],
-      "published_date": "2026-11-27",
-      "still_developing": false,
-      "cross_ref": "",
-      "translated": false,
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
-      "is_new": false
-    },
-    {
-      "id": "279e54a15b67bfd2",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK",
-        "A"
-      ],
-      "time": "08:26",
-      "group": "大盘头条",
-      "title": "港A股市11月26日整体反弹，主要指数收复部分失地",
-      "summary": "11月26日，港股与A股市场整体回暖，主要指数小幅反弹，逢低买入情绪推动短线修复。但市场仍面临特朗普关税压力及美联储12月加息预期等中期不利因素，反弹持续性存疑。",
-      "why": "反映短期市场情绪改善，但关税与货币政策不确定性未消；对港股科技股及消费股的Sell Put策略而言，反弹提供了评估仓位的窗口，建议结合期权隐含波动率判断短线风险",
-      "url": "https://21jingji.com/article/20261126/herald/67a0a502099d2423f3744acf97b8dc40.html",
-      "source": "21世纪经济报道",
-      "verified": false,
-      "keywords": [
-        "港股",
-        "A股",
-        "恒生指数",
-        "市场行情",
-        "宏观"
-      ],
-      "published_date": "2026-11-26",
-      "still_developing": false,
-      "cross_ref": "",
-      "translated": false,
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
       "is_new": false
     },
     {
@@ -2726,6 +2283,68 @@
       "is_new": false
     },
     {
+      "id": "c7df1bc92a661190",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "10:00",
+      "group": "大盘头条",
+      "title": "Anthropic（ANT.US）确认12月21日加入纳斯达克100，摩根大通估计将引逾120亿美元被动买盘",
+      "summary": "纳斯达克宣布Anthropic（代码ANT）将于12月21日纳入纳斯达克100指数，适用快速纳入规定（fast-entry rule），为继SpaceX之后第二例。纳斯达克将于12月11日收盘后公布完整年度调整名单。摩根大通分析师Min Moon在原文中估计相关被动基金将带来逾120亿美元的配置需求。",
+      "why": "Anthropic纳入纳斯达克100是AI板块里程碑事件，被动买盘将在12月21日前集中入场；对持有NVDA、谷歌等AI仓位有间接带动效应，同时可能推高AI板块整体波动率，影响相关sell put机会窗口。",
+      "source": "21财经",
+      "verified": true,
+      "keywords": [
+        "Anthropic",
+        "纳斯达克100",
+        "AI",
+        "美股",
+        "ANT"
+      ],
+      "translated": false,
+      "url": "https://m.21jingji.com/article/20261204/herald/da6f09856b1310724ec38a83ab8deba5.html",
+      "published_date": "2026-12-04",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-04",
+      "is_new": false
+    },
+    {
+      "id": "39db7fe568ae0074",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "07:00",
+      "group": "大盘头条",
+      "title": "【早报】美股光通信及存储板块夜盘全线大涨；特朗普呼吁美联储降息；黄金走强，原油大跌",
+      "summary": "21财经12月4日早报：美股夜盘，光通信及存储板块全线大涨；特朗普公开呼吁美联储应降低利率，与市场对12月9-10日议息会议加息的普遍预期形成对立；国际油价大幅下跌，黄金价格走强。",
+      "why": "光通信/存储大涨对SK海力士、美光等存储仓位有指引意义；特朗普促降息与美联储鹰派立场（当前利率3.75%-4.00%，市场普遍预期本月加息至4.00%-4.25%）形成博弈，12月议息会议前市场不确定性加大；黄金走强利好老铺黄金（06181.HK）。注：本轮英伟达听证（CNBC原文）及美联储加息预期（新浪财经原文）两条id已在seen.json中，导致大盘头条本轮实际新增4条，特此说明。",
+      "source": "21财经",
+      "verified": false,
+      "keywords": [
+        "美股",
+        "光通信",
+        "存储",
+        "特朗普",
+        "美联储",
+        "黄金",
+        "原油"
+      ],
+      "translated": false,
+      "url": "https://m.21jingji.com/article/20261204/herald/0f9ad58acf87bf3ff4af7010d5788bb5.html",
+      "published_date": "2026-12-04",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-04",
+      "is_new": false
+    },
+    {
       "id": "c1d0af23140a1e1b",
       "tier": 2,
       "lang": "en",
@@ -2849,39 +2468,6 @@
       "cross_ref": "https://m.21jingji.com/article/20261203/herald/2386bacd58f9b50d586eb5cebb859d28.html",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "5688c8032bd5017b",
-      "tier": 3,
-      "lang": "zh",
-      "markets": [
-        "US",
-        "HK",
-        "A"
-      ],
-      "time": "08:26",
-      "group": "大盘头条",
-      "title": "格隆汇11.26盘前：感恩节周美市流动性偏低，港A美股多重宏观压力并存",
-      "summary": "格隆汇11月26日盘前要点梳理港股、A股及美股投资者需关注的重大事件。美国感恩节（11月27日）导致美股交投清淡，市场核心关注特朗普301条款关税冲击、美联储12月加息预期及大宗商品（黄金）大幅回调带来的结构性压力。",
-      "why": "市场节奏：感恩节后进入年底流动性最弱时段，低流动性环境下宏观冲击可能放大价格波动；关税与加息双重压力持续，期权隐含波动率定价需动态调整",
-      "url": "https://m.gelonghui.com/p/3265415",
-      "source": "格隆汇",
-      "verified": false,
-      "keywords": [
-        "宏观",
-        "感恩节",
-        "港股",
-        "A股",
-        "美股",
-        "市场行情"
-      ],
-      "published_date": "2026-11-26",
-      "still_developing": false,
-      "cross_ref": "",
-      "translated": false,
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-27",
       "is_new": false
     },
     {
@@ -3067,6 +2653,38 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-03",
+      "is_new": false
+    },
+    {
+      "id": "841764d028e23fdc",
+      "tier": 3,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "11:00",
+      "group": "个股",
+      "title": "小米12月新品密集亮相：小米18系列本月发布，AI眼镜Pro或12月10日推出",
+      "summary": "小米集团卢伟冰确认小米18旗舰系列及4款家电旗舰新品将于本月集中发布；据报道小米AI眼镜Pro可能于12月10日推出，官方旗舰店已开启预约。此外，YU7 GT车型价格将于2027年1月1日起上涨2万元人民币。",
+      "why": "新品密集发布期通常带动1810.HK情绪短期走高；YU7 GT涨价反映定价力，可关注汽车业务对估值的正面信号；对持有小米仓位的covered call，需评估发布窗口期波动率上升风险。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "小米",
+        "Xiaomi",
+        "1810.HK",
+        "小米18",
+        "AI眼镜",
+        "YU7",
+        "雷军"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkaxtci1868227.shtml",
+      "published_date": "2026-12-04",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-04",
       "is_new": false
     },
     {
