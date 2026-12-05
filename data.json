@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-05 08:16 (北京时间)",
+  "updated_at": "2026-12-05 13:23 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,38 +9,32 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-05 08:16 (北京时间)",
-    "new_count": 2,
+    "at": "2026-12-05 13:23 (北京时间)",
+    "new_count": 5,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "6d873e0e9df8ff3a",
+      "id": "b1dbc236e7ba830f",
       "tier": 1,
       "lang": "en",
       "markets": [
         "US"
       ],
-      "time": "12:30",
+      "time": "08:30",
       "group": "大盘头条",
-      "title": "OpenAI revenue said to fall short of Q4 target, sparking global AI selloff",
-      "summary": "WSJ reported OpenAI's annualized revenue was ~$50B as of late November, roughly 20% below its internal Q4 target, with growth stalling since end of Q3. Nasdaq 100 futures fell 2.2%, semiconductor/AI ETFs dropped ~5%, and Bitcoin fell below $50,000 for the first time since 2024. November non-farm payrolls shed 6,000 jobs, complicating the Fed's rate path.",
-      "why": "AI板块系统性回调；半导体/存储ETF大跌约5%对英伟达、美光等持仓构成压力；比特币跌破5万美元属近两年新低，Circle/USDC相关波动率急升；11月非农意外转负，对下周FOMC加息路径产生不确定性。",
-      "source": "CoinDesk",
-      "verified": false,
+      "title": "U.S. November Payrolls Drop 6,000, Missing Forecasts by Wide Margin",
+      "summary": "U.S. employers shed 6,000 jobs in November, far below the consensus estimate of +86,000, the Bureau of Labor Statistics reported Friday. Prior months' figures were revised down by a combined 78,000. The unemployment rate edged to 4.0%, partly reflecting labor force contraction.",
+      "why": "非农大幅低预期，市场对美国经济下行担忧升温；但美联储仍在加息周期（12月9日加息仍为大概率），就业疲软与货币紧缩并存或推升波动率；对sell put策略需警惕隐含波动率进一步上升，尤其是高杠杆消费/科技仓位。",
+      "source": "CNBC",
+      "verified": true,
       "keywords": [
-        "AI芯片",
-        "英伟达",
-        "Nvidia",
-        "NVDA",
-        "Circle",
-        "USDC",
-        "比特币",
-        "美联储"
+        "宏观",
+        "macro"
       ],
       "translated": false,
-      "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
       "published_date": "2026-12-04",
       "still_developing": false,
       "cross_ref": "",
@@ -49,31 +43,116 @@
       "is_new": true
     },
     {
-      "id": "a342564d531d34ac",
+      "id": "3c09039e51965f34",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "06:00",
+      "group": "大盘头条",
+      "title": "英伟达确认推迟提交季度财报：内控存在重大缺陷，股价大跌约8%",
+      "summary": "英伟达确认无法按时提交第三财季10-Q报告，披露内控存在重大缺陷，原因是始于11月8日的独立董事会调查尚未结束；调查范围涉及CEO黄仁勋（已于11月23日复任）相关往来事项及可能的出口管制违规问题。这是该公司近20年来首次未能按时提交季报，股价单日跌约8%。",
+      "why": "内控重大缺陷叠加CEO调查，NVDA股价暴跌约8%；对NVDA covered call策略构成重大冲击，隐含波动率将飙升；若调查确认出口管制违规，将对整个AI芯片供应链构成系统性风险；近期仍应保守持仓，密切跟进调查进展。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "英伟达",
+        "NVDA",
+        "GPU",
+        "AI芯片",
+        "数据中心"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazrvm5160837.shtml",
+      "published_date": "2026-12-05",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-05",
+      "is_new": true
+    },
+    {
+      "id": "1f126dfc6dfe55cc",
       "tier": 1,
       "lang": "en",
       "markets": [
         "US"
       ],
-      "time": "09:00",
+      "time": "17:00",
       "group": "大盘头条",
-      "title": "How the U.S. crackdown on China is reshaping the market for Nvidia's chips",
-      "summary": "New US rules tighten limits on Chinese companies' remote access to Nvidia GPU compute at overseas data centres. Nvidia GPUs once earmarked for Chinese clients are being remarketed to other providers. Congressional lawmakers are demanding Nvidia submit customer info, shipment destinations and tax details by December 14.",
-      "why": "英伟达（NVDA）中国市场被彻底封锁，算力租赁需求重新流向非中国服务商；国会审查带来合规不确定性，收入下调风险可能未完全定价；短期sell put须注意下行风险。",
-      "source": "CNBC",
+      "title": "OpenAI Revenue Miss Triggers Selloff in AI Stocks",
+      "summary": "The Wall Street Journal reported OpenAI ended November about 20% below its internal Q4 revenue target, with annualized revenue of approximately $50B — flat from two months earlier. This triggered a broad selloff across AI and chip stocks: Nasdaq fell 2.37%, the Philadelphia Semiconductor Index dropped 6.4%, and S&P 500 fell 1.47%.",
+      "why": "OpenAI营收失速引发市场对AI资本支出回报率的系统性怀疑，AI硬件/基础设施板块遭遇集体抛售；对NVDA、AMD等持仓或sell put策略需高度警惕短期隐含波动率暴涨；同时需评估持仓的AI收入敞口。",
+      "source": "CoinDesk",
       "verified": false,
       "keywords": [
+        "AI",
+        "科技",
         "英伟达",
-        "Nvidia",
-        "NVDA",
-        "GPU",
-        "AI芯片",
-        "数据中心",
-        "出口管制"
+        "NVDA"
       ],
       "translated": false,
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
-      "published_date": "2026-12-03",
+      "url": "https://www.coindesk.com/video/openai-revenue-miss-triggers-selloff-in-ai-stocks",
+      "published_date": "2026-12-04",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-05",
+      "is_new": true
+    },
+    {
+      "id": "0ed16ee2804d1f5a",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "00:00",
+      "group": "大盘头条",
+      "title": "美联储12月加息几无悬念，分歧转向节奏与终点",
+      "summary": "美联储将于12月8-9日召开议息会议，市场定价加息25个基点概率超97%（CME FedWatch数据），若成行联邦基金利率目标区间将升至4.00%至4.25%。主席Kevin Warsh（2026年5月就任）将于美东时间12月9日下午2:30主持新闻发布会，措辞是后续加息路径的关键信号。",
+      "why": "加息本身已基本price in；焦点转向沃什是否释放2027年继续加息的鹰派信号（部分委员倾向更激进节奏）；若措辞偏鹰则将进一步压制高估值成长股，对期权卖方策略需评估加息预期差对隐含波动率的影响。",
+      "source": "界面新闻",
+      "verified": false,
+      "keywords": [
+        "美联储",
+        "宏观",
+        "macro",
+        "加息",
+        "利率"
+      ],
+      "translated": false,
+      "url": "https://m.jiemian.com/article/15375747.html",
+      "published_date": "2026-12-04",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-05",
+      "is_new": true
+    },
+    {
+      "id": "c3c9a510610ea0b9",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "纳斯达克等美股交易所12月7日起启动每天23小时、每周5天交易",
+      "summary": "纳斯达克、纽交所等多家美国交易所将于12月7日（本周一）起启动每周5天、每天23小时的新交易安排，从周日晚9点开始直至周五晚8点，每天只有1小时维护暂停；港交所亦在推进延长交易时间，与美股近24小时交易趋势呼应。",
+      "why": "23小时/5天交易制度对亚洲投资者影响深远：美港股市场重叠时间大幅增加，实时对冲和套利窗口拓宽；但持仓风险暴露时间拉长，期权的theta衰减和日内流动性节奏将发生结构性变化，需重新评估持仓管理策略。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "宏观",
+        "市场结构"
+      ],
+      "translated": false,
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wof7.html",
+      "published_date": "2026-12-05",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
@@ -1220,6 +1299,71 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-04",
+      "is_new": false
+    },
+    {
+      "id": "6d873e0e9df8ff3a",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "12:30",
+      "group": "大盘头条",
+      "title": "OpenAI revenue said to fall short of Q4 target, sparking global AI selloff",
+      "summary": "WSJ reported OpenAI's annualized revenue was ~$50B as of late November, roughly 20% below its internal Q4 target, with growth stalling since end of Q3. Nasdaq 100 futures fell 2.2%, semiconductor/AI ETFs dropped ~5%, and Bitcoin fell below $50,000 for the first time since 2024. November non-farm payrolls shed 6,000 jobs, complicating the Fed's rate path.",
+      "why": "AI板块系统性回调；半导体/存储ETF大跌约5%对英伟达、美光等持仓构成压力；比特币跌破5万美元属近两年新低，Circle/USDC相关波动率急升；11月非农意外转负，对下周FOMC加息路径产生不确定性。",
+      "source": "CoinDesk",
+      "verified": false,
+      "keywords": [
+        "AI芯片",
+        "英伟达",
+        "Nvidia",
+        "NVDA",
+        "Circle",
+        "USDC",
+        "比特币",
+        "美联储"
+      ],
+      "translated": false,
+      "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+      "published_date": "2026-12-04",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-05",
+      "is_new": false
+    },
+    {
+      "id": "a342564d531d34ac",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "09:00",
+      "group": "大盘头条",
+      "title": "How the U.S. crackdown on China is reshaping the market for Nvidia's chips",
+      "summary": "New US rules tighten limits on Chinese companies' remote access to Nvidia GPU compute at overseas data centres. Nvidia GPUs once earmarked for Chinese clients are being remarketed to other providers. Congressional lawmakers are demanding Nvidia submit customer info, shipment destinations and tax details by December 14.",
+      "why": "英伟达（NVDA）中国市场被彻底封锁，算力租赁需求重新流向非中国服务商；国会审查带来合规不确定性，收入下调风险可能未完全定价；短期sell put须注意下行风险。",
+      "source": "CNBC",
+      "verified": false,
+      "keywords": [
+        "英伟达",
+        "Nvidia",
+        "NVDA",
+        "GPU",
+        "AI芯片",
+        "数据中心",
+        "出口管制"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html",
+      "published_date": "2026-12-03",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-05",
       "is_new": false
     },
     {
