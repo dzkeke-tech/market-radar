@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-06 13:15 (北京时间)",
+  "updated_at": "2026-12-06 18:21 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,132 +9,102 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-06 13:15 (北京时间)",
-    "new_count": 6,
+    "at": "2026-12-06 18:21 (北京时间)",
+    "new_count": 5,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "f96aa24f5a7eafb0",
+      "id": "58bf9e3145692550",
       "tier": 1,
       "lang": "en",
       "markets": [
         "US",
         "HK"
       ],
-      "time": "00:00",
+      "time": "09:30",
       "group": "大盘头条",
-      "title": "Nvidia delays 10-Q filing, discloses material weakness in internal controls; shares fall 7.81%",
-      "summary": "Nvidia filed an NT 10-Q on December 4 disclosing it cannot timely submit its quarterly report due to material weaknesses in internal financial controls. The board opened an independent investigation in November into CEO Jensen Huang's relationship with a former Megaspeed executive. Nvidia's audit committee said prior management conclusions and PwC's audit opinion on internal controls 'should no longer be relied upon.' Shares fell 7.81% to $138.81; the company said the 10-Q should be submitted by December 9.",
-      "why": "英伟达内控重大缺陷叠加CEO调查，核心AI算力标的信用受损；纳指当日跌2.37%，SK海力士、美光、闪迪等关联标的普跌4-6%。12月9日10-Q补交日与美联储会议同日，属双重催化，持有AI算力链标的的 sell put 策略需关注隐含波动率急升风险。",
+      "title": "Bitcoin developers race to fix quantum threat: 9 engineers target quantum-resistant signature upgrade by end of January 2027",
+      "summary": "Following Bitcoin's quantum-driven crash to ~$42K on Dec 4, CNBC reports 9 core Bitcoin developers have committed to deploying a quantum-resistant cryptographic signature standard before end of January 2027. The team is racing to upgrade the protocol before theoretical quantum attacks become practical.",
+      "why": "加密货币量子风险已成为近期市场波动核心因子（Dec 4单日触发$3.79B爆仓）；开发者给出1月底修复时间表，若按期推进将显著缓解市场恐慌；对Circle(CRCL)、BTC现货及相关期权IV均有直接影响，密切跟踪进展。",
       "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "英伟达",
-        "Nvidia",
-        "NVDA",
-        "10-Q",
-        "内控"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-      "published_date": "2026-12-04",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-06",
-      "is_new": true
-    },
-    {
-      "id": "a0d35d2ced9ec3fd",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US",
-        "HK",
-        "A"
-      ],
-      "time": "00:00",
-      "group": "大盘头条",
-      "title": "负非农难逆加息剧本！美联储12月9日议息市场定价97%概率加息25BP至4.00-4.25%",
-      "summary": "美国11月非农就业人数减少6000人，远低于预期，30年来罕见负值，但分析师认为数据不足以阻止美联储本轮加息。利率期货市场（Kalshi）定价12月9日加息25基点的概率约97%，届时联邦基金目标利率区间将升至4.00%-4.25%。会议将于美东时间12月9日下午2点公布决议及最新经济预测。",
-      "why": "加息至4.00-4.25%区间为近年高位，美元资产吸引力进一步提升；期权市场对本周隐含波动率定价较高，sell put策略持仓需关注美联储新闻发布会措辞，以及次日英伟达国会听证的叠加冲击。",
-      "source": "21世纪经济报道",
-      "verified": true,
-      "keywords": [
-        "美联储",
-        "加息",
-        "FOMC",
-        "非农就业",
-        "利率"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261206/herald/ad0d7e2beeffd182037f44297f58733b.html",
-      "published_date": "2026-12-06",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-06",
-      "is_new": true
-    },
-    {
-      "id": "edef7298e0bd0dee",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "00:00",
-      "group": "大盘头条",
-      "title": "Bitcoin plunges to ~$42,000 as quantum-computing fears trigger $3.79B in crypto liquidations",
-      "summary": "Bitcoin fell to approximately $41,700-$43,000 on December 4-5, losing roughly 17% from recent levels. Market participants cited fears that advances in quantum computing or AI could threaten Bitcoin's cryptographic security. US spot bitcoin ETFs saw $715.6M in net outflows on Thursday alone, and total crypto liquidations reached $3.79 billion. The Fear and Greed index fell to 8 (extreme fear). Analysts are watching the $40,000 support level.",
-      "why": "比特币暴跌17%直接冲击Circle(CRCL)/USDC相关持仓；整体加密市场极度悲观可能波及高beta成长股和相关衍生品；比特币ETF持续净流出是重要市场结构信号。",
-      "source": "CoinDesk",
       "verified": true,
       "keywords": [
         "比特币",
         "bitcoin",
-        "Circle",
-        "USDC",
-        "CRCL",
+        "BTC",
+        "量子计算",
+        "quantum",
         "加密货币",
-        "量子计算"
+        "crypto"
       ],
       "translated": false,
-      "url": "https://coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
       "published_date": "2026-12-04",
-      "still_developing": true,
+      "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-06",
       "is_new": true
     },
     {
-      "id": "059a593dc4b959fd",
+      "id": "42061d181469c84a",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "09:00",
+      "group": "个股",
+      "title": "蜜雪冰城(02097.HK)以5亿元战略入股砺思星深AI基金，间接持有DeepSeek股权",
+      "summary": "蜜雪冰城宣布以5亿元人民币战略入股砺思星深AI基金，通过该基金间接持有DeepSeek股权。这是消费赛道头部企业首次大规模布局国产AI生态。",
+      "why": "蜜雪冰城(02097.HK)通过5亿元AI基金入局DeepSeek生态，消费赛道科技属性提升，市场可能重新评估AI溢价对估值的影响；与投资策略（消费+科技）双向契合，关注后续AI商业化落地对门店运营效率的拉动。",
+      "source": "界面新闻",
+      "verified": true,
+      "keywords": [
+        "蜜雪冰城",
+        "Mixue",
+        "2097.HK",
+        "DeepSeek",
+        "AI",
+        "砺思星深"
+      ],
+      "translated": false,
+      "url": "https://www.jiemian.com/article/14745036.html",
+      "published_date": "2026-12-05",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-06",
+      "is_new": true
+    },
+    {
+      "id": "da5fca981797a1c2",
       "tier": 2,
       "lang": "en",
       "markets": [
         "US"
       ],
-      "time": "21:00",
-      "group": "大盘头条",
-      "title": "Nasdaq and NYSE Arca launch 23/5 extended trading starting December 6; Night Session opens 9 p.m. ET",
-      "summary": "Nasdaq and NYSE Arca officially launch 23-hour, five-day trading (23/5) on Sunday December 6, 2026 at 9 p.m. ET, following SEC approval in April 2026. Nasdaq adds a new Night Session (9 p.m.-4 a.m. ET) alongside its existing Day Session (4 a.m.-8 p.m. ET). Cboe EDGX, MEMX and 24X are also participating. NYSE itself is not extending hours in the initial launch.",
-      "why": "美股交易时长扩展至每周近乎连续23小时，直接影响港股/A股与美股的竞争格局；夜盘流动性分布变化对期权定价（尤其隔夜implied vol）有结构性影响，对sell put策略的流动性管理提出新要求。",
-      "source": "Nasdaq",
+      "time": "16:30",
+      "group": "个股",
+      "title": "Futu Holdings (FUTU) completes VIE restructuring: Haikou entity dissolved, Shenzhen unit now sole mainland VIE",
+      "summary": "Futu Holdings filed a 6-K with the SEC disclosing completion of its VIE architecture restructuring. 海口富途信息服务有限公司 has been dissolved, leaving 深圳富途网络科技有限公司 as the sole mainland China VIE entity, simplifying the corporate structure and reducing regulatory risk exposure.",
+      "why": "富途(FUTU)完成VIE架构瘦身，境内运营实体从2个减至1个，降低多地监管合规不确定性，有利于提升估值透明度和机构接受度；对sell-put策略而言，VIE风险溢价收窄利好期权定价。SEC 6-K为一手官方披露，可信度高。",
+      "source": "SEC EDGAR (Futu Holdings 6-K)",
       "verified": true,
       "keywords": [
-        "美股",
-        "纳斯达克",
-        "Nasdaq",
-        "交易时间",
-        "23/5",
-        "夜盘"
+        "富途",
+        "Futu",
+        "FUTU",
+        "富途控股",
+        "VIE",
+        "moomoo",
+        "牛牛"
       ],
       "translated": false,
-      "url": "https://www.nasdaq.com/23-5-trading",
-      "published_date": "2026-12-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000110465926134537/tm2630658d1_6k.htm",
+      "published_date": "2026-12-04",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
@@ -142,30 +112,32 @@
       "is_new": true
     },
     {
-      "id": "e63aa280f81d7b85",
+      "id": "94247b797a06ea46",
       "tier": 2,
-      "lang": "zh",
+      "lang": "en",
       "markets": [
-        "HK"
+        "HK",
+        "US"
       ],
-      "time": "00:00",
+      "time": "08:00",
       "group": "个股",
-      "title": "花旗：老铺黄金12月加大折扣促销，金价疲弱下推广将持续，维持买入评级目标价310港元",
-      "summary": "花旗发布研报指出，老铺黄金近期加大折扣力度，预计在金价承压背景下12月促销活动将持续；维持买入评级，目标价310港元。12月4日老铺黄金（06181.HK）收盘跌3.12%至254.8港元，年内股价已累计大幅回落，股息率升至约13.4%。",
-      "why": "金价下行周期中老铺黄金主动让利，折扣策略短期对毛利率构成压力，但花旗认为系以价换量的战略取舍，目标价310港元对应约22%潜在涨幅；高股息率赋予防御属性。延续报道：12月折扣促销持续进行中。",
-      "source": "新浪财经（格隆汇）",
-      "verified": false,
+      "title": "Trip.com Group (TCOM/9961.HK) Q3 2026 results: international bookings +50% YoY; accommodation revenue RMB 8.5B (+6%), transportation RMB 6.2B (-1%)",
+      "summary": "Trip.com Group reported Q3 2026 earnings showing international travel bookings grew +50% year-over-year, confirming strong outbound travel recovery. Accommodation revenue reached RMB 8.5B (+6% YoY), while transportation ticketing revenue came in at RMB 6.2B (-1% YoY). International business continues to outpace domestic.",
+      "why": "携程(9961.HK/TCOM)Q3国际化持续兑现，+50% YoY为近两年最高增速，出境游复苏确定性极强；与投资策略（消费、中长期持有）高度契合；交通票务微降反映国内竞争压力，注意Q4旺季数据验证；距发布已4天，分析师反应基本消化，仍可纳入作为基本面确认。",
+      "source": "Trip.com Group IR",
+      "verified": true,
       "keywords": [
-        "老铺黄金",
-        "Laopu Gold",
-        "6181.HK",
-        "花旗",
-        "黄金",
-        "金价"
+        "携程",
+        "Trip.com",
+        "Ctrip",
+        "9961.HK",
+        "TCOM",
+        "出境游",
+        "OTA"
       ],
       "translated": false,
-      "url": "https://k.sina.cn/article_5952915720_162d249080670585zh.html",
-      "published_date": "2026-12-03",
+      "url": "https://ctripcominternationalltd.gcs-web.com/static-files/931f23d1-d597-4a28-9391-479a54b6107d",
+      "published_date": "2026-12-02",
       "still_developing": true,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
@@ -173,31 +145,31 @@
       "is_new": true
     },
     {
-      "id": "ac33bf8360a1463d",
-      "tier": 3,
-      "lang": "zh",
+      "id": "4075d6a531bd5349",
+      "tier": 2,
+      "lang": "en",
       "markets": [
-        "HK"
+        "US"
       ],
-      "time": "00:00",
+      "time": "07:00",
       "group": "个股",
-      "title": "小米汽车官方圈速排行榜上线App，SU7 Ultra与YU7 GT首批支持",
-      "summary": "小米汽车于12月5日宣布官方圈速排行榜功能正式上线App，SU7 Ultra和YU7 GT车主可在App内记录并对比赛道圈速数据，进一步强化高性能用户黏性与社区互动。",
-      "why": "圈速排行榜是SU7 Ultra/YU7 GT高端用户黏性工具，有助维持高端车型口碑热度；属于软性催化，对1810.HK短期影响有限，但持续出圈有助于品牌溢价与高端定价能力。",
-      "source": "新浪财经",
-      "verified": false,
+      "title": "Costco (COST) Q1 FY27 monthly sales: comparable sales +11.0%, net sales +12.7% to $74.36B; Q1 FY27 full earnings due Dec 10",
+      "summary": "Costco Wholesale reported November/Q1 FY2027 net sales of $74.36B, up +12.7% year-over-year, with comparable sales growth of +11.0%. The company paid a $30 special dividend on December 4. Full Q1 FY27 earnings report is scheduled for December 10, 2026.",
+      "why": "好市多(COST)月度销售数据超预期，+11%可比增速印证会员消费韧性；$30特别股息已落地；12月10日财报前期权IV可能仍偏高，对sell-put策略有参考价值；距发布已4天，市场已初步消化但完整财报（Dec 10）才是关键催化，纳入作为前瞻预期锚。",
+      "source": "Costco IR",
+      "verified": true,
       "keywords": [
-        "小米",
-        "Xiaomi",
-        "1810.HK",
-        "YU7",
-        "SU7",
-        "小米汽车"
+        "好市多",
+        "Costco",
+        "COST",
+        "会员店",
+        "仓储会员",
+        "特别股息"
       ],
       "translated": false,
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkcanyp4662992.shtml",
-      "published_date": "2026-12-05",
-      "still_developing": false,
+      "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-December-Sales-Results/default.aspx",
+      "published_date": "2026-12-02",
+      "still_developing": true,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-06",
@@ -1337,6 +1309,101 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-05",
+      "is_new": false
+    },
+    {
+      "id": "f96aa24f5a7eafb0",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "00:00",
+      "group": "大盘头条",
+      "title": "Nvidia delays 10-Q filing, discloses material weakness in internal controls; shares fall 7.81%",
+      "summary": "Nvidia filed an NT 10-Q on December 4 disclosing it cannot timely submit its quarterly report due to material weaknesses in internal financial controls. The board opened an independent investigation in November into CEO Jensen Huang's relationship with a former Megaspeed executive. Nvidia's audit committee said prior management conclusions and PwC's audit opinion on internal controls 'should no longer be relied upon.' Shares fell 7.81% to $138.81; the company said the 10-Q should be submitted by December 9.",
+      "why": "英伟达内控重大缺陷叠加CEO调查，核心AI算力标的信用受损；纳指当日跌2.37%，SK海力士、美光、闪迪等关联标的普跌4-6%。12月9日10-Q补交日与美联储会议同日，属双重催化，持有AI算力链标的的 sell put 策略需关注隐含波动率急升风险。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "英伟达",
+        "Nvidia",
+        "NVDA",
+        "10-Q",
+        "内控"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "published_date": "2026-12-04",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-06",
+      "is_new": false
+    },
+    {
+      "id": "a0d35d2ced9ec3fd",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US",
+        "HK",
+        "A"
+      ],
+      "time": "00:00",
+      "group": "大盘头条",
+      "title": "负非农难逆加息剧本！美联储12月9日议息市场定价97%概率加息25BP至4.00-4.25%",
+      "summary": "美国11月非农就业人数减少6000人，远低于预期，30年来罕见负值，但分析师认为数据不足以阻止美联储本轮加息。利率期货市场（Kalshi）定价12月9日加息25基点的概率约97%，届时联邦基金目标利率区间将升至4.00%-4.25%。会议将于美东时间12月9日下午2点公布决议及最新经济预测。",
+      "why": "加息至4.00-4.25%区间为近年高位，美元资产吸引力进一步提升；期权市场对本周隐含波动率定价较高，sell put策略持仓需关注美联储新闻发布会措辞，以及次日英伟达国会听证的叠加冲击。",
+      "source": "21世纪经济报道",
+      "verified": true,
+      "keywords": [
+        "美联储",
+        "加息",
+        "FOMC",
+        "非农就业",
+        "利率"
+      ],
+      "translated": false,
+      "url": "https://m.21jingji.com/article/20261206/herald/ad0d7e2beeffd182037f44297f58733b.html",
+      "published_date": "2026-12-06",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-06",
+      "is_new": false
+    },
+    {
+      "id": "edef7298e0bd0dee",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "00:00",
+      "group": "大盘头条",
+      "title": "Bitcoin plunges to ~$42,000 as quantum-computing fears trigger $3.79B in crypto liquidations",
+      "summary": "Bitcoin fell to approximately $41,700-$43,000 on December 4-5, losing roughly 17% from recent levels. Market participants cited fears that advances in quantum computing or AI could threaten Bitcoin's cryptographic security. US spot bitcoin ETFs saw $715.6M in net outflows on Thursday alone, and total crypto liquidations reached $3.79 billion. The Fear and Greed index fell to 8 (extreme fear). Analysts are watching the $40,000 support level.",
+      "why": "比特币暴跌17%直接冲击Circle(CRCL)/USDC相关持仓；整体加密市场极度悲观可能波及高beta成长股和相关衍生品；比特币ETF持续净流出是重要市场结构信号。",
+      "source": "CoinDesk",
+      "verified": true,
+      "keywords": [
+        "比特币",
+        "bitcoin",
+        "Circle",
+        "USDC",
+        "CRCL",
+        "加密货币",
+        "量子计算"
+      ],
+      "translated": false,
+      "url": "https://coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+      "published_date": "2026-12-04",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-06",
       "is_new": false
     },
     {
@@ -2590,6 +2657,68 @@
       "is_new": false
     },
     {
+      "id": "059a593dc4b959fd",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "21:00",
+      "group": "大盘头条",
+      "title": "Nasdaq and NYSE Arca launch 23/5 extended trading starting December 6; Night Session opens 9 p.m. ET",
+      "summary": "Nasdaq and NYSE Arca officially launch 23-hour, five-day trading (23/5) on Sunday December 6, 2026 at 9 p.m. ET, following SEC approval in April 2026. Nasdaq adds a new Night Session (9 p.m.-4 a.m. ET) alongside its existing Day Session (4 a.m.-8 p.m. ET). Cboe EDGX, MEMX and 24X are also participating. NYSE itself is not extending hours in the initial launch.",
+      "why": "美股交易时长扩展至每周近乎连续23小时，直接影响港股/A股与美股的竞争格局；夜盘流动性分布变化对期权定价（尤其隔夜implied vol）有结构性影响，对sell put策略的流动性管理提出新要求。",
+      "source": "Nasdaq",
+      "verified": true,
+      "keywords": [
+        "美股",
+        "纳斯达克",
+        "Nasdaq",
+        "交易时间",
+        "23/5",
+        "夜盘"
+      ],
+      "translated": false,
+      "url": "https://www.nasdaq.com/23-5-trading",
+      "published_date": "2026-12-06",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-06",
+      "is_new": false
+    },
+    {
+      "id": "e63aa280f81d7b85",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "00:00",
+      "group": "个股",
+      "title": "花旗：老铺黄金12月加大折扣促销，金价疲弱下推广将持续，维持买入评级目标价310港元",
+      "summary": "花旗发布研报指出，老铺黄金近期加大折扣力度，预计在金价承压背景下12月促销活动将持续；维持买入评级，目标价310港元。12月4日老铺黄金（06181.HK）收盘跌3.12%至254.8港元，年内股价已累计大幅回落，股息率升至约13.4%。",
+      "why": "金价下行周期中老铺黄金主动让利，折扣策略短期对毛利率构成压力，但花旗认为系以价换量的战略取舍，目标价310港元对应约22%潜在涨幅；高股息率赋予防御属性。延续报道：12月折扣促销持续进行中。",
+      "source": "新浪财经（格隆汇）",
+      "verified": false,
+      "keywords": [
+        "老铺黄金",
+        "Laopu Gold",
+        "6181.HK",
+        "花旗",
+        "黄金",
+        "金价"
+      ],
+      "translated": false,
+      "url": "https://k.sina.cn/article_5952915720_162d249080670585zh.html",
+      "published_date": "2026-12-03",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-06",
+      "is_new": false
+    },
+    {
       "id": "760d6a0da1da47a7",
       "tier": 2,
       "lang": "en",
@@ -2897,6 +3026,37 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-04",
+      "is_new": false
+    },
+    {
+      "id": "ac33bf8360a1463d",
+      "tier": 3,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "00:00",
+      "group": "个股",
+      "title": "小米汽车官方圈速排行榜上线App，SU7 Ultra与YU7 GT首批支持",
+      "summary": "小米汽车于12月5日宣布官方圈速排行榜功能正式上线App，SU7 Ultra和YU7 GT车主可在App内记录并对比赛道圈速数据，进一步强化高性能用户黏性与社区互动。",
+      "why": "圈速排行榜是SU7 Ultra/YU7 GT高端用户黏性工具，有助维持高端车型口碑热度；属于软性催化，对1810.HK短期影响有限，但持续出圈有助于品牌溢价与高端定价能力。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "小米",
+        "Xiaomi",
+        "1810.HK",
+        "YU7",
+        "SU7",
+        "小米汽车"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkcanyp4662992.shtml",
+      "published_date": "2026-12-05",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-06",
       "is_new": false
     }
   ]
