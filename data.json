@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-07 13:12 (北京时间)",
+  "updated_at": "2026-12-07 18:20 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,99 +9,126 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-07 13:12 (北京时间)",
-    "new_count": 3,
+    "at": "2026-12-07 18:20 (北京时间)",
+    "new_count": 4,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "0c674e727a77407d",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "09:00",
-      "group": "大盘头条",
-      "title": "恒生科技指数成份股今日大扩容：从30只增至50只，新纳入宁德时代、立讯精密等20股",
-      "summary": "恒生科技指数成份股调整12月7日起正式生效，成份股从30只一次性扩容至50只，新增宁德时代、立讯精密、中际旭创、澜起科技、禾赛科技等20只，原有30只全部保留。新增20只合计权重约10.4%，前十大权重股合计权重从71.7%降至66.2%。",
-      "why": "指数重构或带动被动基金调整约12%持仓，对新纳入个股（科技硬件、算力链、智能驾驶、机器人）形成短期资金买入压力；指数底层定位切换至先进硬件/AI算力，长期叙事更贴合科技持仓策略。",
-      "source": "21经济网",
-      "verified": true,
-      "keywords": [
-        "恒生科技",
-        "指数",
-        "扩容",
-        "宁德时代",
-        "港股"
-      ],
-      "translated": false,
-      "url": "https://www.21jingji.com/article/20261207/herald/961509b6b01f326dd1940558fc62844f.html",
-      "published_date": "2026-12-07",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-07",
-      "is_new": true
-    },
-    {
-      "id": "5fb4f48a87db7034",
+      "id": "ffd58e225aff5b2c",
       "tier": 1,
       "lang": "zh",
       "markets": [
         "US",
+        "A",
         "HK"
       ],
-      "time": "00:00",
+      "time": "10:00",
       "group": "大盘头条",
-      "title": "AI交易遭重创：英伟达暴跌近8%，甲骨文重挫逾9%，比特币跌破5万美元，黄金V型反弹",
-      "summary": "12月5日美股AI板块遭多重利空同步冲击：英伟达跌7.81%（11月20日以来最大单日跌幅），甲骨文重挫约9.4%触近三年低位，费城半导体指数跌6.40%。比特币盘中跌破5万美元关口。黄金呈V型反弹。",
-      "why": "AI算力板块信心裂缝——英伟达内控问题叠加AI客户营收增长担忧，AI交易拥挤头寸出现系统性去化；比特币同步下杀说明风险资产整体去杠杆。对科技持仓及相关sell put仓位隐含波动率大幅升高，需核查保证金和平仓临界点。",
-      "source": "华尔街见闻",
+      "title": "美股重磅！今日10点，纳斯达克等开启23小时交易，影响几何？",
+      "summary": "纳斯达克、纽交所Arca等五大美股交易所于北京时间12月7日上午10点正式启动23/5制度，每日增加约7小时隔夜交易时段。冬令时下，新增时段与A股交易时间重合约3.5小时。纳斯达克方面表示，大部分流动性预计仍集中于传统美国交易时段。",
+      "why": "交易时间结构性变化，A股投资者可在国内交易时段内直接追踪美股动向；对港美双重上市标的（如腾讯、小米）的日内联动性和隐含波动率有潜在影响，券商落地能力参差不齐需关注。",
+      "source": "21世纪经济报道",
       "verified": true,
       "keywords": [
-        "英伟达",
-        "AI",
-        "比特币",
-        "甲骨文",
+        "纳斯达克",
+        "23小时交易",
         "美股",
-        "NVDA"
+        "A股"
       ],
       "translated": false,
-      "url": "https://wallstreetcn.com/articles/3787343",
-      "published_date": "2026-12-05",
-      "still_developing": true,
+      "url": "https://www.21jingji.com/article/20261207/herald/5891b6b106aa2e8a54cc8619573dd86b.html",
+      "published_date": "2026-12-07",
+      "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-07",
       "is_new": true
     },
     {
-      "id": "fda35ffc612944d2",
+      "id": "12f256ab868ecaf3",
       "tier": 2,
       "lang": "zh",
       "markets": [
-        "US"
+        "A"
       ],
-      "time": "10:00",
+      "time": "00:00",
       "group": "大盘头条",
-      "title": "美股开启23/5交易时代：纳斯达克等周日夜间正式启动隔夜交易，改写华尔街百年交易规则",
-      "summary": "北京时间12月7日上午10点起，纳斯达克等五家美股交易所正式启动每周五天、每天23小时的交易。夜盘时段为美东时间周日至周四晚9点至次日凌晨4点，原有6.5小时常规交易时段保持不变并仍是主要价格发现窗口。夜盘无开盘集合竞价，市价单和挂钩类订单在夜盘将被拒绝。",
-      "why": "夜盘流动性偏薄、价差放大；对以sell put为主的期权策略需注意：盘后重大事件可能在夜盘触发剧烈价格发现，delta风险及被提前行权风险均上升，需评估持仓期权的隔夜暴露敞口。",
-      "source": "21经济网",
-      "verified": true,
+      "title": "两大巨头大手笔分红超500亿元：中行、交行半年度A股分红派息实施公告发布",
+      "summary": "中国银行和交通银行12月6日相继发布2026年半年度A股分红派息实施公告，合计派现逾500亿元，A股股权登记日为12月10日，除权息及派现日为12月11日。",
+      "why": "大行分红窗口来临，12月10日登记日前股价具有一定打底支撑，对配置金融板块的投资者及sell put策略有参考意义；分红规模逾500亿显示国有大行资本回报稳健。",
+      "source": "21世纪经济报道",
+      "verified": false,
       "keywords": [
-        "美股",
-        "纳斯达克",
-        "夜盘",
-        "交易时间",
-        "期权"
+        "中国银行",
+        "交通银行",
+        "分红",
+        "A股"
       ],
       "translated": false,
-      "url": "https://21jingji.com/article/20261207/herald/8c1d3935231fe29d4d935f0efa42990e.html",
+      "url": "https://m.21jingji.com/article/20261206/herald/a7b294b8530fab93682a30c16df8ecdb.html",
+      "published_date": "2026-12-06",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-07",
+      "is_new": true
+    },
+    {
+      "id": "97e688252bfd6649",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "A"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "操盘必读：12月7日A股约12家公司限售股解禁合计市值约596亿元，摩尔线程居首",
+      "summary": "Wind数据显示，12月7日共有约12家公司限售股解禁，合计解禁量约5.65亿股，按最新收盘价计算合计解禁市值约596亿元，其中摩尔线程（国内GPU自主研发）解禁市值最高。同日证监会将督促长期未更换会计师事务所的上市公司开展审计轮换纳入专项行动。",
+      "why": "解禁量较大对短期市场情绪有压制，摩尔线程作为国内GPU企业值得留意供给压力；证监会审计专项行动是监管趋严信号，可能影响部分长期聘用同一审计师的上市公司估值。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "A股",
+        "限售解禁",
+        "摩尔线程",
+        "证监会"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/stock/cpbd/2026-12-07/doc-inkchcyv3517497.shtml",
       "published_date": "2026-12-07",
       "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-07",
+      "is_new": true
+    },
+    {
+      "id": "e2b6407cfa6894d3",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "00:00",
+      "group": "个股",
+      "title": "Introducing Gemini 4 Neon",
+      "summary": "Google launched Gemini 4 Neon on December 3 via Google AI Studio and to paid AI Pro and AI Ultra subscribers. Neon sits between Carbon (most capable) and Hydrogen (fastest) in the Gemini 4 family, targeting long-running agentic workflows. By December 4, Neon was made available in Google Search's AI Mode, expanding reach to general users.",
+      "why": "延续报道：12月3日正式发布，12月4日扩展至Google搜索AI Mode；Gemini 4系列持续丰富，增强谷歌在AI代理领域的竞争力，对GOOGL未来广告及云收入预期有正面支撑。",
+      "source": "Google Official Blog",
+      "verified": true,
+      "keywords": [
+        "谷歌",
+        "Google",
+        "GOOGL",
+        "Gemini",
+        "AI"
+      ],
+      "translated": false,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "published_date": "2026-12-03",
+      "still_developing": true,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-07",
@@ -1340,6 +1367,68 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-06",
+      "is_new": false
+    },
+    {
+      "id": "0c674e727a77407d",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "09:00",
+      "group": "大盘头条",
+      "title": "恒生科技指数成份股今日大扩容：从30只增至50只，新纳入宁德时代、立讯精密等20股",
+      "summary": "恒生科技指数成份股调整12月7日起正式生效，成份股从30只一次性扩容至50只，新增宁德时代、立讯精密、中际旭创、澜起科技、禾赛科技等20只，原有30只全部保留。新增20只合计权重约10.4%，前十大权重股合计权重从71.7%降至66.2%。",
+      "why": "指数重构或带动被动基金调整约12%持仓，对新纳入个股（科技硬件、算力链、智能驾驶、机器人）形成短期资金买入压力；指数底层定位切换至先进硬件/AI算力，长期叙事更贴合科技持仓策略。",
+      "source": "21经济网",
+      "verified": true,
+      "keywords": [
+        "恒生科技",
+        "指数",
+        "扩容",
+        "宁德时代",
+        "港股"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261207/herald/961509b6b01f326dd1940558fc62844f.html",
+      "published_date": "2026-12-07",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-07",
+      "is_new": false
+    },
+    {
+      "id": "5fb4f48a87db7034",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "00:00",
+      "group": "大盘头条",
+      "title": "AI交易遭重创：英伟达暴跌近8%，甲骨文重挫逾9%，比特币跌破5万美元，黄金V型反弹",
+      "summary": "12月5日美股AI板块遭多重利空同步冲击：英伟达跌7.81%（11月20日以来最大单日跌幅），甲骨文重挫约9.4%触近三年低位，费城半导体指数跌6.40%。比特币盘中跌破5万美元关口。黄金呈V型反弹。",
+      "why": "AI算力板块信心裂缝——英伟达内控问题叠加AI客户营收增长担忧，AI交易拥挤头寸出现系统性去化；比特币同步下杀说明风险资产整体去杠杆。对科技持仓及相关sell put仓位隐含波动率大幅升高，需核查保证金和平仓临界点。",
+      "source": "华尔街见闻",
+      "verified": true,
+      "keywords": [
+        "英伟达",
+        "AI",
+        "比特币",
+        "甲骨文",
+        "美股",
+        "NVDA"
+      ],
+      "translated": false,
+      "url": "https://wallstreetcn.com/articles/3787343",
+      "published_date": "2026-12-05",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-07",
       "is_new": false
     },
     {
@@ -2804,6 +2893,36 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-06",
+      "is_new": false
+    },
+    {
+      "id": "fda35ffc612944d2",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "10:00",
+      "group": "大盘头条",
+      "title": "美股开启23/5交易时代：纳斯达克等周日夜间正式启动隔夜交易，改写华尔街百年交易规则",
+      "summary": "北京时间12月7日上午10点起，纳斯达克等五家美股交易所正式启动每周五天、每天23小时的交易。夜盘时段为美东时间周日至周四晚9点至次日凌晨4点，原有6.5小时常规交易时段保持不变并仍是主要价格发现窗口。夜盘无开盘集合竞价，市价单和挂钩类订单在夜盘将被拒绝。",
+      "why": "夜盘流动性偏薄、价差放大；对以sell put为主的期权策略需注意：盘后重大事件可能在夜盘触发剧烈价格发现，delta风险及被提前行权风险均上升，需评估持仓期权的隔夜暴露敞口。",
+      "source": "21经济网",
+      "verified": true,
+      "keywords": [
+        "美股",
+        "纳斯达克",
+        "夜盘",
+        "交易时间",
+        "期权"
+      ],
+      "translated": false,
+      "url": "https://21jingji.com/article/20261207/herald/8c1d3935231fe29d4d935f0efa42990e.html",
+      "published_date": "2026-12-07",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-07",
       "is_new": false
     },
     {
