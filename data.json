@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-07 08:14 (北京时间)",
+  "updated_at": "2026-12-07 13:12 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,96 +9,36 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-07 08:14 (北京时间)",
-    "new_count": 4,
+    "at": "2026-12-07 13:12 (北京时间)",
+    "new_count": 3,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "6f624660a3e4b0fa",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "00:00",
-      "group": "大盘头条",
-      "title": "OpenAI Q4 annualized revenue ~$50B, reportedly ~20% below internal target, sparks broad AI stock selloff",
-      "summary": "WSJ reported OpenAI ended November at ~$50B in annualized revenue, roughly 20% below its internal Q4 target, citing slower-than-expected demand for GPT-6.2. The report triggered a broad selloff in AI and chip stocks globally. SK Hynix, Nvidia, and Oracle dropped sharply. OpenAI president Greg Brockman issued a memo prioritizing revenue growth; the company's planned 2027 IPO faces heightened uncertainty.",
-      "why": "AI需求增速预期下调直接压制AI芯片链持仓（英伟达、SK海力士）；事件驱动波动率急升短期利好 sell put 收取权利金，但行权价安全边际需重新评估；延续报道：市场重新定价仍在进行，建议关注后续OpenAI官方声明。",
-      "source": "Yahoo Finance (original: WSJ)",
-      "verified": false,
-      "keywords": [
-        "OpenAI",
-        "AI",
-        "Nasdaq",
-        "科技股",
-        "隐含波动率"
-      ],
-      "translated": false,
-      "url": "https://finance.yahoo.com/technology/ai/articles/know-openai-falls-short-revenue-223226556.html",
-      "published_date": "2026-12-05",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-07",
-      "is_new": true
-    },
-    {
-      "id": "389ffb390d8e7dfc",
+      "id": "0c674e727a77407d",
       "tier": 1,
       "lang": "zh",
       "markets": [
-        "US"
+        "HK"
       ],
-      "time": "00:00",
+      "time": "09:00",
       "group": "大盘头条",
-      "title": "美国11月非农就业意外萎缩9千人，大幅低于市场预期，前两月合计下修7.8万",
-      "summary": "美国劳工部12月4日公布，11月非农就业人数萎缩约9千人，大幅低于市场此前预期的正增长，前两月合计下修约7.8万人。失业率降至4.0%，时薪环比温和增长。就业数据意外转负引发美元走弱与美债收益率下行，但市场对12月美联储加息的定价几乎未变。",
-      "why": "就业市场走软加大对2027年美联储加息节奏的分歧预期；若12月加息后1月暂停，短端利率见顶预期将提前，有利于持仓的 sell put 时间价值消耗预测。延续报道：与12月8-9日美联储会议前景密切关联。",
-      "source": "虎嗅财经（数据来源：美国劳工统计局）",
-      "verified": false,
+      "title": "恒生科技指数成份股今日大扩容：从30只增至50只，新纳入宁德时代、立讯精密等20股",
+      "summary": "恒生科技指数成份股调整12月7日起正式生效，成份股从30只一次性扩容至50只，新增宁德时代、立讯精密、中际旭创、澜起科技、禾赛科技等20只，原有30只全部保留。新增20只合计权重约10.4%，前十大权重股合计权重从71.7%降至66.2%。",
+      "why": "指数重构或带动被动基金调整约12%持仓，对新纳入个股（科技硬件、算力链、智能驾驶、机器人）形成短期资金买入压力；指数底层定位切换至先进硬件/AI算力，长期叙事更贴合科技持仓策略。",
+      "source": "21经济网",
+      "verified": true,
       "keywords": [
-        "非农",
-        "就业",
-        "美联储",
-        "宏观经济",
-        "BLS"
+        "恒生科技",
+        "指数",
+        "扩容",
+        "宁德时代",
+        "港股"
       ],
       "translated": false,
-      "url": "https://m.huxiu.com/article/4911303.html",
-      "published_date": "2026-12-04",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-07",
-      "is_new": true
-    },
-    {
-      "id": "c1b612fd944caf78",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "00:00",
-      "group": "大盘头条",
-      "title": "FTSE 100 scales all-time high above 11,000; defensive sectors cushion global AI-led tech rout",
-      "summary": "Britain's FTSE 100 broke 11,000 points for the first time as defensive sectors held up while AI and tech stocks sold off globally. The divergence — record defensive indices alongside sharp Nasdaq declines — signals a risk-off rotation among institutional investors ahead of the Fed's December rate decision.",
-      "why": "防御股创新高与科技股重挫并存，提示市场风险偏好阶段性走低；对以科技/消费为主的港股/美股持仓而言，短期需防范进一步回调，建议评估现有 sell put 安全边际是否充足。",
-      "source": "Business Recorder",
-      "verified": false,
-      "keywords": [
-        "FTSE 100",
-        "global markets",
-        "防御股",
-        "tech selloff",
-        "风险偏好"
-      ],
-      "translated": false,
-      "url": "https://www.brecorder.com/news/40452388/ftse-100-scales-all-time-high-as-defensive-stocks-cushion-ai-led-global-tech-rout",
-      "published_date": "2026-12-05",
+      "url": "https://www.21jingji.com/article/20261207/herald/961509b6b01f326dd1940558fc62844f.html",
+      "published_date": "2026-12-07",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
@@ -106,29 +46,61 @@
       "is_new": true
     },
     {
-      "id": "e736802786b2fafb",
-      "tier": 2,
+      "id": "5fb4f48a87db7034",
+      "tier": 1,
       "lang": "zh",
       "markets": [
+        "US",
         "HK"
       ],
       "time": "00:00",
-      "group": "个股",
-      "title": "腾讯宣布12月7日起取消外部AI模型额度比例限制，向员工致歉承认调研不充分",
-      "summary": "腾讯12月4-5日在内部平台宣布，从12月7日（今日）起取消对外部AI模型额度比例的限制，并就此前调研不足向员工致歉。原定2027年1月1日起让员工默认使用混元HY4的强制方案被叫停；2027年1月起各部门可在Token总预算内按需分配，员工自主选择模型。",
-      "why": "政策逆转表明腾讯混元内部推广遭到明显阻力，混元商业化速度预期需降温；外部大模型刚性需求旺盛间接验证AI Agent赛道活跃。股价短期影响有限，但混元技术竞争力的市场感知或小幅承压；0700.HK 期权持仓暂无需调整。",
-      "source": "新浪财经",
+      "group": "大盘头条",
+      "title": "AI交易遭重创：英伟达暴跌近8%，甲骨文重挫逾9%，比特币跌破5万美元，黄金V型反弹",
+      "summary": "12月5日美股AI板块遭多重利空同步冲击：英伟达跌7.81%（11月20日以来最大单日跌幅），甲骨文重挫约9.4%触近三年低位，费城半导体指数跌6.40%。比特币盘中跌破5万美元关口。黄金呈V型反弹。",
+      "why": "AI算力板块信心裂缝——英伟达内控问题叠加AI客户营收增长担忧，AI交易拥挤头寸出现系统性去化；比特币同步下杀说明风险资产整体去杠杆。对科技持仓及相关sell put仓位隐含波动率大幅升高，需核查保证金和平仓临界点。",
+      "source": "华尔街见闻",
       "verified": true,
       "keywords": [
-        "腾讯",
-        "混元",
+        "英伟达",
         "AI",
-        "大模型",
-        "0700.HK"
+        "比特币",
+        "甲骨文",
+        "美股",
+        "NVDA"
       ],
       "translated": false,
-      "url": "https://finance.sina.com.cn/wm/2026-12-05/doc-inkcaaky4948677.shtml",
+      "url": "https://wallstreetcn.com/articles/3787343",
       "published_date": "2026-12-05",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-07",
+      "is_new": true
+    },
+    {
+      "id": "fda35ffc612944d2",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "10:00",
+      "group": "大盘头条",
+      "title": "美股开启23/5交易时代：纳斯达克等周日夜间正式启动隔夜交易，改写华尔街百年交易规则",
+      "summary": "北京时间12月7日上午10点起，纳斯达克等五家美股交易所正式启动每周五天、每天23小时的交易。夜盘时段为美东时间周日至周四晚9点至次日凌晨4点，原有6.5小时常规交易时段保持不变并仍是主要价格发现窗口。夜盘无开盘集合竞价，市价单和挂钩类订单在夜盘将被拒绝。",
+      "why": "夜盘流动性偏薄、价差放大；对以sell put为主的期权策略需注意：盘后重大事件可能在夜盘触发剧烈价格发现，delta风险及被提前行权风险均上升，需评估持仓期权的隔夜暴露敞口。",
+      "source": "21经济网",
+      "verified": true,
+      "keywords": [
+        "美股",
+        "纳斯达克",
+        "夜盘",
+        "交易时间",
+        "期权"
+      ],
+      "translated": false,
+      "url": "https://21jingji.com/article/20261207/herald/8c1d3935231fe29d4d935f0efa42990e.html",
+      "published_date": "2026-12-07",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
@@ -1368,6 +1340,66 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-06",
+      "is_new": false
+    },
+    {
+      "id": "6f624660a3e4b0fa",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "00:00",
+      "group": "大盘头条",
+      "title": "OpenAI Q4 annualized revenue ~$50B, reportedly ~20% below internal target, sparks broad AI stock selloff",
+      "summary": "WSJ reported OpenAI ended November at ~$50B in annualized revenue, roughly 20% below its internal Q4 target, citing slower-than-expected demand for GPT-6.2. The report triggered a broad selloff in AI and chip stocks globally. SK Hynix, Nvidia, and Oracle dropped sharply. OpenAI president Greg Brockman issued a memo prioritizing revenue growth; the company's planned 2027 IPO faces heightened uncertainty.",
+      "why": "AI需求增速预期下调直接压制AI芯片链持仓（英伟达、SK海力士）；事件驱动波动率急升短期利好 sell put 收取权利金，但行权价安全边际需重新评估；延续报道：市场重新定价仍在进行，建议关注后续OpenAI官方声明。",
+      "source": "Yahoo Finance (original: WSJ)",
+      "verified": false,
+      "keywords": [
+        "OpenAI",
+        "AI",
+        "Nasdaq",
+        "科技股",
+        "隐含波动率"
+      ],
+      "translated": false,
+      "url": "https://finance.yahoo.com/technology/ai/articles/know-openai-falls-short-revenue-223226556.html",
+      "published_date": "2026-12-05",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-07",
+      "is_new": false
+    },
+    {
+      "id": "389ffb390d8e7dfc",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "00:00",
+      "group": "大盘头条",
+      "title": "美国11月非农就业意外萎缩9千人，大幅低于市场预期，前两月合计下修7.8万",
+      "summary": "美国劳工部12月4日公布，11月非农就业人数萎缩约9千人，大幅低于市场此前预期的正增长，前两月合计下修约7.8万人。失业率降至4.0%，时薪环比温和增长。就业数据意外转负引发美元走弱与美债收益率下行，但市场对12月美联储加息的定价几乎未变。",
+      "why": "就业市场走软加大对2027年美联储加息节奏的分歧预期；若12月加息后1月暂停，短端利率见顶预期将提前，有利于持仓的 sell put 时间价值消耗预测。延续报道：与12月8-9日美联储会议前景密切关联。",
+      "source": "虎嗅财经（数据来源：美国劳工统计局）",
+      "verified": false,
+      "keywords": [
+        "非农",
+        "就业",
+        "美联储",
+        "宏观经济",
+        "BLS"
+      ],
+      "translated": false,
+      "url": "https://m.huxiu.com/article/4911303.html",
+      "published_date": "2026-12-04",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-07",
       "is_new": false
     },
     {
@@ -2772,6 +2804,66 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-06",
+      "is_new": false
+    },
+    {
+      "id": "c1b612fd944caf78",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "00:00",
+      "group": "大盘头条",
+      "title": "FTSE 100 scales all-time high above 11,000; defensive sectors cushion global AI-led tech rout",
+      "summary": "Britain's FTSE 100 broke 11,000 points for the first time as defensive sectors held up while AI and tech stocks sold off globally. The divergence — record defensive indices alongside sharp Nasdaq declines — signals a risk-off rotation among institutional investors ahead of the Fed's December rate decision.",
+      "why": "防御股创新高与科技股重挫并存，提示市场风险偏好阶段性走低；对以科技/消费为主的港股/美股持仓而言，短期需防范进一步回调，建议评估现有 sell put 安全边际是否充足。",
+      "source": "Business Recorder",
+      "verified": false,
+      "keywords": [
+        "FTSE 100",
+        "global markets",
+        "防御股",
+        "tech selloff",
+        "风险偏好"
+      ],
+      "translated": false,
+      "url": "https://www.brecorder.com/news/40452388/ftse-100-scales-all-time-high-as-defensive-stocks-cushion-ai-led-global-tech-rout",
+      "published_date": "2026-12-05",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-07",
+      "is_new": false
+    },
+    {
+      "id": "e736802786b2fafb",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "00:00",
+      "group": "个股",
+      "title": "腾讯宣布12月7日起取消外部AI模型额度比例限制，向员工致歉承认调研不充分",
+      "summary": "腾讯12月4-5日在内部平台宣布，从12月7日（今日）起取消对外部AI模型额度比例的限制，并就此前调研不足向员工致歉。原定2027年1月1日起让员工默认使用混元HY4的强制方案被叫停；2027年1月起各部门可在Token总预算内按需分配，员工自主选择模型。",
+      "why": "政策逆转表明腾讯混元内部推广遭到明显阻力，混元商业化速度预期需降温；外部大模型刚性需求旺盛间接验证AI Agent赛道活跃。股价短期影响有限，但混元技术竞争力的市场感知或小幅承压；0700.HK 期权持仓暂无需调整。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "腾讯",
+        "混元",
+        "AI",
+        "大模型",
+        "0700.HK"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/wm/2026-12-05/doc-inkcaaky4948677.shtml",
+      "published_date": "2026-12-05",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-07",
       "is_new": false
     },
     {
