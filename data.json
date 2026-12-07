@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-06 18:21 (北京时间)",
+  "updated_at": "2026-12-07 08:14 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,264 +9,131 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-06 18:21 (北京时间)",
-    "new_count": 5,
+    "at": "2026-12-07 08:14 (北京时间)",
+    "new_count": 4,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "58bf9e3145692550",
+      "id": "6f624660a3e4b0fa",
       "tier": 1,
       "lang": "en",
       "markets": [
-        "US",
-        "HK"
+        "US"
       ],
-      "time": "09:30",
+      "time": "00:00",
       "group": "大盘头条",
-      "title": "Bitcoin developers race to fix quantum threat: 9 engineers target quantum-resistant signature upgrade by end of January 2027",
-      "summary": "Following Bitcoin's quantum-driven crash to ~$42K on Dec 4, CNBC reports 9 core Bitcoin developers have committed to deploying a quantum-resistant cryptographic signature standard before end of January 2027. The team is racing to upgrade the protocol before theoretical quantum attacks become practical.",
-      "why": "加密货币量子风险已成为近期市场波动核心因子（Dec 4单日触发$3.79B爆仓）；开发者给出1月底修复时间表，若按期推进将显著缓解市场恐慌；对Circle(CRCL)、BTC现货及相关期权IV均有直接影响，密切跟踪进展。",
-      "source": "CNBC",
-      "verified": true,
+      "title": "OpenAI Q4 annualized revenue ~$50B, reportedly ~20% below internal target, sparks broad AI stock selloff",
+      "summary": "WSJ reported OpenAI ended November at ~$50B in annualized revenue, roughly 20% below its internal Q4 target, citing slower-than-expected demand for GPT-6.2. The report triggered a broad selloff in AI and chip stocks globally. SK Hynix, Nvidia, and Oracle dropped sharply. OpenAI president Greg Brockman issued a memo prioritizing revenue growth; the company's planned 2027 IPO faces heightened uncertainty.",
+      "why": "AI需求增速预期下调直接压制AI芯片链持仓（英伟达、SK海力士）；事件驱动波动率急升短期利好 sell put 收取权利金，但行权价安全边际需重新评估；延续报道：市场重新定价仍在进行，建议关注后续OpenAI官方声明。",
+      "source": "Yahoo Finance (original: WSJ)",
+      "verified": false,
       "keywords": [
-        "比特币",
-        "bitcoin",
-        "BTC",
-        "量子计算",
-        "quantum",
-        "加密货币",
-        "crypto"
+        "OpenAI",
+        "AI",
+        "Nasdaq",
+        "科技股",
+        "隐含波动率"
       ],
       "translated": false,
-      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-      "published_date": "2026-12-04",
-      "still_developing": false,
+      "url": "https://finance.yahoo.com/technology/ai/articles/know-openai-falls-short-revenue-223226556.html",
+      "published_date": "2026-12-05",
+      "still_developing": true,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-07",
       "is_new": true
     },
     {
-      "id": "42061d181469c84a",
-      "tier": 2,
+      "id": "389ffb390d8e7dfc",
+      "tier": 1,
       "lang": "zh",
       "markets": [
-        "HK"
+        "US"
       ],
-      "time": "09:00",
-      "group": "个股",
-      "title": "蜜雪冰城(02097.HK)以5亿元战略入股砺思星深AI基金，间接持有DeepSeek股权",
-      "summary": "蜜雪冰城宣布以5亿元人民币战略入股砺思星深AI基金，通过该基金间接持有DeepSeek股权。这是消费赛道头部企业首次大规模布局国产AI生态。",
-      "why": "蜜雪冰城(02097.HK)通过5亿元AI基金入局DeepSeek生态，消费赛道科技属性提升，市场可能重新评估AI溢价对估值的影响；与投资策略（消费+科技）双向契合，关注后续AI商业化落地对门店运营效率的拉动。",
-      "source": "界面新闻",
-      "verified": true,
+      "time": "00:00",
+      "group": "大盘头条",
+      "title": "美国11月非农就业意外萎缩9千人，大幅低于市场预期，前两月合计下修7.8万",
+      "summary": "美国劳工部12月4日公布，11月非农就业人数萎缩约9千人，大幅低于市场此前预期的正增长，前两月合计下修约7.8万人。失业率降至4.0%，时薪环比温和增长。就业数据意外转负引发美元走弱与美债收益率下行，但市场对12月美联储加息的定价几乎未变。",
+      "why": "就业市场走软加大对2027年美联储加息节奏的分歧预期；若12月加息后1月暂停，短端利率见顶预期将提前，有利于持仓的 sell put 时间价值消耗预测。延续报道：与12月8-9日美联储会议前景密切关联。",
+      "source": "虎嗅财经（数据来源：美国劳工统计局）",
+      "verified": false,
       "keywords": [
-        "蜜雪冰城",
-        "Mixue",
-        "2097.HK",
-        "DeepSeek",
-        "AI",
-        "砺思星深"
+        "非农",
+        "就业",
+        "美联储",
+        "宏观经济",
+        "BLS"
       ],
       "translated": false,
-      "url": "https://www.jiemian.com/article/14745036.html",
+      "url": "https://m.huxiu.com/article/4911303.html",
+      "published_date": "2026-12-04",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-07",
+      "is_new": true
+    },
+    {
+      "id": "c1b612fd944caf78",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "00:00",
+      "group": "大盘头条",
+      "title": "FTSE 100 scales all-time high above 11,000; defensive sectors cushion global AI-led tech rout",
+      "summary": "Britain's FTSE 100 broke 11,000 points for the first time as defensive sectors held up while AI and tech stocks sold off globally. The divergence — record defensive indices alongside sharp Nasdaq declines — signals a risk-off rotation among institutional investors ahead of the Fed's December rate decision.",
+      "why": "防御股创新高与科技股重挫并存，提示市场风险偏好阶段性走低；对以科技/消费为主的港股/美股持仓而言，短期需防范进一步回调，建议评估现有 sell put 安全边际是否充足。",
+      "source": "Business Recorder",
+      "verified": false,
+      "keywords": [
+        "FTSE 100",
+        "global markets",
+        "防御股",
+        "tech selloff",
+        "风险偏好"
+      ],
+      "translated": false,
+      "url": "https://www.brecorder.com/news/40452388/ftse-100-scales-all-time-high-as-defensive-stocks-cushion-ai-led-global-tech-rout",
       "published_date": "2026-12-05",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-07",
       "is_new": true
     },
     {
-      "id": "da5fca981797a1c2",
+      "id": "e736802786b2fafb",
       "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "16:30",
-      "group": "个股",
-      "title": "Futu Holdings (FUTU) completes VIE restructuring: Haikou entity dissolved, Shenzhen unit now sole mainland VIE",
-      "summary": "Futu Holdings filed a 6-K with the SEC disclosing completion of its VIE architecture restructuring. 海口富途信息服务有限公司 has been dissolved, leaving 深圳富途网络科技有限公司 as the sole mainland China VIE entity, simplifying the corporate structure and reducing regulatory risk exposure.",
-      "why": "富途(FUTU)完成VIE架构瘦身，境内运营实体从2个减至1个，降低多地监管合规不确定性，有利于提升估值透明度和机构接受度；对sell-put策略而言，VIE风险溢价收窄利好期权定价。SEC 6-K为一手官方披露，可信度高。",
-      "source": "SEC EDGAR (Futu Holdings 6-K)",
-      "verified": true,
-      "keywords": [
-        "富途",
-        "Futu",
-        "FUTU",
-        "富途控股",
-        "VIE",
-        "moomoo",
-        "牛牛"
-      ],
-      "translated": false,
-      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000110465926134537/tm2630658d1_6k.htm",
-      "published_date": "2026-12-04",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-06",
-      "is_new": true
-    },
-    {
-      "id": "94247b797a06ea46",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "HK",
-        "US"
-      ],
-      "time": "08:00",
-      "group": "个股",
-      "title": "Trip.com Group (TCOM/9961.HK) Q3 2026 results: international bookings +50% YoY; accommodation revenue RMB 8.5B (+6%), transportation RMB 6.2B (-1%)",
-      "summary": "Trip.com Group reported Q3 2026 earnings showing international travel bookings grew +50% year-over-year, confirming strong outbound travel recovery. Accommodation revenue reached RMB 8.5B (+6% YoY), while transportation ticketing revenue came in at RMB 6.2B (-1% YoY). International business continues to outpace domestic.",
-      "why": "携程(9961.HK/TCOM)Q3国际化持续兑现，+50% YoY为近两年最高增速，出境游复苏确定性极强；与投资策略（消费、中长期持有）高度契合；交通票务微降反映国内竞争压力，注意Q4旺季数据验证；距发布已4天，分析师反应基本消化，仍可纳入作为基本面确认。",
-      "source": "Trip.com Group IR",
-      "verified": true,
-      "keywords": [
-        "携程",
-        "Trip.com",
-        "Ctrip",
-        "9961.HK",
-        "TCOM",
-        "出境游",
-        "OTA"
-      ],
-      "translated": false,
-      "url": "https://ctripcominternationalltd.gcs-web.com/static-files/931f23d1-d597-4a28-9391-479a54b6107d",
-      "published_date": "2026-12-02",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-06",
-      "is_new": true
-    },
-    {
-      "id": "4075d6a531bd5349",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "07:00",
-      "group": "个股",
-      "title": "Costco (COST) Q1 FY27 monthly sales: comparable sales +11.0%, net sales +12.7% to $74.36B; Q1 FY27 full earnings due Dec 10",
-      "summary": "Costco Wholesale reported November/Q1 FY2027 net sales of $74.36B, up +12.7% year-over-year, with comparable sales growth of +11.0%. The company paid a $30 special dividend on December 4. Full Q1 FY27 earnings report is scheduled for December 10, 2026.",
-      "why": "好市多(COST)月度销售数据超预期，+11%可比增速印证会员消费韧性；$30特别股息已落地；12月10日财报前期权IV可能仍偏高，对sell-put策略有参考价值；距发布已4天，市场已初步消化但完整财报（Dec 10）才是关键催化，纳入作为前瞻预期锚。",
-      "source": "Costco IR",
-      "verified": true,
-      "keywords": [
-        "好市多",
-        "Costco",
-        "COST",
-        "会员店",
-        "仓储会员",
-        "特别股息"
-      ],
-      "translated": false,
-      "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-December-Sales-Results/default.aspx",
-      "published_date": "2026-12-02",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-06",
-      "is_new": true
-    },
-    {
-      "id": "a9c58d882725809e",
-      "tier": 1,
       "lang": "zh",
       "markets": [
-        "A"
+        "HK"
       ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "国常会定调后A股大幅放量上涨，超3000只个股飘红，科技成长领涨",
-      "summary": "11月27日A股大幅放量反弹，超3000只个股上涨，成交明显放量，科技成长类板块领涨。国常会政策信号与融资保证金调整叠加，市场对流动性改善预期大幅升温。",
-      "why": "A股量价齐升确认政策拐点信号；对持有腾讯、阿里、美团等港股消费科技标的的投资者有外溢正面效应；若此次政策信号持续，隐含波动率可能在短期冲高后回落，有利于远月 sell put 策略。",
-      "source": "21世纪经济报道",
+      "time": "00:00",
+      "group": "个股",
+      "title": "腾讯宣布12月7日起取消外部AI模型额度比例限制，向员工致歉承认调研不充分",
+      "summary": "腾讯12月4-5日在内部平台宣布，从12月7日（今日）起取消对外部AI模型额度比例的限制，并就此前调研不足向员工致歉。原定2027年1月1日起让员工默认使用混元HY4的强制方案被叫停；2027年1月起各部门可在Token总预算内按需分配，员工自主选择模型。",
+      "why": "政策逆转表明腾讯混元内部推广遭到明显阻力，混元商业化速度预期需降温；外部大模型刚性需求旺盛间接验证AI Agent赛道活跃。股价短期影响有限，但混元技术竞争力的市场感知或小幅承压；0700.HK 期权持仓暂无需调整。",
+      "source": "新浪财经",
       "verified": true,
       "keywords": [
-        "A股",
-        "国常会",
-        "科技成长",
-        "融资",
-        "资本市场"
+        "腾讯",
+        "混元",
+        "AI",
+        "大模型",
+        "0700.HK"
       ],
       "translated": false,
-      "url": "https://www.21jingji.com/article/20261129/herald/f86fae29454078aa8c4c06e5baa028f6.html",
-      "published_date": "2026-11-29",
+      "url": "https://finance.sina.com.cn/wm/2026-12-05/doc-inkcaaky4948677.shtml",
+      "published_date": "2026-12-05",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-29",
-      "is_new": false
-    },
-    {
-      "id": "440a596a64e0f066",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "16:00",
-      "group": "个股",
-      "title": "Nvidia Blackwell Chips Found at China Data Center Tied to Alice Huang",
-      "summary": "Bloomberg reported Nov 27 that Blackwell hardware including a GB300 NVL72 rack appeared at a Shanghai data center linked to Megaspeed, a company tied to Alice Huang. This contradicts earlier statements that the racks were too large to smuggle. A congressional hearing on the matter is scheduled for December 3. Nvidia also separately halted server shipments to four Southeast Asian countries.",
-      "why": "出口合规风险再度曝光叠刀12月03日国会听证会，可能推高短期隐含波动率；若监管行动升级（如进一步出口限制），将压缩英伟达数据中心业务收入预期，对持有NVDA仓位的 covered call 和 sell put 策略均需重新评估行权价。延续报道：Bloomberg Nov 27首发，Senate将举行听证。",
-      "source": "Bloomberg",
-      "verified": false,
-      "keywords": [
-        "英伟达",
-        "Nvidia",
-        "Blackwell",
-        "NVDA",
-        "出口管制",
-        "AI芒片"
-      ],
-      "translated": false,
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang",
-      "published_date": "2026-11-27",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "主源 bloomberg.com 不可机检且未提供 cross_ref",
-      "first_seen": "2026-11-29",
-      "is_new": false
-    },
-    {
-      "id": "a83f2825b8c0cb9d",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US",
-        "HK",
-        "A"
-      ],
-      "time": "08:24",
-      "group": "大盘头条",
-      "title": "Iran war could shatter rising expectations of oil supply surplus in coming months",
-      "summary": "Rising Middle East oil exports have built market expectations of a supply surplus in coming months, but the ongoing Iran war creates the risk that any renewed escalation could shatter that outlook. Analysts warn that additional US strikes on Iran or fresh disruptions to Strait of Hormuz traffic could keep energy prices elevated through 2027, adding pressure to the global inflation outlook.",
-      "why": "油价走势牵动通胀预期与美联储加息路径；若供应过剩预期被打破、油价重新上行，将压制科技/消费股估值并对港股大盘构成负面扰动。【大盘头条数量说明】：2026-11-29为周日休市日，上次运行为昨日（11-28）18:27，不足24小时窗口内原发新闻极少；本轮大盘头条仅1条，不强行补齐至5条。",
-      "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-      "source": "CNBC",
-      "verified": false,
-      "keywords": [
-        "石油",
-        "伊朗",
-        "宏观",
-        "macro",
-        "能源"
-      ],
-      "translated": false,
-      "published_date": "2026-11-28",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-29",
-      "is_new": false
+      "first_seen": "2026-12-07",
+      "is_new": true
     },
     {
       "id": "0e25b49bd85bdd92",
@@ -1312,6 +1179,39 @@
       "is_new": false
     },
     {
+      "id": "58bf9e3145692550",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "09:30",
+      "group": "大盘头条",
+      "title": "Bitcoin developers race to fix quantum threat: 9 engineers target quantum-resistant signature upgrade by end of January 2027",
+      "summary": "Following Bitcoin's quantum-driven crash to ~$42K on Dec 4, CNBC reports 9 core Bitcoin developers have committed to deploying a quantum-resistant cryptographic signature standard before end of January 2027. The team is racing to upgrade the protocol before theoretical quantum attacks become practical.",
+      "why": "加密货币量子风险已成为近期市场波动核心因子（Dec 4单日触发$3.79B爆仓）；开发者给出1月底修复时间表，若按期推进将显著缓解市场恐慌；对Circle(CRCL)、BTC现货及相关期权IV均有直接影响，密切跟踪进展。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "比特币",
+        "bitcoin",
+        "BTC",
+        "量子计算",
+        "quantum",
+        "加密货币",
+        "crypto"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "published_date": "2026-12-04",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-06",
+      "is_new": false
+    },
+    {
       "id": "f96aa24f5a7eafb0",
       "tier": 1,
       "lang": "en",
@@ -1468,69 +1368,6 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-06",
-      "is_new": false
-    },
-    {
-      "id": "341b88b7c08e7dee",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "08:24",
-      "group": "个股",
-      "title": "泡泡玛特11月27日回购35万股（耗资约4949万港元），连续16日累计回购8.70亿港元",
-      "summary": "泡泡玛特（9992.HK）于11月27日在港交所回购35万股，每股均价约HK$138.7–142，耗资约4949万港元。这是公司连续第16个交易日进行回购，16日累计回购612万股、合计耗资约8.70亿港元。来源：21世纪经济报道（依据香港联交所公告）。",
-      "why": "16连回购力度强劲，管理层以真金白银向市场传递估值信心；结合Labubu全球出海热潮与公司海外门店扩张进程，回购叠加基本面向好是持仓/Sell Put的正面支撑。11月27日新增回购信息为增量数据，非对既有回购项目的重复收录。",
-      "url": "https://m.21jingji.com/article/20261127/herald/ab25878ce18f4736adb8d0a84e821cf2.html",
-      "source": "21世纪经济报道",
-      "verified": true,
-      "keywords": [
-        "泡泡玛特",
-        "Pop Mart",
-        "POPMART",
-        "9992.HK",
-        "回购"
-      ],
-      "translated": false,
-      "published_date": "2026-11-27",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-29",
-      "is_new": false
-    },
-    {
-      "id": "97922c1bacd7c0f6",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "08:24",
-      "group": "个股",
-      "title": "美团Q3业绩会增量指引：王兴称2027年AI资本支出低于今年；微信AI将接入美团商家与配送网络",
-      "summary": "美团（3690.HK）Q3业绩说明会上，CEO王兴表示公司2027年AI基础设施资本支出预计低于2026年；另据报道，腾讯微信AI助手计划接入美团商家侧工具与骑手配送网络，双方AI生态合作有望深化。两项进展均于2026年11月28日在多家媒体披露，系Q3业绩稿之外的新增管理层指引，未包含于已收录的Q3结果公告中（c882901d）。",
-      "why": "AI资本支出下调意味着美团现金流压力边际减轻，对估值修复有正面意义；微信AI接入可强化美团在本地生活领域的AI壁垒，兼具腾讯（0700.HK）催化剂属性。两项内容均为c882901d（Q3结果公告，已收录）之外的新增信息，不构成重复收录。",
-      "url": "https://finance.sina.com.cn/roll/2026-11-28/doc-inkafazy5362782.shtml",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "美团",
-        "Meituan",
-        "3690.HK",
-        "腾讯",
-        "Tencent",
-        "微信",
-        "WeChat",
-        "AI"
-      ],
-      "translated": false,
-      "published_date": "2026-11-28",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-11-29",
       "is_new": false
     },
     {
@@ -2654,6 +2491,133 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-05",
+      "is_new": false
+    },
+    {
+      "id": "42061d181469c84a",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "09:00",
+      "group": "个股",
+      "title": "蜜雪冰城(02097.HK)以5亿元战略入股砺思星深AI基金，间接持有DeepSeek股权",
+      "summary": "蜜雪冰城宣布以5亿元人民币战略入股砺思星深AI基金，通过该基金间接持有DeepSeek股权。这是消费赛道头部企业首次大规模布局国产AI生态。",
+      "why": "蜜雪冰城(02097.HK)通过5亿元AI基金入局DeepSeek生态，消费赛道科技属性提升，市场可能重新评估AI溢价对估值的影响；与投资策略（消费+科技）双向契合，关注后续AI商业化落地对门店运营效率的拉动。",
+      "source": "界面新闻",
+      "verified": true,
+      "keywords": [
+        "蜜雪冰城",
+        "Mixue",
+        "2097.HK",
+        "DeepSeek",
+        "AI",
+        "砺思星深"
+      ],
+      "translated": false,
+      "url": "https://www.jiemian.com/article/14745036.html",
+      "published_date": "2026-12-05",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-06",
+      "is_new": false
+    },
+    {
+      "id": "da5fca981797a1c2",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "16:30",
+      "group": "个股",
+      "title": "Futu Holdings (FUTU) completes VIE restructuring: Haikou entity dissolved, Shenzhen unit now sole mainland VIE",
+      "summary": "Futu Holdings filed a 6-K with the SEC disclosing completion of its VIE architecture restructuring. 海口富途信息服务有限公司 has been dissolved, leaving 深圳富途网络科技有限公司 as the sole mainland China VIE entity, simplifying the corporate structure and reducing regulatory risk exposure.",
+      "why": "富途(FUTU)完成VIE架构瘦身，境内运营实体从2个减至1个，降低多地监管合规不确定性，有利于提升估值透明度和机构接受度；对sell-put策略而言，VIE风险溢价收窄利好期权定价。SEC 6-K为一手官方披露，可信度高。",
+      "source": "SEC EDGAR (Futu Holdings 6-K)",
+      "verified": true,
+      "keywords": [
+        "富途",
+        "Futu",
+        "FUTU",
+        "富途控股",
+        "VIE",
+        "moomoo",
+        "牛牛"
+      ],
+      "translated": false,
+      "url": "https://www.sec.gov/Archives/edgar/data/1754581/000110465926134537/tm2630658d1_6k.htm",
+      "published_date": "2026-12-04",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-06",
+      "is_new": false
+    },
+    {
+      "id": "94247b797a06ea46",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "HK",
+        "US"
+      ],
+      "time": "08:00",
+      "group": "个股",
+      "title": "Trip.com Group (TCOM/9961.HK) Q3 2026 results: international bookings +50% YoY; accommodation revenue RMB 8.5B (+6%), transportation RMB 6.2B (-1%)",
+      "summary": "Trip.com Group reported Q3 2026 earnings showing international travel bookings grew +50% year-over-year, confirming strong outbound travel recovery. Accommodation revenue reached RMB 8.5B (+6% YoY), while transportation ticketing revenue came in at RMB 6.2B (-1% YoY). International business continues to outpace domestic.",
+      "why": "携程(9961.HK/TCOM)Q3国际化持续兑现，+50% YoY为近两年最高增速，出境游复苏确定性极强；与投资策略（消费、中长期持有）高度契合；交通票务微降反映国内竞争压力，注意Q4旺季数据验证；距发布已4天，分析师反应基本消化，仍可纳入作为基本面确认。",
+      "source": "Trip.com Group IR",
+      "verified": true,
+      "keywords": [
+        "携程",
+        "Trip.com",
+        "Ctrip",
+        "9961.HK",
+        "TCOM",
+        "出境游",
+        "OTA"
+      ],
+      "translated": false,
+      "url": "https://ctripcominternationalltd.gcs-web.com/static-files/931f23d1-d597-4a28-9391-479a54b6107d",
+      "published_date": "2026-12-02",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-06",
+      "is_new": false
+    },
+    {
+      "id": "4075d6a531bd5349",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "07:00",
+      "group": "个股",
+      "title": "Costco (COST) Q1 FY27 monthly sales: comparable sales +11.0%, net sales +12.7% to $74.36B; Q1 FY27 full earnings due Dec 10",
+      "summary": "Costco Wholesale reported November/Q1 FY2027 net sales of $74.36B, up +12.7% year-over-year, with comparable sales growth of +11.0%. The company paid a $30 special dividend on December 4. Full Q1 FY27 earnings report is scheduled for December 10, 2026.",
+      "why": "好市多(COST)月度销售数据超预期，+11%可比增速印证会员消费韧性；$30特别股息已落地；12月10日财报前期权IV可能仍偏高，对sell-put策略有参考价值；距发布已4天，市场已初步消化但完整财报（Dec 10）才是关键催化，纳入作为前瞻预期锚。",
+      "source": "Costco IR",
+      "verified": true,
+      "keywords": [
+        "好市多",
+        "Costco",
+        "COST",
+        "会员店",
+        "仓储会员",
+        "特别股息"
+      ],
+      "translated": false,
+      "url": "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-December-Sales-Results/default.aspx",
+      "published_date": "2026-12-02",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-06",
       "is_new": false
     },
     {
