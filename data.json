@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-08 13:22 (北京时间)",
+  "updated_at": "2026-12-08 18:26 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,36 +9,67 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-08 13:22 (北京时间)",
-    "new_count": 4,
+    "at": "2026-12-08 18:26 (北京时间)",
+    "new_count": 3,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "def6bd85775f0756",
-      "tier": 1,
+      "id": "e180ccfc5ae83436",
+      "tier": 2,
       "lang": "zh",
       "markets": [
-        "A",
-        "HK"
+        "HK",
+        "US"
       ],
-      "time": "13:22",
+      "time": "09:00",
       "group": "大盘头条",
-      "title": "政治局召开会议研究2027年经济工作，首次将「完善资本市场稳市机制」纳入年度部署",
-      "summary": "中共中央政治局12月7日召开会议，分析研究2027年经济工作。会议提出「完善资本市场稳市机制，促进资本市场平稳健康发展」，这是稳市机制首次被写入政治局年度经济工作部署，同时会议要求实施更积极有效的财政政策和适度宽松的货币政策，并推动房地产市场企稳。",
-      "why": "稳市机制首入政治局年度经济工作定调，制度化程度大幅提升，意味着A股/港股在极端波动时有更强政策托底预期；叠加「积极有效财政+适度宽松货币」双政策加码，有利于提振风险偏好；对Sell Put持仓而言，系统性尾部风险有所降低。",
-      "source": "新华社",
+      "title": "高盛：中国互联网及AI模型五大主题驱动，上调互联网板块至首选",
+      "summary": "高盛发表研报，就中国互联网与AI模型提出五大主题，将互联网垂直板块上调至「首选」，对腾讯、阿里巴巴、美团等科网龙头维持看好判断。",
+      "why": "高盛将中国互联网整体板块升至首选，对持有腾讯、阿里的中长期仓位构成估值支撑；有助于降低 sell put 被行权风险；关注后续资金流入节奏。",
+      "source": "富途牛牛",
       "verified": true,
       "keywords": [
-        "宏观",
-        "macro",
-        "A股",
-        "港股",
-        "资本市场"
+        "腾讯",
+        "阿里巴巴",
+        "美团",
+        "中国互联网",
+        "高盛",
+        "Goldman"
       ],
       "translated": false,
-      "url": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html",
+      "url": "https://moomoo.com/hans/news/post/1006950705",
+      "published_date": "2026-12-08",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-08",
+      "is_new": true
+    },
+    {
+      "id": "d9b594de26cbdfad",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "12:00",
+      "group": "个股",
+      "title": "NYSE owner ICE moves to accept Circle's USDC as crypto futures collateral; effective Dec 21 pending CFTC nod",
+      "summary": "Intercontinental Exchange (ICE), owner of the NYSE, filed to allow USDC as collateral for cryptocurrency futures starting December 21, subject to CFTC approval, with a 2% haircut. Circle shares (CRCL) rose ~2.82% on the news.",
+      "why": "Circle (CRCL) 是持仓标的。ICE/NYSE级别采用USDC作为期货保证金，是稳定币进入主流金融基础设施的里程碑；结合此前GENIUS Act通过，机构采用提速是CRCL中长期核心催化剂，当日涨约2.8%对持有头寸有即时正面影响。",
+      "source": "CoinDesk",
+      "verified": true,
+      "keywords": [
+        "Circle",
+        "CRCL",
+        "USDC",
+        "stablecoin",
+        "稳定币"
+      ],
+      "translated": false,
+      "url": "https://coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
       "published_date": "2026-12-07",
       "still_developing": false,
       "cross_ref": "",
@@ -47,86 +78,28 @@
       "is_new": true
     },
     {
-      "id": "f601d89a2c192d87",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "13:22",
-      "group": "大盘头条",
-      "title": "美股周一全线下挫：纳指跌1.49%，英伟达四日连跌累计超16%，中概股逆势收涨，京东涨超4%",
-      "summary": "美东时间12月7日，标普500指数跌1.02%，纳斯达克综合指数跌1.49%，道琼斯工业平均指数跌0.67%。科技与芯片股领跌，英伟达已连续四个交易日下跌，累计跌幅超16%；特斯拉因SpaceX合并谈判正式终止大跌约10%。中概股走势分化，纳斯达克中国金龙指数涨约2%，京东涨超4%。",
-      "why": "美股连续两周科技股重挫，AI交易情绪持续受压；中概股逆势走强提示资金分流迹象，港股科技股可能跟随受益；期权策略需关注隐含波动率变化，SP500 -1%的日跌幅将推升VIX，Sell Put需评估Gamma敞口。",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "宏观",
-        "macro",
-        "US",
-        "英伟达",
-        "Nvidia",
-        "NVDA"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/stock/t/2026-12-08/doc-inkciwkx6910983.shtml",
-      "published_date": "2026-12-08",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-08",
-      "is_new": true
-    },
-    {
-      "id": "adc0ca06978796e6",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "A"
-      ],
-      "time": "13:22",
-      "group": "大盘头条",
-      "title": "A股四大证券报12月8日头条：政治局会议稳市信号凝聚，光模块等AI基础设施板块活跃",
-      "summary": "四大证券报12月8日头版聚焦政治局会议对资本市场的政策提振，分析人士认为稳市机制制度化将显著降低市场非理性大幅下跌的政策容忍空间。A股四大指数集体低开后震荡整理，光模块等AI基础设施相关板块逆势活跃。",
-      "why": "政治局会议次日四大证券报头条定调反映市场机构对政策的解读方向；AI基础设施板块活跃与英伟达GPU安全事件形成对照，A股相关供应链标的受益于国产算力替代逻辑；持仓中与AI基础设施相关的港股科技股（腾讯云、阿里云）或受间接带动。",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "宏观",
-        "A股",
-        "资本市场"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/stock/y/2026-12-08/doc-inkckpft3061169.shtml",
-      "published_date": "2026-12-08",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-08",
-      "is_new": true
-    },
-    {
-      "id": "600c9b03f5349436",
-      "tier": 2,
+      "id": "cfa3881db279ec18",
+      "tier": 3,
       "lang": "zh",
       "markets": [
         "HK"
       ],
-      "time": "13:22",
-      "group": "大盘头条",
-      "title": "港股12月8日：恒生科技50扩容后首个完整交易日，美股科技股连跌叠加美联储加息前夕施压",
-      "summary": "港股12月8日进入恒生科技指数扩容至50只后的首个完整交易日，宁德时代、立讯精密等20只新纳入成份股迎来关注。与此同时，美股科技股连续下挫（NVDA四日累跌约16%）及美联储12月9日起议息带来的双重压力施压港股市场，市场情绪偏谨慎。",
-      "why": "恒科50扩容引入工业与消费硬件标的，改变原有互联网高度集中结构，可能带来短期权重再平衡资金流；美股AI板块持续走弱抑制港科技情绪；美联储加息预期几乎确定，周四凌晨公布结果前港股处于不确定性窗口期，Sell Put短期宜降低仓位。",
-      "source": "格隆汇",
-      "verified": false,
+      "time": "09:30",
+      "group": "个股",
+      "title": "《大行》美银证券维持腾讯(00700.HK)「买入」评级，目标价调至700港元，料AI阵痛见顶、Q4自由现金流改善",
+      "summary": "美银证券维持腾讯控股买入评级，目标价由780港元下调至700港元，认为资本开支现金压力可能于2026年二至三季见顶，自由现金流有望自四季起改善，AI货币化逐步启动。",
+      "why": "腾讯是核心持仓。美银下调目标价至700港元压缩短期上方空间，但「买入」及「阵痛见顶」叙事为持仓者提供稳定预期；Q4自由现金流若真改善，将支撑回购/分红预期，间接降低 covered call 持续被覆盖的风险。",
+      "source": "富途牛牛",
+      "verified": true,
       "keywords": [
-        "港股",
-        "恒生指数",
-        "宏观"
+        "腾讯",
+        "Tencent",
+        "00700.HK",
+        "美银证券",
+        "目标价"
       ],
       "translated": false,
-      "url": "https://m.gelonghui.com/live/2200879",
+      "url": "https://moomoo.com/hans/news/post/1006820812",
       "published_date": "2026-12-08",
       "still_developing": false,
       "cross_ref": "",
@@ -1364,6 +1337,69 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-07",
+      "is_new": false
+    },
+    {
+      "id": "def6bd85775f0756",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "A",
+        "HK"
+      ],
+      "time": "13:22",
+      "group": "大盘头条",
+      "title": "政治局召开会议研究2027年经济工作，首次将「完善资本市场稳市机制」纳入年度部署",
+      "summary": "中共中央政治局12月7日召开会议，分析研究2027年经济工作。会议提出「完善资本市场稳市机制，促进资本市场平稳健康发展」，这是稳市机制首次被写入政治局年度经济工作部署，同时会议要求实施更积极有效的财政政策和适度宽松的货币政策，并推动房地产市场企稳。",
+      "why": "稳市机制首入政治局年度经济工作定调，制度化程度大幅提升，意味着A股/港股在极端波动时有更强政策托底预期；叠加「积极有效财政+适度宽松货币」双政策加码，有利于提振风险偏好；对Sell Put持仓而言，系统性尾部风险有所降低。",
+      "source": "新华社",
+      "verified": true,
+      "keywords": [
+        "宏观",
+        "macro",
+        "A股",
+        "港股",
+        "资本市场"
+      ],
+      "translated": false,
+      "url": "https://www.news.cn/politics/leaders/20261207/23bb94c77d7d4d9ab041722328efad32/c.html",
+      "published_date": "2026-12-07",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-08",
+      "is_new": false
+    },
+    {
+      "id": "f601d89a2c192d87",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "13:22",
+      "group": "大盘头条",
+      "title": "美股周一全线下挫：纳指跌1.49%，英伟达四日连跌累计超16%，中概股逆势收涨，京东涨超4%",
+      "summary": "美东时间12月7日，标普500指数跌1.02%，纳斯达克综合指数跌1.49%，道琼斯工业平均指数跌0.67%。科技与芯片股领跌，英伟达已连续四个交易日下跌，累计跌幅超16%；特斯拉因SpaceX合并谈判正式终止大跌约10%。中概股走势分化，纳斯达克中国金龙指数涨约2%，京东涨超4%。",
+      "why": "美股连续两周科技股重挫，AI交易情绪持续受压；中概股逆势走强提示资金分流迹象，港股科技股可能跟随受益；期权策略需关注隐含波动率变化，SP500 -1%的日跌幅将推升VIX，Sell Put需评估Gamma敞口。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "宏观",
+        "macro",
+        "US",
+        "英伟达",
+        "Nvidia",
+        "NVDA"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/stock/t/2026-12-08/doc-inkciwkx6910983.shtml",
+      "published_date": "2026-12-08",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-08",
       "is_new": false
     },
     {
@@ -2849,6 +2885,62 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-07",
+      "is_new": false
+    },
+    {
+      "id": "adc0ca06978796e6",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "A"
+      ],
+      "time": "13:22",
+      "group": "大盘头条",
+      "title": "A股四大证券报12月8日头条：政治局会议稳市信号凝聚，光模块等AI基础设施板块活跃",
+      "summary": "四大证券报12月8日头版聚焦政治局会议对资本市场的政策提振，分析人士认为稳市机制制度化将显著降低市场非理性大幅下跌的政策容忍空间。A股四大指数集体低开后震荡整理，光模块等AI基础设施相关板块逆势活跃。",
+      "why": "政治局会议次日四大证券报头条定调反映市场机构对政策的解读方向；AI基础设施板块活跃与英伟达GPU安全事件形成对照，A股相关供应链标的受益于国产算力替代逻辑；持仓中与AI基础设施相关的港股科技股（腾讯云、阿里云）或受间接带动。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "宏观",
+        "A股",
+        "资本市场"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/stock/y/2026-12-08/doc-inkckpft3061169.shtml",
+      "published_date": "2026-12-08",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-08",
+      "is_new": false
+    },
+    {
+      "id": "600c9b03f5349436",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "13:22",
+      "group": "大盘头条",
+      "title": "港股12月8日：恒生科技50扩容后首个完整交易日，美股科技股连跌叠加美联储加息前夕施压",
+      "summary": "港股12月8日进入恒生科技指数扩容至50只后的首个完整交易日，宁德时代、立讯精密等20只新纳入成份股迎来关注。与此同时，美股科技股连续下挫（NVDA四日累跌约16%）及美联储12月9日起议息带来的双重压力施压港股市场，市场情绪偏谨慎。",
+      "why": "恒科50扩容引入工业与消费硬件标的，改变原有互联网高度集中结构，可能带来短期权重再平衡资金流；美股AI板块持续走弱抑制港科技情绪；美联储加息预期几乎确定，周四凌晨公布结果前港股处于不确定性窗口期，Sell Put短期宜降低仓位。",
+      "source": "格隆汇",
+      "verified": false,
+      "keywords": [
+        "港股",
+        "恒生指数",
+        "宏观"
+      ],
+      "translated": false,
+      "url": "https://m.gelonghui.com/live/2200879",
+      "published_date": "2026-12-08",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-08",
       "is_new": false
     },
     {
