@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-09 13:11 (北京时间)",
+  "updated_at": "2026-12-09 18:23 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,102 +9,12 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-09 13:11 (北京时间)",
-    "new_count": 3,
+    "at": "2026-12-09 18:23 (北京时间)",
+    "new_count": 0,
     "degraded": 0,
-    "input_missing": false
+    "input_missing": true
   },
   "items": [
-    {
-      "id": "6897c6e01b0e4fe0",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "12:30",
-      "group": "大盘头条",
-      "title": "港股午评：恒指跌1.01% 科指跌1.4% 科网股、汽车股普跌 内房股走弱",
-      "summary": "恒生指数午盘跌1.01%至22324.93点，恒生科技指数跌1.4%，受AI行业忧虑压制，科网股及汽车股普跌。华润置地供股消息令内房股全线走弱，华润置地盘中一度跌逾12%。光通信板块领跌，中际旭创跌超7%，市场担忧海外云厂商可能削减资本开支。",
-      "why": "AI压制导致港股科技仓位整体承压，美联储决议前市场情绪谨慎；期权卖方需注意近期隐含波动率可能因两大不确定事件（FOMC + 供股）同日叠加而上升。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "恒指",
-        "港股",
-        "科技股",
-        "AI",
-        "恒生科技指数"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-09/doc-inkcpaus5664750.shtml",
-      "published_date": "2026-12-09",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-09",
-      "is_new": true
-    },
-    {
-      "id": "1f2affb971fc3092",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "10:00",
-      "group": "大盘头条",
-      "title": "华润置地拟供股筹资约233亿港元，内房股全线走弱，高盛维持买入",
-      "summary": "华润置地（01109.HK）公告以非包销基准供股，每100股配发15股，认购价21.82港元，最多筹资约233.4亿港元，约八成用于一二线城市核心物业开发。华润集团承诺认购全部配额。公告发布后股价跌13.89%，内房股全线走弱。高盛维持买入评级，认为此举主动补充资本、有助降低净负债率，但短期EPS和ROE承压。",
-      "why": "大规模供股摊薄股本，短期盈利指标受压，连带拖累内房板块情绪；对于持有内房相关期权头寸者，供股消息带来的价格跳水和不确定性需重点评估。",
-      "source": "21世纪经济报道",
-      "verified": true,
-      "keywords": [
-        "华润置地",
-        "供股",
-        "内房股",
-        "港股",
-        "1109.HK"
-      ],
-      "translated": false,
-      "url": "https://www.21jingji.com/article/20261209/herald/31eec2f60c95a29892597f654dd7e6f3.html",
-      "published_date": "2026-12-09",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-09",
-      "is_new": true
-    },
-    {
-      "id": "5b7f5d411c7c8ace",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "港股早报｜华尔街投行唱多中国AI股 港股明年IPO活跃度或延续",
-      "summary": "华尔街多家投行发布研报唱多中国AI股，认为港股科技估值仍具吸引力。业内预计2027年港股IPO项目储备充足，整体活跃度有望延续，但全年募资额或难超2026年高点。",
-      "why": "外资增配中国AI股的预期利好腾讯、阿里云等核心持仓的估值修复；IPO市场活跃也对富途等互联网券商构成催化。",
-      "source": "21世纪经济报道",
-      "verified": true,
-      "keywords": [
-        "港股",
-        "AI股",
-        "IPO",
-        "华尔街投行",
-        "中国科技"
-      ],
-      "translated": false,
-      "url": "https://www.21jingji.com/article/20261209/herald/f7772c6825bb87c24b479b2838042f2f.html",
-      "published_date": "2026-12-09",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-09",
-      "is_new": true
-    },
     {
       "id": "81030fec629a3291",
       "tier": 1,
@@ -1335,6 +1245,66 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-08",
+      "is_new": false
+    },
+    {
+      "id": "6897c6e01b0e4fe0",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "12:30",
+      "group": "大盘头条",
+      "title": "港股午评：恒指跌1.01% 科指跌1.4% 科网股、汽车股普跌 内房股走弱",
+      "summary": "恒生指数午盘跌1.01%至22324.93点，恒生科技指数跌1.4%，受AI行业忧虑压制，科网股及汽车股普跌。华润置地供股消息令内房股全线走弱，华润置地盘中一度跌逾12%。光通信板块领跌，中际旭创跌超7%，市场担忧海外云厂商可能削减资本开支。",
+      "why": "AI压制导致港股科技仓位整体承压，美联储决议前市场情绪谨慎；期权卖方需注意近期隐含波动率可能因两大不确定事件（FOMC + 供股）同日叠加而上升。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "恒指",
+        "港股",
+        "科技股",
+        "AI",
+        "恒生科技指数"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-09/doc-inkcpaus5664750.shtml",
+      "published_date": "2026-12-09",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-09",
+      "is_new": false
+    },
+    {
+      "id": "1f2affb971fc3092",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "10:00",
+      "group": "大盘头条",
+      "title": "华润置地拟供股筹资约233亿港元，内房股全线走弱，高盛维持买入",
+      "summary": "华润置地（01109.HK）公告以非包销基准供股，每100股配发15股，认购价21.82港元，最多筹资约233.4亿港元，约八成用于一二线城市核心物业开发。华润集团承诺认购全部配额。公告发布后股价跌13.89%，内房股全线走弱。高盛维持买入评级，认为此举主动补充资本、有助降低净负债率，但短期EPS和ROE承压。",
+      "why": "大规模供股摊薄股本，短期盈利指标受压，连带拖累内房板块情绪；对于持有内房相关期权头寸者，供股消息带来的价格跳水和不确定性需重点评估。",
+      "source": "21世纪经济报道",
+      "verified": true,
+      "keywords": [
+        "华润置地",
+        "供股",
+        "内房股",
+        "港股",
+        "1109.HK"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261209/herald/31eec2f60c95a29892597f654dd7e6f3.html",
+      "published_date": "2026-12-09",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-09",
       "is_new": false
     },
     {
@@ -2655,6 +2625,36 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-08",
+      "is_new": false
+    },
+    {
+      "id": "5b7f5d411c7c8ace",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "港股早报｜华尔街投行唱多中国AI股 港股明年IPO活跃度或延续",
+      "summary": "华尔街多家投行发布研报唱多中国AI股，认为港股科技估值仍具吸引力。业内预计2027年港股IPO项目储备充足，整体活跃度有望延续，但全年募资额或难超2026年高点。",
+      "why": "外资增配中国AI股的预期利好腾讯、阿里云等核心持仓的估值修复；IPO市场活跃也对富途等互联网券商构成催化。",
+      "source": "21世纪经济报道",
+      "verified": true,
+      "keywords": [
+        "港股",
+        "AI股",
+        "IPO",
+        "华尔街投行",
+        "中国科技"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261209/herald/f7772c6825bb87c24b479b2838042f2f.html",
+      "published_date": "2026-12-09",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-09",
       "is_new": false
     },
     {
