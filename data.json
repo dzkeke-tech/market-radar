@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-09 08:19 (北京时间)",
+  "updated_at": "2026-12-09 08:21 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,12 +9,195 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-09 08:19 (北京时间)",
-    "new_count": 0,
+    "at": "2026-12-09 08:21 (北京时间)",
+    "new_count": 6,
     "degraded": 0,
-    "input_missing": true
+    "input_missing": false
   },
   "items": [
+    {
+      "id": "a9db143b32a68ac2",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "美联储年末议息：今日公布决议，市场押注加息25BP，沃什措辞将成2027年交易关键",
+      "summary": "美联储12月8-9日议息会议今日（北京时间12月10日凌晨3点）公布利率决议，市场普遍押注加息25BP，联邦基金利率目标区间将升至4.00%-4.25%。多家机构认为加息本身「几无悬念」，市场焦点转向12月点阵图与主席沃什发布会措辞，以判断2027年降息或继续紧缩的路径。",
+      "why": "年内最后议息结果及点阵图将为2027年利率路径定调，科技股与港股对长端利率高度敏感；沃什若释放鹰派信号可能重压估值，Sell Put策略注意行权价下行风险；CME数据显示市场此前已定价加息25BP概率逾96%。",
+      "source": "21世纪经济报道",
+      "verified": true,
+      "keywords": [
+        "美联储",
+        "利率",
+        "FOMC",
+        "宏观",
+        "macro"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261208/herald/df7b0eb5032dddeafe57dd1aa8e3dc01.html",
+      "published_date": "2026-12-08",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-09",
+      "is_new": true
+    },
+    {
+      "id": "6c596c1fdd3f9543",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "HK",
+        "US",
+        "A"
+      ],
+      "time": "09:30",
+      "group": "大盘头条",
+      "title": "China's November import growth hit five-year high, outpacing exports for second month",
+      "summary": "China's November exports rose 30.2% year-on-year to $429.73B, while imports surged 41.8% — the fastest pace in over five years — to $312.19B. Monthly trade surplus was $117.54B. The January-to-November cumulative surplus reached $1.16 trillion, nearly matching the full-year 2025 record. Integrated circuit exports jumped 122.1% in value terms, while factories rushed to frontload imports ahead of the potential US tariff changes when the US-China trade truce expires Jan 10, 2027.",
+      "why": "11月进出口双超预期，进口激增（+41.8%）反映内地厂商大规模抢购备货，2027年1月10日贸易协议到期风险是重要催化；集成电路出口+122%印证中国AI硬件出口持续攀升，对港股科技与出口链构成阶段性正面支撑；关注贸易协议续签动向。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "中国贸易",
+        "出口",
+        "进口",
+        "宏观",
+        "macro",
+        "关税"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+      "published_date": "2026-12-08",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-09",
+      "is_new": true
+    },
+    {
+      "id": "1ab919acb4373966",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "Stock Market Today, Dec. 8: Nasdaq Rebounds as Microsoft Surges 4% and AI Stocks Find Their Footing",
+      "summary": "US stocks rebounded Tuesday ahead of Wednesday's Fed rate decision. The S&P 500 rose 0.48% to 7,257 and the Nasdaq gained 0.84% to 24,026. Microsoft led gains, up 3.99%, lifting the broader tech sector after two sessions of losses driven by Nvidia's internal-control scandal and macro concerns. The VIX declined 6.15% to 21.83.",
+      "why": "科技股两日调整后V型反弹，VIX回落利于Sell Put策略；微软+4%提振AI整体情绪；FOMC决议今晚（北京时间12月10日凌晨3点）将决定短期方向；S&P 7257/Nasdaq 24026可作为期权定价的近期锚点。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "美股",
+        "Nasdaq",
+        "科技股",
+        "宏观",
+        "Microsoft"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+      "published_date": "2026-12-08",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-09",
+      "is_new": true
+    },
+    {
+      "id": "c2b7f3c489507d83",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "10:00",
+      "group": "大盘头条",
+      "title": "美股正式迈入「23小时交易时代」：五大平台12月6日起启动，亚洲市场首日未见虹吸效应",
+      "summary": "纳斯达克、NYSE Arca等五大美股交易所12月6日起启动延长交易时段，每天近23小时运行（留一小时维护），北京时间每周一至五上午10点起即可交易美股。首日亚洲投资者热情超预期，部分机构成交量超出预期，但机构端整体冷淡，花旗等大行未跟进，主要由亚洲散户推动。",
+      "why": "新交易时段直接提升亚洲投资者的美股参与效率，突发消息定价节奏加快；持有美股仓位（NVDA/TSLA/MSFT等）的投资者需关注盘中管理要求提升；流动性摊薄可能导致Bid-Ask价差走阔，期权策略应相应调整执行时段。",
+      "source": "21世纪经济报道",
+      "verified": true,
+      "keywords": [
+        "美股",
+        "交易时段",
+        "宏观",
+        "亚洲投资者"
+      ],
+      "translated": false,
+      "url": "https://21jingji.com/article/20261208/herald/c3818fa07f70d256e8c6e89430285bf4.html",
+      "published_date": "2026-12-08",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-09",
+      "is_new": true
+    },
+    {
+      "id": "04fe2f53246bb829",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "10:00",
+      "group": "个股",
+      "title": "外卖大战熄火，有利于经营质量好的平台",
+      "summary": "随着美团Q3外卖单位经济效益（UE）持续为正并重回盈利，各平台补贴战热度明显消退。分析认为竞争格局向质量型平台倾斜，京东、阿里即时零售烧钱力度趋于保守；美团规模优势与UE改善有望在2027年持续兑现，管理层表示四季度平均UE与9月相当，2027年将显著改善。",
+      "why": "延续报道：外卖价格战降温是美团（3690.HK）持仓最直接的正向信号，竞争格局仍在演变中；UE持续改善支持Sell Put策略可适度增加名义仓位；关注美团Q4及2027年指引是否进一步确认盈利趋势。",
+      "source": "21世纪经济报道",
+      "verified": false,
+      "keywords": [
+        "美团",
+        "Meituan",
+        "3690.HK",
+        "外卖",
+        "即时零售"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261204/herald/f647a2259a07067712212b387d9763ad.html",
+      "published_date": "2026-12-04",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-09",
+      "is_new": true
+    },
+    {
+      "id": "5483b0278ed07817",
+      "tier": 3,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "09:00",
+      "group": "大盘头条",
+      "title": "港股风向标｜多空观望恒指缩量震荡，机构称高波动格局或延续",
+      "summary": "12月7日港股恒生指数全天成交仅约1973亿港元，处于缩量震荡状态，多空双方观望情绪明显。机构分析认为，美联储政策不确定性叠加中国内地经济数据分化，港股短期内可能延续高波动特征。恒生科技指数同日涨0.95%，国企指数涨0.48%。",
+      "why": "港股成交持续萎缩，高波动预期下做多弹性受限；下半周FOMC决议将是短期关键催化剂；Sell Put策略持仓需注意IV偏高时勿盲目追卖，等待决议后方向明朗再操作。",
+      "source": "21世纪经济报道",
+      "verified": false,
+      "keywords": [
+        "港股",
+        "恒生指数",
+        "宏观",
+        "波动率"
+      ],
+      "translated": false,
+      "url": "https://m.21jingji.com/article/20261207/herald/2e141edb45aae48ad0b2939488034c90.html",
+      "published_date": "2026-12-07",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-09",
+      "is_new": true
+    },
     {
       "id": "81030fec629a3291",
       "tier": 1,
