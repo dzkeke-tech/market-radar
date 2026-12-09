@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-09 18:23 (北京时间)",
+  "updated_at": "2026-12-09 18:24 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,12 +9,107 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-09 18:23 (北京时间)",
-    "new_count": 0,
+    "at": "2026-12-09 18:24 (北京时间)",
+    "new_count": 3,
     "degraded": 0,
-    "input_missing": true
+    "input_missing": false
   },
   "items": [
+    {
+      "id": "1c656b4eace6cbaf",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "HK",
+        "A",
+        "US"
+      ],
+      "time": "12:00",
+      "group": "大盘头条",
+      "title": "A股午盘创业板跌1.81%、上证跌0.57%，英伟达连跌第五日、OpenAI营收停滞拖累全球科技情绪",
+      "summary": "2026年12月9日午盘，A股上证综指跌0.57%报3618.89点，创业板指跌1.81%报2293.57点，科创50微涨0.11%。全球科技情绪持续受到英伟达10-Q延迟（内控重大缺陷）和OpenAI年化营收约500亿美元、低于Q4内部目标约20%的双重利空压制；港股恒指同步跌逾1%，科网股与汽车股领跌。光刻机概念和量子科技（张江高科、神州信息等10CM涨停）逆势活跃，显示国产替代逻辑升温。",
+      "why": "AI科技持仓日内浮亏压力加大，全球AI叙事受到OpenAI增长停滞冲击；量子/光刻机板块逆势则提示A股部分资金转向国产替代题材，可关注对冲方向切换信号。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "A股",
+        "创业板",
+        "科技股",
+        "OpenAI",
+        "英伟达",
+        "量子科技"
+      ],
+      "translated": false,
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wvg9.html",
+      "published_date": "2026-12-09",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-09",
+      "is_new": true
+    },
+    {
+      "id": "25d793236ccf261d",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "00:00",
+      "group": "大盘头条",
+      "title": "Houthi drone strikes landmark Faisaliah Tower in Riyadh — 5th consecutive attack on Saudi capital since November",
+      "summary": "A Houthi drone struck the iconic Faisaliah Tower in central Riyadh on December 6, causing minor facade damage. Saudi civil defence confirmed limited casualties; the Houthis said the attack was retaliation for Saudi-led coalition strikes in Yemen. This marks the fifth consecutive Houthi attack on major Saudi office towers since November, following hits on the Public Investment Fund tower and Aramco headquarters.",
+      "why": "中东局势持续升级，连环袭击沙特地标建筑可能冲击全球能源供应预期和油价，对全球宏观风险溢价形成压力；叠加美联储加息和AI科技利空，全球避险情绪值得关注。",
+      "source": "SCMP",
+      "verified": true,
+      "keywords": [
+        "Houthi",
+        "Saudi Arabia",
+        "Riyadh",
+        "geopolitical",
+        "oil"
+      ],
+      "translated": false,
+      "url": "https://scmp.com/news/world/middle-east/article/3377049/houthis-strike-landmark-saudi-skyscraper-power-plant-yemen-conflict-escalates",
+      "published_date": "2026-12-06",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-09",
+      "is_new": true
+    },
+    {
+      "id": "dba0b7f1a1105178",
+      "tier": 3,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "00:00",
+      "group": "个股",
+      "title": "腾讯 WorkBuddy 接入苹果 Keynote、Pages、Numbers，实现跨应用 AI 辅助无需切换窗口",
+      "summary": "腾讯 WorkBuddy 于2026年12月8日宣布，通过 MCP 协议接入苹果 Keynote 讲演、Pages 文稿和 Numbers 表格，用户无需切换窗口即可在苹果原生办公应用内直接调用 AI 能力（如改字、算数等功能）。",
+      "why": "里程碑型软新闻：腾讯企业AI工具生态正向苹果原生办公场景延伸，扩大WorkBuddy的平台覆盖；对腾讯（00700.HK）企业服务赛道的长期意义大于短期股价刺激，可作为企业AI工具商业化进展的参考指标。",
+      "source": "新浪",
+      "verified": false,
+      "keywords": [
+        "腾讯",
+        "WorkBuddy",
+        "0700.HK",
+        "MCP",
+        "苹果",
+        "企业AI"
+      ],
+      "translated": false,
+      "url": "https://www.sina.cn/weibo/detail/5373918133355215.html",
+      "published_date": "2026-12-08",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-09",
+      "is_new": true
+    },
     {
       "id": "81030fec629a3291",
       "tier": 1,
