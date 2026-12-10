@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-10 08:18 (北京时间)",
+  "updated_at": "2026-12-10 13:17 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,36 +9,37 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-10 08:18 (北京时间)",
-    "new_count": 4,
+    "at": "2026-12-10 13:17 (北京时间)",
+    "new_count": 5,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "19e3270929a7a164",
+      "id": "ebe2a055574c843a",
       "tier": 1,
       "lang": "zh",
       "markets": [
         "US"
       ],
-      "time": "02:00",
+      "time": "10:00",
       "group": "大盘头条",
-      "title": "美联储全票加息25个基点，联邦基金利率升至4.00-4.25%，点阵图预示2027年再加息两次",
-      "summary": "美联储以12-0全票通过，将联邦基金利率目标区间上调25个基点至4.00%-4.25%，为今年第二次加息。点阵图显示多数官员预计2027年还将加息两次；美联储主席沃什未提交预测，并表示明年点阵图使用方式将有所调整。沃什承认高利率对房地产市场造成困境。",
-      "why": "今年第二次加息，利率路径持续鹰派，直接推高无风险利率，压缩成长股估值；sell put仓位需关注隐波上升风险，行权价设置宜保守。",
-      "source": "新浪财经",
+      "title": "博通Q4营收354亿美元同比大增97%，AI芯片收入暴增245%，2027财年AI指引上调至1250亿美元",
+      "summary": "博通(AVGO)公布2026财年第四季度营收354.42亿美元，同比增97%，超出市场预期349亿。AI半导体收入223亿美元，同比增245%；管理层将2027财年AI收入指引从1150亿上调至1250亿美元，Q1指引387亿美元同比增100%。",
+      "why": "博通定制AI芯片(ASIC/XPU)大幅超预期，彰显AI算力需求仍在加速；验证AI基础设施投资仍在扩大，对整个AI生态（英伟达、美光等持仓）形成正向背书，也表明定制芯片对GPU的分流效应正在增强。",
+      "source": "21世纪经济报道",
       "verified": true,
       "keywords": [
-        "美联储",
-        "加息",
-        "利率",
-        "点阵图",
-        "沃什",
-        "Kevin Warsh"
+        "博通",
+        "AVGO",
+        "AI芯片",
+        "ASIC",
+        "业绩",
+        "营收",
+        "XPU"
       ],
       "translated": false,
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqwt6124604.shtml",
+      "url": "https://www.21jingji.com/article/20261210/herald/be7a1997a6f6be41d50112d99271c964.html",
       "published_date": "2026-12-10",
       "still_developing": false,
       "cross_ref": "",
@@ -47,61 +48,30 @@
       "is_new": true
     },
     {
-      "id": "3d954d107780bd7e",
+      "id": "bcfa65abb550bff3",
       "tier": 1,
-      "lang": "zh",
+      "lang": "en",
       "markets": [
         "US"
       ],
-      "time": "03:30",
-      "group": "大盘头条",
-      "title": "美联储鹰派信号触发市场波动：芯片股逆势爆发，特斯拉跌超4%，道指跌约200点",
-      "summary": "美联储加息25bp后，市场分化明显。费城半导体指数大涨超3%，美光科技涨超11%；科技七巨头多数承压，特斯拉跌超4%，微软跌近4%，道指跌约200点，标普和纳指基本持平。2年/10年期国债收益率利差收窄至13bp，为2024年12月以来最窄；现货黄金短线急跌35美元，美元指数大幅拉升。",
-      "why": "芯片股与大型科技股行情明显分化；HBM/存储相关标的受益（美光、SK海力士），特斯拉covered call可考虑兑现；债市趋平暗示经济前景存疑，对港股成长股估值有压力。",
-      "source": "21世纪经济报道",
+      "time": "03:00",
+      "group": "个股",
+      "title": "Micron stock surges ~11% as CHIPS Act buyback restriction expires; $35B repurchase authorization unlocked",
+      "summary": "美光科技(MU)12月9日大涨约11%，收于739.08美元。芯片法案对回购的限制于当日到期，公司已将回购授权上调至351.6亿美元。Q1财报将于12月17日公布，市场视之为下一催化剂。",
+      "why": "CHIPS Act回购限制解除是明确正面事件，351亿美元回购潜力巨大；12月17日财报将验证HBM/DRAM需求趋势；sell put可在当前波动率回落后考虑择机建仓，但需等财报风险过后再入场。",
+      "source": "CNBC",
       "verified": true,
       "keywords": [
-        "美股",
-        "芯片",
-        "费城半导体",
         "美光",
-        "特斯拉",
-        "国债利差"
+        "MU",
+        "CHIPS Act",
+        "回购",
+        "DRAM",
+        "HBM",
+        "存储芯片"
       ],
       "translated": false,
-      "url": "https://m.21jingji.com/article/20261210/herald/8db2c89fbfb6f5c45710c6d8436a4840.html",
-      "published_date": "2026-12-10",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-10",
-      "is_new": true
-    },
-    {
-      "id": "41a53c137253840b",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "A",
-        "HK"
-      ],
-      "time": "09:30",
-      "group": "大盘头条",
-      "title": "国家统计局：11月CPI同比+0.6%，核心CPI+0.8%，PPI+5.3%；黄金饰品价格2022年3月以来首次同比转降",
-      "summary": "国家统计局12月9日发布数据：11月CPI同比上涨0.6%（环比-0.2%），核心CPI+0.8%与上月持平；PPI同比+5.3%，环比由上月+0.7%转为-0.3%。黄金饰品价格同比由正转负，为2022年3月以来首次同比转降，显示国内消费价格压力整体温和。",
-      "why": "黄金饰品价格同比转降，金价压力对老铺黄金等珠宝板块构成估值拖累，注意珠宝类标的隐含波动率变化；PPI环比走弱提示工业需求边际降温，对工业类持仓保持观望。",
-      "source": "21世纪经济报道",
-      "verified": true,
-      "keywords": [
-        "CPI",
-        "PPI",
-        "通胀",
-        "黄金饰品",
-        "国家统计局",
-        "老铺黄金"
-      ],
-      "translated": false,
-      "url": "https://www.21jingji.com/article/20261209/herald/dcd023bc5bf0939bf06df55803fc8d87.html",
+      "url": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
       "published_date": "2026-12-09",
       "still_developing": false,
       "cross_ref": "",
@@ -110,29 +80,93 @@
       "is_new": true
     },
     {
-      "id": "86424ce950475e4c",
+      "id": "274b1167d5684f5f",
       "tier": 2,
       "lang": "zh",
       "markets": [
         "HK"
       ],
-      "time": "16:30",
+      "time": "09:00",
       "group": "大盘头条",
-      "title": "港股恒指观望议息收跌0.49%，12月9日成交额1561亿港元跌至两月新低",
-      "summary": "港股12月9日终止两连升，恒生指数收跌0.49%报22443点，成交额约1561亿港元为近两个月低点，北水成交额显著下降。市场等待美联储议息决议，整体观望情绪浓厚，A股方面上证综指跌0.12%，创业板跌1.35%，全市场成交约1.42万亿。",
-      "why": "港股成交持续萎缩显示资金谨慎；美联储鹰派加息后北水流入可能进一步受压；持有港股个股sell put须关注流动性收紧风险。",
-      "source": "富途牛牛",
-      "verified": false,
+      "title": "美联储加息后香港金管局上调基准利率至4.5%，港股私募加码基石投资",
+      "summary": "香港金管局宣布将基准利率上调25基点至4.50%（从4.25%），联系汇率机制下港元利率随美联储自动跟随。分析人士认为加息落地后扰动有望减弱，恒指下行空间有限；与此同时据报道私募机构正加码港股IPO基石投资。",
+      "why": "港元加息至4.5%，港股资金成本进一步抬升；存款吸引力与股票的相对优势此消彼长，高股息蓝筹受压，但加息落地后不确定性边际降低，可关注短期波动率机会。",
+      "source": "21世纪经济报道",
+      "verified": true,
       "keywords": [
-        "港股",
-        "恒生指数",
-        "成交额",
-        "北水",
-        "议息"
+        "香港金管局",
+        "HKMA",
+        "加息",
+        "港元",
+        "利率",
+        "港股"
       ],
       "translated": false,
-      "url": "https://news.futunn.com/post/1006959976/jinshi-data-global-financial-breakfast-december-10-2026",
+      "url": "https://www.21jingji.com/article/20261210/herald/69d6e42b6b834cc9778b62f3b5ebeb3e.html",
       "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-10",
+      "is_new": true
+    },
+    {
+      "id": "6be5a6fc6cf2556a",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "10:30",
+      "group": "大盘头条",
+      "title": "特朗普批评美联储加息『扼杀美国经济』，要求立即降息；众议院通过短期拨款法案",
+      "summary": "美联储宣布加息后，特朗普公开批评此决定，称美联储正在扼杀美国经济，呼吁立即降息。美联储主席沃什表示自己未收到特朗普的邮件。众议院同日通过短期拨款法案以避免政府关门。",
+      "why": "政治对央行的干预信号加剧；若政治压力最终影响美联储独立性，将对长端利率路径产生重要影响，对美元和风险资产均构成额外变量，需持续关注。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "特朗普",
+        "美联储",
+        "加息",
+        "宏观",
+        "政策",
+        "Kevin Warsh"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqveu9762286.shtml",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-10",
+      "is_new": true
+    },
+    {
+      "id": "d0ae1ccc570c98e3",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "11:00",
+      "group": "个股",
+      "title": "谷歌推出企业版Gemini智能体，支持OpenAI和Anthropic模型，同步发布虚拟同事Minis",
+      "summary": "谷歌12月9日面向企业用户正式上线Gemini智能体，可云端处理多步骤任务，接入Google Workspace及Microsoft 365，可自动选择底层AI模型（含Anthropic Claude，OpenAI模型下周预览开放）。同步推出的Minis虚拟同事拥有独立企业邮箱与日历，谷歌云高管称当季度即可贡献收入。",
+      "why": "谷歌AI商业化进入企业服务赛道，直接关系GOOGL云业务增长（上季度同比增34%）；与Anthropic等多模型生态捆绑增强护城河，对long GOOGL持仓构成正面催化，可关注covered call时机。",
+      "source": "新浪科技",
+      "verified": true,
+      "keywords": [
+        "谷歌",
+        "Gemini",
+        "GOOGL",
+        "AI",
+        "企业智能体",
+        "云计算",
+        "Google Cloud"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-09/doc-inkcqehx6228439.shtml",
+      "published_date": "2026-12-09",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
@@ -1287,6 +1321,100 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-09",
+      "is_new": false
+    },
+    {
+      "id": "19e3270929a7a164",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "02:00",
+      "group": "大盘头条",
+      "title": "美联储全票加息25个基点，联邦基金利率升至4.00-4.25%，点阵图预示2027年再加息两次",
+      "summary": "美联储以12-0全票通过，将联邦基金利率目标区间上调25个基点至4.00%-4.25%，为今年第二次加息。点阵图显示多数官员预计2027年还将加息两次；美联储主席沃什未提交预测，并表示明年点阵图使用方式将有所调整。沃什承认高利率对房地产市场造成困境。",
+      "why": "今年第二次加息，利率路径持续鹰派，直接推高无风险利率，压缩成长股估值；sell put仓位需关注隐波上升风险，行权价设置宜保守。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "美联储",
+        "加息",
+        "利率",
+        "点阵图",
+        "沃什",
+        "Kevin Warsh"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqwt6124604.shtml",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-10",
+      "is_new": false
+    },
+    {
+      "id": "3d954d107780bd7e",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "03:30",
+      "group": "大盘头条",
+      "title": "美联储鹰派信号触发市场波动：芯片股逆势爆发，特斯拉跌超4%，道指跌约200点",
+      "summary": "美联储加息25bp后，市场分化明显。费城半导体指数大涨超3%，美光科技涨超11%；科技七巨头多数承压，特斯拉跌超4%，微软跌近4%，道指跌约200点，标普和纳指基本持平。2年/10年期国债收益率利差收窄至13bp，为2024年12月以来最窄；现货黄金短线急跌35美元，美元指数大幅拉升。",
+      "why": "芯片股与大型科技股行情明显分化；HBM/存储相关标的受益（美光、SK海力士），特斯拉covered call可考虑兑现；债市趋平暗示经济前景存疑，对港股成长股估值有压力。",
+      "source": "21世纪经济报道",
+      "verified": true,
+      "keywords": [
+        "美股",
+        "芯片",
+        "费城半导体",
+        "美光",
+        "特斯拉",
+        "国债利差"
+      ],
+      "translated": false,
+      "url": "https://m.21jingji.com/article/20261210/herald/8db2c89fbfb6f5c45710c6d8436a4840.html",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-10",
+      "is_new": false
+    },
+    {
+      "id": "41a53c137253840b",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "A",
+        "HK"
+      ],
+      "time": "09:30",
+      "group": "大盘头条",
+      "title": "国家统计局：11月CPI同比+0.6%，核心CPI+0.8%，PPI+5.3%；黄金饰品价格2022年3月以来首次同比转降",
+      "summary": "国家统计局12月9日发布数据：11月CPI同比上涨0.6%（环比-0.2%），核心CPI+0.8%与上月持平；PPI同比+5.3%，环比由上月+0.7%转为-0.3%。黄金饰品价格同比由正转负，为2022年3月以来首次同比转降，显示国内消费价格压力整体温和。",
+      "why": "黄金饰品价格同比转降，金价压力对老铺黄金等珠宝板块构成估值拖累，注意珠宝类标的隐含波动率变化；PPI环比走弱提示工业需求边际降温，对工业类持仓保持观望。",
+      "source": "21世纪经济报道",
+      "verified": true,
+      "keywords": [
+        "CPI",
+        "PPI",
+        "通胀",
+        "黄金饰品",
+        "国家统计局",
+        "老铺黄金"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261209/herald/dcd023bc5bf0939bf06df55803fc8d87.html",
+      "published_date": "2026-12-09",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-10",
       "is_new": false
     },
     {
@@ -2538,6 +2666,36 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-09",
+      "is_new": false
+    },
+    {
+      "id": "86424ce950475e4c",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "16:30",
+      "group": "大盘头条",
+      "title": "港股恒指观望议息收跌0.49%，12月9日成交额1561亿港元跌至两月新低",
+      "summary": "港股12月9日终止两连升，恒生指数收跌0.49%报22443点，成交额约1561亿港元为近两个月低点，北水成交额显著下降。市场等待美联储议息决议，整体观望情绪浓厚，A股方面上证综指跌0.12%，创业板跌1.35%，全市场成交约1.42万亿。",
+      "why": "港股成交持续萎缩显示资金谨慎；美联储鹰派加息后北水流入可能进一步受压；持有港股个股sell put须关注流动性收紧风险。",
+      "source": "富途牛牛",
+      "verified": false,
+      "keywords": [
+        "港股",
+        "恒生指数",
+        "成交额",
+        "北水",
+        "议息"
+      ],
+      "translated": false,
+      "url": "https://news.futunn.com/post/1006959976/jinshi-data-global-financial-breakfast-december-10-2026",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-10",
       "is_new": false
     },
     {
