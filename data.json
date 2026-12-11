@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-11 08:18 (北京时间)",
+  "updated_at": "2026-12-11 13:20 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,35 +9,36 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-11 08:18 (北京时间)",
-    "new_count": 3,
+    "at": "2026-12-11 13:20 (北京时间)",
+    "new_count": 8,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "66f46787f83abb91",
+      "id": "a0a28246b665140f",
       "tier": 1,
       "lang": "zh",
       "markets": [
-        "US"
+        "A",
+        "HK"
       ],
-      "time": "14:00",
+      "time": "09:00",
       "group": "大盘头条",
-      "title": "美联储全票加息25bp至4.00%-4.25%，点阵图暗示2027年再加两次",
-      "summary": "FOMC以12比0全票加息25个基点，联邦基金利率目标区间升至4.00%-4.25%；2027年点阵图中值升至4.625%，美联储主席沃什表示通胀仍高于2%目标，特朗普批评此次加息。",
-      "why": "全球最重要的利率决策，鹰派预期重置；高波动率环境下sell put策略需提高行权价审慎度，同时关注港股/科技持仓受外资抛售影响。",
-      "source": "新浪财经",
+      "title": "中央经济工作会议闭幕，定调2027年积极财政+适度宽松货币，释放国补延续信号",
+      "summary": "2026年中央经济工作会议12月9至10日在北京举行，习近平发表重要讲话；财政政策定调积极有效、货币政策适度宽松；突出就业优先与扩大内需战略，释放国补明年延续信号，部署十五五规划109项重大工程。",
+      "why": "年度最高级别政策定调，宽松货币信号有助于降低估值压力；国补延续有利消费电子（小米）、餐饮（美团、海底捞）等持仓；扩大内需导向对国内消费科技赛道中长期利好。",
+      "source": "新浪新闻（新华社）",
       "verified": true,
       "keywords": [
-        "美联储",
-        "加息",
-        "FOMC",
-        "利率",
-        "宏观"
+        "中央经济工作会议",
+        "宏观政策",
+        "国补",
+        "消费",
+        "货币政策"
       ],
       "translated": false,
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9849274.shtml",
+      "url": "https://news.sina.com.cn/c/xl/2026-12-10/doc-inkcrwsp5462681.shtml",
       "published_date": "2026-12-10",
       "still_developing": false,
       "cross_ref": "",
@@ -46,29 +47,58 @@
       "is_new": true
     },
     {
-      "id": "b9b0c5e9c3d7f4d7",
+      "id": "ca2dd905e54dd866",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "00:30",
+      "group": "大盘头条",
+      "title": "美国11月CPI同比升3.7%，核心CPI 2.9%创14个月新高，加息预期持续升温",
+      "summary": "美国劳工部12月10日公布11月CPI：同比涨3.7%（符合预期），月环比跌0.1%（受能源价格下滑拖累）；核心CPI同比2.9%，创14个月新高，环比升0.2%。核心通胀持续高位，强化高利率更长时间预期。",
+      "why": "核心通胀高位与美联储鹰派加息路径共振，引发美股大跌约3%；对持有美股多头的组合构成短期下行压力；sell put策略需关注隐含波动率升高带来的保证金压力。",
+      "source": "21世纪经济报道",
+      "verified": true,
+      "keywords": [
+        "CPI",
+        "通胀",
+        "美联储",
+        "加息",
+        "宏观"
+      ],
+      "translated": false,
+      "url": "https://21jingji.com/article/20261211/herald/d4b8b7371d7f0ca68d75b3d465ed1a45.html",
+      "published_date": "2026-12-11",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": true
+    },
+    {
+      "id": "f6e4e940970fa5a1",
       "tier": 1,
       "lang": "en",
       "markets": [
         "US"
       ],
-      "time": "16:00",
+      "time": "05:00",
       "group": "大盘头条",
-      "title": "Stocks tank as sticky CPI and hawkish Fed deliver double blow; Dow falls ~1,500 points",
-      "summary": "U.S. November CPI held at 3.7% year-over-year with core CPI rising to 2.9%, exceeding expectations. Stocks plunged sharply with the S&P 500 losing about 2.9% to 7,046, Dow falling ~1,500 points, and Nasdaq dropping ~3.5%. Markets now price about an 80% probability of further tightening in January 2027 (per CNBC).",
-      "why": "美股大幅下跌，市场风险偏好急速收缩；持有的科技类covered call面临提前被行权风险，sell put仓位需评估行权区间是否仍安全。",
+      "title": "US Stocks Crash ~3%: Dow -1,587pts, S&P 500 -2.91%, Nasdaq -3.03%, SOX -4.69%",
+      "summary": "US equities fell sharply Dec 10: S&P 500 -2.91% to 7,046.57, Dow -3.10% (-1,587pts), Nasdaq Composite -3.03% to 23,334, Philadelphia Semiconductor Index -4.69%. Key drivers: Fed hawkish Dec 9 rate hike plus dot plot signaling further 2027 hikes, sticky core CPI (14-month high), and a halt to Nvidia-backed Nscale's $45bn Anthropic data center construction.",
+      "why": "组合美股持仓普遍承压；半导体板块领跌4.69%，AI基础设施景气度预期降温；短期隐含波动率（VIX）料大幅上升，对sell put持仓的Delta/Gamma风险值得留意。",
       "source": "CNBC",
       "verified": true,
       "keywords": [
-        "CPI",
-        "通胀",
         "美股",
-        "大盘",
-        "宏观",
-        "标普500"
+        "market crash",
+        "半导体",
+        "AI",
+        "宏观"
       ],
       "translated": false,
-      "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
       "published_date": "2026-12-10",
       "still_developing": false,
       "cross_ref": "",
@@ -77,32 +107,153 @@
       "is_new": true
     },
     {
-      "id": "381bfbfbc3f1186e",
+      "id": "77c499c673c0b635",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "06:00",
+      "group": "个股",
+      "title": "Nvidia Files Delayed 10-Q, Warns 'Material' Export Control Fines Possible Over Taiwan Chip Deliveries",
+      "summary": "Nvidia filed its delayed 10-Q (Q ended Oct 25, 2026) with the SEC on Dec 9, warning that potential fines for export control violations tied to 'certain Taiwan deliveries of controlled products involving one customer' are 'reasonably possible' and could be 'material.' The company cannot estimate the penalty size. The SEC, DOJ, Commerce Dept and state AGs are probing related matters. NVDA fell 5.5% on Dec 10.",
+      "why": "重大合规风险暴跌5.5%，AI芯片出口管制监管持续趋严；若罚款重大，将进一步压制AI基础设施投资情绪，连带影响HBM需求预期（SK海力士）；持有NVDA期权策略需关注短期高波动。",
+      "source": "SEC EDGAR (Nvidia 10-Q)",
+      "verified": true,
+      "keywords": [
+        "英伟达",
+        "NVDA",
+        "出口管制",
+        "SEC",
+        "AI芯片"
+      ],
+      "translated": false,
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+      "published_date": "2026-12-09",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": true
+    },
+    {
+      "id": "0b4878ecfe2cbfeb",
       "tier": 2,
       "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "09:40",
+      "group": "大盘头条",
+      "title": "恒指期货低水295点，早盘随美股大跌约2%至约21,975点",
+      "summary": "受美股大跌约3%拖累，恒指12月夜盘期货12月11日收22,129点，低水295点；早盘开市后恒生指数一度跌约2%至约21,975点。",
+      "why": "港股多头持仓短期承压；恒科指随美股科技板块回调压力尤大；关注21,500至22,000点区间能否形成支撑，或触发进一步止损；sell put期权仓位留意跌破行权价风险。",
+      "source": "智通财经",
+      "verified": false,
+      "keywords": [
+        "恒生指数",
+        "港股",
+        "市场大盘"
+      ],
+      "translated": false,
+      "url": "http://stock.10jqka.com.cn/20261211/c682767407.shtml",
+      "published_date": "2026-12-11",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": true
+    },
+    {
+      "id": "921e4c685223e990",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US",
+        "HK",
+        "A"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "全球资产剧震：美元升至近两年高位，美债承压，大宗商品回落",
+      "summary": "美国11月CPI数据与美联储鹰派加息路径共振，引发全球资产剧烈震荡：美元指数大幅升至近两年高位；美债收益率随之上扬；黄金及大宗商品普遍承压；港股及亚太市场12月11日开盘普遍跟跌。",
+      "why": "美元强势对新兴市场资金流出压力加大，港股及A股均面临外资抛售风险；老铺黄金（黄金价格相关持仓）需关注金价短期走势；全球风险情绪收紧，或进一步压制持仓估值。",
+      "source": "21世纪经济报道",
+      "verified": false,
+      "keywords": [
+        "美元",
+        "全球市场",
+        "黄金",
+        "宏观",
+        "大宗商品"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261211/herald/f1bb15aeab791c6e0faacb478c97bec3.html",
+      "published_date": "2026-12-11",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": true
+    },
+    {
+      "id": "aab5942063098c44",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "09:30",
+      "group": "个股",
+      "title": "腾讯追加4.48亿欧元投资育碧旗下Vantage Studios，持股升至约29.6%",
+      "summary": "育碧12月9日宣布与腾讯签订具有约束力协议：腾讯认购Vantage Studios新股及零息可转债合计3.5亿欧元，另认购育碧可转债9800万欧元，总计4.48亿欧元；Vantage投前估值38亿欧元，完成后腾讯持股升至约29.6%（全转股约32.5%）。资金用于替换育碧2027年11月到期债务。",
+      "why": "腾讯通过游戏IP持续深化欧洲游戏内容布局（《刺客信条》《孤岛惊魂》《彩虹六号》），战略意义积极；但在美股大跌背景下，资本配置效率有待观察；对0700.HK估值短期影响中性偏正。",
+      "source": "36氪",
+      "verified": false,
+      "keywords": [
+        "腾讯",
+        "0700.HK",
+        "育碧",
+        "游戏",
+        "投资"
+      ],
+      "translated": false,
+      "url": "https://eu.36kr.com/zh/p/3568164560567424",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": true
+    },
+    {
+      "id": "15481876573fa837",
+      "tier": 2,
+      "lang": "en",
       "markets": [
         "HK",
         "US"
       ],
-      "time": "10:00",
+      "time": "08:30",
       "group": "个股",
-      "title": "阿里成立企业AI事业部：整合钉钉、千问办公、Qoder、瓴羊四大AI团队",
-      "summary": "阿里巴巴在ATH事业群下宣布成立企业AI事业部，由90后高管陈宇森统筹，整合千问办公、钉钉、Qoder（代码生成）和瓴羊（企业数智）四大AI业务，全面打通B端AI战略布局。",
-      "why": "阿里B端AI整合加速商业化落地，对BABA/9988股价有正面催化；值得关注其与腾讯企业微信在B端AI的竞争演变。",
-      "source": "新浪财经",
-      "verified": true,
+      "title": "Goldman Sachs Upgrades China Internet to Top Sector: BABA Buy $160, PDD Buy $134, TCOM Buy $68",
+      "summary": "Goldman Sachs' Dec 8 sector note upgraded China internet verticals to its top preference, citing AI monetization and cloud growth. Key ratings: Alibaba Buy US$160/HK$156, PDD Buy $134, Trip.com Buy $68, JD Buy $43. Goldman moved e-commerce to second preference, led by PDD's returning double-digit online marketing revenue growth.",
+      "why": "延续报道（Dec 8发布，仍在发酵）：高盛上调中国互联网板块为首要偏好，直接支撑持仓阿里巴巴（目标$160）和携程（目标$68）；当前美股大跌背景下相关港股短期仍承压，但中长期可作为估值底部参考。",
+      "source": "富途牛牛",
+      "verified": false,
       "keywords": [
         "阿里巴巴",
         "BABA",
-        "9988",
-        "企业AI",
-        "钉钉",
-        "Qoder"
+        "拼多多",
+        "PDD",
+        "携程",
+        "TCOM",
+        "高盛"
       ],
       "translated": false,
-      "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcpttf4081865.shtml",
-      "published_date": "2026-12-09",
-      "still_developing": false,
+      "url": "https://news.futunn.com/en/post/1006755211/major-brokerage-report-goldman-sachs-identifies-five-key-themes-in",
+      "published_date": "2026-12-08",
+      "still_developing": true,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-11",
@@ -1357,6 +1508,67 @@
       "is_new": false
     },
     {
+      "id": "66f46787f83abb91",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "14:00",
+      "group": "大盘头条",
+      "title": "美联储全票加息25bp至4.00%-4.25%，点阵图暗示2027年再加两次",
+      "summary": "FOMC以12比0全票加息25个基点，联邦基金利率目标区间升至4.00%-4.25%；2027年点阵图中值升至4.625%，美联储主席沃什表示通胀仍高于2%目标，特朗普批评此次加息。",
+      "why": "全球最重要的利率决策，鹰派预期重置；高波动率环境下sell put策略需提高行权价审慎度，同时关注港股/科技持仓受外资抛售影响。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "美联储",
+        "加息",
+        "FOMC",
+        "利率",
+        "宏观"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9849274.shtml",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": false
+    },
+    {
+      "id": "b9b0c5e9c3d7f4d7",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "16:00",
+      "group": "大盘头条",
+      "title": "Stocks tank as sticky CPI and hawkish Fed deliver double blow; Dow falls ~1,500 points",
+      "summary": "U.S. November CPI held at 3.7% year-over-year with core CPI rising to 2.9%, exceeding expectations. Stocks plunged sharply with the S&P 500 losing about 2.9% to 7,046, Dow falling ~1,500 points, and Nasdaq dropping ~3.5%. Markets now price about an 80% probability of further tightening in January 2027 (per CNBC).",
+      "why": "美股大幅下跌，市场风险偏好急速收缩；持有的科技类covered call面临提前被行权风险，sell put仓位需评估行权区间是否仍安全。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "CPI",
+        "通胀",
+        "美股",
+        "大盘",
+        "宏观",
+        "标普500"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": false
+    },
+    {
       "id": "c7df1bc92a661190",
       "tier": 2,
       "lang": "zh",
@@ -2484,6 +2696,38 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-10",
+      "is_new": false
+    },
+    {
+      "id": "381bfbfbc3f1186e",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK",
+        "US"
+      ],
+      "time": "10:00",
+      "group": "个股",
+      "title": "阿里成立企业AI事业部：整合钉钉、千问办公、Qoder、瓴羊四大AI团队",
+      "summary": "阿里巴巴在ATH事业群下宣布成立企业AI事业部，由90后高管陈宇森统筹，整合千问办公、钉钉、Qoder（代码生成）和瓴羊（企业数智）四大AI业务，全面打通B端AI战略布局。",
+      "why": "阿里B端AI整合加速商业化落地，对BABA/9988股价有正面催化；值得关注其与腾讯企业微信在B端AI的竞争演变。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "阿里巴巴",
+        "BABA",
+        "9988",
+        "企业AI",
+        "钉钉",
+        "Qoder"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/roll/2026-12-09/doc-inkcpttf4081865.shtml",
+      "published_date": "2026-12-09",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
       "is_new": false
     },
     {
