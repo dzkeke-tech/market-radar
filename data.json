@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-11 18:13 (北京时间)",
+  "updated_at": "2026-12-12 08:24 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,14 +9,14 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-11 18:13 (北京时间)",
-    "new_count": 7,
+    "at": "2026-12-12 08:24 (北京时间)",
+    "new_count": 4,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "b8276d9985ffbeba",
+      "id": "f94fc7fd65e6ab3a",
       "tier": 1,
       "lang": "en",
       "markets": [
@@ -24,397 +24,119 @@
       ],
       "time": "21:30",
       "group": "大盘头条",
-      "title": "US November 2026 CPI: 3.7% YoY In Line With Forecast; Monthly CPI Falls 0.1%",
-      "summary": "The BLS released November 2026 CPI on December 10: headline inflation 3.7% year-over-year (unchanged from October, matching consensus). Monthly CPI fell 0.1%, the first monthly decline in five months, driven by gasoline price drops. Core CPI rose 2.9% year-over-year.",
-      "why": "通胀读数符合预期但核心CPI 2.9%依然高企，支持美联储鹰派立场；与同日加息决议叠加，共同压制美股，对全球风险资产形成传导压力。",
-      "source": "BLS (US Bureau of Labor Statistics)",
+      "title": "U.S. November CPI rose 3.7% year over year, core CPI 2.9%; MoM declined 0.1%",
+      "summary": "November 2026 U.S. CPI rose 3.7% year-over-year (prior: 3.5%), with a month-over-month decline of 0.1%. Core CPI (ex-food & energy) rose 2.9% YoY. The hotter-than-expected headline print and sticky core reading reinforced the Fed's hawkish stance, pushing Treasury yields higher.",
+      "why": "高于预期的CPI数据支持美联储鹰派立场，推高美债收益率，港股/美股科技与消费类标的面临估值压力。对卖put策略而言，高波动率环境需控制delta敞口。",
+      "source": "CNBC",
       "verified": true,
       "keywords": [
         "CPI",
         "通胀",
-        "inflation",
+        "美国",
         "美联储",
-        "Fed"
+        "利率"
       ],
       "translated": false,
-      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
       "published_date": "2026-12-10",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-11",
+      "first_seen": "2026-12-12",
       "is_new": true
     },
     {
-      "id": "36778c7fd13688cd",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "21:00",
-      "group": "大盘头条",
-      "title": "US Stocks Plunge After Fed Raises Rates and Signals More Hikes; S&P 500 Sees Third Worst Day of 2026",
-      "summary": "US equities suffered sharp losses on December 10 following the Fed's hawkish rate hike decision. The S&P 500 fell sharply, marking its third-worst session of 2026. Technology and chip stocks led the decline; Nvidia and broader Nasdaq 100 also fell significantly.",
-      "why": "美股大跌直接影响港股次日低开，持有的美股科技仓（英伟达、特斯拉、Palantir等）均受波及；sell put 策略需关注Delta风险与期权保证金变化。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "美股",
-        "S&P 500",
-        "Nasdaq",
-        "stock market",
-        "rate hike"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
-      "published_date": "2026-12-10",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-11",
-      "is_new": true
-    },
-    {
-      "id": "f8135861339013f0",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "19:00",
-      "group": "个股",
-      "title": "Nvidia CEO Jensen Huang Testifies Before Congress, Pledges New AI Chip Control Framework: Nvidia Retains Ownership, Physical Inspections",
-      "summary": "Nvidia CEO Jensen Huang told the House Intelligence Committee on December 10 that Nvidia would overhaul chip sales: regional cloud providers will receive complete AI computer systems but Nvidia retains ownership throughout their working lives, with periodic physical inspections and GPU location verification. Nvidia also faces multiple investor lawsuits and acknowledged possible substantial penalties over export control violations.",
-      "why": "英伟达面临出口管制合规风险和潜在重大罚款，可能影响其对非美国市场的AI芯片供应模式和Blackwell/Rubin出货预期；短期利空持仓中的NVDA及相关AI芯片ETF。",
-      "source": "Yahoo Finance / OPB",
-      "verified": false,
-      "keywords": [
-        "英伟达",
-        "Nvidia",
-        "NVDA",
-        "AI芯片",
-        "出口管制",
-        "黄仁勋",
-        "Jensen Huang"
-      ],
-      "translated": false,
-      "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
-      "published_date": "2026-12-10",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-11",
-      "is_new": true
-    },
-    {
-      "id": "620bea4dbf32b47a",
+      "id": "63d44585ae30bfef",
       "tier": 2,
       "lang": "zh",
       "markets": [
         "HK"
       ],
-      "time": "13:00",
+      "time": "16:00",
       "group": "大盘头条",
-      "title": "港股午盘恒指跌逾1% 存储概念股走弱 受美联储鹰派加息外溢拖累",
-      "summary": "12月11日午盘，恒生指数下跌1.04%报22190.36点，恒生科技指数跌0.27%，国企指数跌0.32%。存储概念股走弱，但内需板块逆势走强，汽车股也明显上涨。",
-      "why": "港股继续消化美联储鹰派利率决议冲击，高PE科技股承压。内需板块涨跌分化，反映中央经济工作会议的政策预期对冲了外围压力。",
-      "source": "新浪财经",
+      "title": "恒生指数12月11日跌0.88%收22,227点，盘中触21,892年内最低",
+      "summary": "恒生指数12月11日收跌0.88%至22,227点，盘中低点21,892点为年内最低。科技、消费板块领跌，全球科技股遭遇抛售（受美国CPI数据及英伟达合规问题拖累）叠加美元走强，港股资金外流压力加剧。",
+      "why": "港股全年跌幅超12%，年内新低预示技术面破位风险；持仓的腾讯、阿里、美团、小米等大市值科技消费股均受压，卖put需谨慎止损位设置。",
+      "source": "21经济网",
       "verified": true,
       "keywords": [
-        "港股",
         "恒生指数",
-        "恒指",
-        "HK",
-        "市场行情"
+        "港股",
+        "年内新低",
+        "科技股",
+        "港股下跌"
       ],
       "translated": false,
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-11/doc-inkctqzt5025619.shtml",
+      "url": "https://www.21jingji.com/article/20261211/herald/074afaa0c4f1895e134cfb4581e7f4a0.html",
       "published_date": "2026-12-11",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-11",
+      "first_seen": "2026-12-12",
       "is_new": true
     },
     {
-      "id": "4c3ba5ce8799764a",
+      "id": "8c6a09812d5eb477",
       "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "11:00",
-      "group": "个股",
-      "title": "美团（3690.HK）港股大涨 受中央经济工作会议扩内需政策提振",
-      "summary": "12月11日，美团（3690.HK）盘中大幅上涨，受中央经济工作会议强调扩大内需政策提振，股价重回70港元关口上方。内需股普遍上扬，市场另有关注可灵AI业务分拆传闻（公司未证实）。",
-      "why": "扩内需政策直接催化外卖/到店等消费板块；美团作为内需核心标的获资金追捧。若政策落地加速，外卖减价战有望降温，改善利润预期。对持仓可留意covered call时机。",
-      "source": "长桥 / 新浪财经",
-      "verified": true,
-      "keywords": [
-        "美团",
-        "Meituan",
-        "3690.HK",
-        "内需",
-        "中央经济工作会议"
-      ],
-      "translated": false,
-      "url": "https://longbridge.com/zh-CN/news/308421175",
-      "published_date": "2026-12-11",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-11",
-      "is_new": true
-    },
-    {
-      "id": "bfda5d9d0ef99de5",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "10:00",
-      "group": "个股",
-      "title": "泡泡玛特跌超8% 摩根士丹利预测2026年Labubu收入增速将显著放缓",
-      "summary": "12月8日，泡泡玛特（09992.HK）港股盘中一度跌超8%，摩根士丹利下调预测，认为2026年Labubu收入增速将显著放缓，增长动力或转向非Labubu IP。Q3 2026营收年同比下滑约45-50%，美洲市场重挫70-75%。",
-      "why": "延续报道：公司11日继续回购30万股是对本轮股价下跌的直接回应；Labubu增长逻辑弱化将影响中期估值，sell put须留意下行空间；股价已较52周高点大幅回落。",
-      "source": "界面新闻",
-      "verified": true,
-      "keywords": [
-        "泡泡玛特",
-        "Pop Mart",
-        "9992.HK",
-        "Labubu",
-        "摩根士丹利"
-      ],
-      "translated": false,
-      "url": "https://www.jiemian.com/article/13732765.html",
-      "published_date": "2026-12-08",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-11",
-      "is_new": true
-    },
-    {
-      "id": "f97f94f173fc6fae",
-      "tier": 3,
       "lang": "en",
       "markets": [
         "US",
         "HK"
       ],
-      "time": "09:00",
-      "group": "个股",
-      "title": "SK Hynix Plans Malaysia Back-End Plant for Commodity Memory Packaging and Testing",
-      "summary": "SK hynix announced on December 10 it will build a back-end facility in Malaysia for packaging, testing, and module assembly of commodity (non-HBM) memory. This is separate from its HBM4 capacity expansion and aims to diversify manufacturing outside Korea.",
-      "why": "扩产马来西亚标志SK海力士继续推进地缘分散化；对SK海力士港股ETF（CSOP 2x）和美股半导体板块参考意义适中。HBM4主线（Nvidia Rubin平台核心供应商地位）不受影响。",
-      "source": "Seoul Economic Daily",
-      "verified": false,
+      "time": "21:00",
+      "group": "大盘头条",
+      "title": "Gold drops ~3% after Fed rate hike and hawkish dot plot, intraday low near $3,710/oz",
+      "summary": "Gold spot fell approximately 3% on December 10, touching an intraday low near $3,710/oz, as the Fed's hawkish dot plot (fewer rate cuts projected for 2027) strengthened the U.S. dollar and lifted real yields. The selloff reversed some of gold's year-to-date gains.",
+      "why": "黄金大跌反映市场对更长时间高利率的重新定价，实际利率上升对无息资产不利。对持有黄金相关标的或以贵金属对冲的投资者，需重新评估期权保护策略。",
+      "source": "CNBC",
+      "verified": true,
       "keywords": [
-        "SK海力士",
-        "SK Hynix",
-        "HBM",
-        "DRAM",
-        "存储芯片",
-        "马来西亚"
+        "黄金",
+        "Gold",
+        "美联储",
+        "实际利率",
+        "大宗商品"
       ],
       "translated": false,
-      "url": "https://en.sedaily.com/economy/2026/12/10/sk-hynix-plans-malaysia-back-end-plant-for-commodity-memory",
+      "url": "https://www.cnbc.com/2026/12/10/gold-platinum-metals-federal-reserve.html",
       "published_date": "2026-12-10",
       "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-11",
+      "first_seen": "2026-12-12",
       "is_new": true
     },
     {
-      "id": "828bc0472345f0e5",
-      "tier": 1,
+      "id": "1bd709a839b4731d",
+      "tier": 2,
       "lang": "zh",
       "markets": [
-        "HK"
+        "HK",
+        "US"
       ],
-      "time": "09:00",
-      "group": "大盘头条",
-      "title": "港交所发布讨论文件，拟新增早晨（6-9时）及晚间（18时-翌日凌晨1时）交易时段",
-      "summary": "港交所12月3日发布市场讨论文件，提出在现有5.5小时交易时段外新增两个时段：早晨时段（06:00-09:00）和晚间时段（18:00-翌日01:00），合计可延长约10小时至15.5小时。午休安排不在讨论范围内。意见征集截至2027年1月29日，当前尚无实施时间表。",
-      "why": "港股交易时间若大幅延长将改变流动性分布，增加做市成本，并可能影响港股（腾讯、泡泡玛特、小米、美团等）的隐含波动率定价机制；sell put仓位需关注时段扩展后流动性薄弱时段的滑点风险。",
+      "time": "11:00",
+      "group": "个股",
+      "title": "阿里巴巴正式成立企业智能事业部，CEO吴泳铭全员信确立AI核心战略",
+      "summary": "阿里巴巴12月9日宣布成立企业智能事业部（Enterprise AI BU），由陈宇森担任负责人，向CEO吴泳铭直接汇报，丁宇、朋新宇等高管协同推进。此次重组将阿里云B端AI业务与钉钉整合，主攻大模型企业落地，吴泳铭在全员信中重申AI为第一优先战略。",
+      "why": "企业AI商业化是阿里估值重估的核心看点；独立BU设立强化执行优先级，有利于缩小与微软/Google企业AI市场份额差距；对持有9988.HK / BABA的投资者，可关注后续B端AI收入披露对估值的催化作用。延续报道：BU成立后市场反应及分析师评级调整仍在持续。",
       "source": "新浪财经",
       "verified": true,
       "keywords": [
-        "港交所",
-        "交易时间",
-        "港股",
-        "HK"
+        "阿里巴巴",
+        "AI",
+        "企业智能",
+        "吴泳铭",
+        "云计算",
+        "大模型"
       ],
       "translated": false,
-      "url": "https://finance.sina.com.cn/wm/2026-12-03/doc-inkawfaf0307680.shtml",
-      "published_date": "2026-12-03",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "7c4d194db6a62714",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "08:30",
-      "group": "大盘头条",
-      "title": "特斯拉与SpaceX合并谈判据悉加速，目标圣诞节前宣布交易",
-      "summary": "据知情人士，特斯拉与SpaceX正进行激烈谈判，目标在圣诞节前就条款达成协议。特斯拉董事会主席Robyn Denholm确认谈判正在推进但无法保证成功。两家公司均已成立特别委员会，马斯克因利益冲突不直接参与。SpaceX估值约1.9万亿美元，特斯拉约1.7万亿美元，合并后体量约3.5万亿美元。",
-      "why": "若合并落地将催生全球最大科技集团之一，TSLA短期隐含波动率将急剧上升；持有TSLA仓位的covered call需密切关注行权区间并考虑提前平仓或调整行权价。消息为知情人士说法，尚无官方确认，verified=false。",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "特斯拉",
-        "Tesla",
-        "TSLA",
-        "SpaceX",
-        "马斯克",
-        "Musk"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/wm/2026-12-04/doc-inkaxtck8647342.shtml",
-      "published_date": "2026-12-04",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "a614f5746f2eb90f",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "22:00",
-      "group": "大盘头条",
-      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-      "summary": "Crypto markets suffered a broad sell-off — wiping roughly $170 billion — amid fears that AI advances could expose weaknesses in encryption. Spot gold surged as a safe-haven, while Citi cut its three-month gold price target from $4,500 to $3,700, citing downside risk after the rapid rally.",
-      "why": "AI加密恐慌触发加密货币踩踏式下跌，黄金避险需求骤升；对Circle(CRCL)、稳定币相关持仓及加密期权IV有直接影响；老铺黄金（黄金价格相关）亦需关注。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "Bitcoin",
-        "BTC",
-        "加密货币",
-        "黄金",
-        "市场恐慌",
-        "AI加密",
-        "Circle",
-        "CRCL"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-      "published_date": "2026-12-03",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "2e5c686b0738f247",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "12:00",
-      "group": "大盘头条",
-      "title": "美联储12月加息预期：12月8-9日例会将是沃什主席首次新闻发布会",
-      "summary": "市场对美联储12月会议加息25个基点的概率定价已超过90%（据CME利率观察工具2026-12-04日内快照）。美联储主席凯文·沃什将在12月9日下午2:30举行任内首次新闻发布会；理事沃勒此前呼吁考虑一次性加息50个基点，多数机构预计最终落地25bp。美债10年期收益率已回升至5%以上。",
-      "why": "美联储12月决议是全球市场本周最重磅事件，直接影响美元、美债、风险资产估值及sell-put期权的delta；概率数据来自CME利率观察工具2026-12-04日内快照。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "美联储",
-        "加息",
-        "FOMC",
-        "利率",
-        "沃什",
-        "Kevin Warsh",
-        "美债"
-      ],
-      "translated": false,
-      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908wkge.html",
-      "published_date": "2026-12-03",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "87cb889003579ebb",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "美联储12月加息几无悬念 市场押注12月9日议息加息25基点",
-      "summary": "美联储本轮加息周期最后一次议息会议定于12月8-9日，市场定价加息25基点概率超九成。上周初领失业金人数降至1969年以来最低，支撑加息预期坚定；12月4日发布的11月非农数据成最终关键变量，市场普遍预期新增就业约86-90K，失业率维持4.1%。",
-      "why": "加息落地将直接压制成长股估值倍数，AI/科技持仓面临短期向下压力；sell put策略需关注隐含波动率的节后路径，以及行权价安全边际是否足以覆盖政策不确定性。全球利率风险资产联动效应显著。",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "美联储",
-        "加息",
-        "Fed",
-        "利率",
-        "货币政策",
-        "议息"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrrz0196073.shtml",
-      "published_date": "2026-12-04",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "b9dd7efd43a5feb1",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "13:30",
-      "group": "大盘头条",
-      "title": "November jobs report due Friday — economists expect ~86K-90K payrolls, unemployment steady at 4.1%",
-      "summary": "The November 2026 nonfarm payrolls report is due today (Dec 4) at 8:30am ET — the last major labor reading before the Fed's Dec 8-9 rate decision. Consensus forecasts cluster around 86K-90K new jobs (vs 165K in October), with unemployment expected at 4.1%. ADP private payrolls came in at 76K vs 80K expected.",
-      "why": "非农数据是本周最重要的宏观事件：若数据明显弱于预期（<70K），市场可能重新定价加息路径甚至押注暂停，可能引发债市剧烈波动并波及全球风险资产；若数据接近预期，则基本锁定12月加息。对期权仓位的隐含波动率影响需盘后评估。",
-      "source": "CNBC",
-      "verified": false,
-      "keywords": [
-        "非农",
-        "就业",
-        "nonfarm payrolls",
-        "美联储",
-        "宏观",
-        "Fed"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-      "published_date": "2026-12-03",
+      "url": "https://finance.sina.com.cn/wm/2026-12-09/doc-inkcpiam2730553.shtml",
+      "published_date": "2026-12-09",
       "still_developing": true,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
+      "first_seen": "2026-12-12",
+      "is_new": true
     },
     {
       "id": "b1dbc236e7ba830f",
@@ -1478,6 +1200,98 @@
       "is_new": false
     },
     {
+      "id": "b8276d9985ffbeba",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "21:30",
+      "group": "大盘头条",
+      "title": "US November 2026 CPI: 3.7% YoY In Line With Forecast; Monthly CPI Falls 0.1%",
+      "summary": "The BLS released November 2026 CPI on December 10: headline inflation 3.7% year-over-year (unchanged from October, matching consensus). Monthly CPI fell 0.1%, the first monthly decline in five months, driven by gasoline price drops. Core CPI rose 2.9% year-over-year.",
+      "why": "通胀读数符合预期但核心CPI 2.9%依然高企，支持美联储鹰派立场；与同日加息决议叠加，共同压制美股，对全球风险资产形成传导压力。",
+      "source": "BLS (US Bureau of Labor Statistics)",
+      "verified": true,
+      "keywords": [
+        "CPI",
+        "通胀",
+        "inflation",
+        "美联储",
+        "Fed"
+      ],
+      "translated": false,
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": false
+    },
+    {
+      "id": "36778c7fd13688cd",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "21:00",
+      "group": "大盘头条",
+      "title": "US Stocks Plunge After Fed Raises Rates and Signals More Hikes; S&P 500 Sees Third Worst Day of 2026",
+      "summary": "US equities suffered sharp losses on December 10 following the Fed's hawkish rate hike decision. The S&P 500 fell sharply, marking its third-worst session of 2026. Technology and chip stocks led the decline; Nvidia and broader Nasdaq 100 also fell significantly.",
+      "why": "美股大跌直接影响港股次日低开，持有的美股科技仓（英伟达、特斯拉、Palantir等）均受波及；sell put 策略需关注Delta风险与期权保证金变化。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "美股",
+        "S&P 500",
+        "Nasdaq",
+        "stock market",
+        "rate hike"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": false
+    },
+    {
+      "id": "f8135861339013f0",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "19:00",
+      "group": "个股",
+      "title": "Nvidia CEO Jensen Huang Testifies Before Congress, Pledges New AI Chip Control Framework: Nvidia Retains Ownership, Physical Inspections",
+      "summary": "Nvidia CEO Jensen Huang told the House Intelligence Committee on December 10 that Nvidia would overhaul chip sales: regional cloud providers will receive complete AI computer systems but Nvidia retains ownership throughout their working lives, with periodic physical inspections and GPU location verification. Nvidia also faces multiple investor lawsuits and acknowledged possible substantial penalties over export control violations.",
+      "why": "英伟达面临出口管制合规风险和潜在重大罚款，可能影响其对非美国市场的AI芯片供应模式和Blackwell/Rubin出货预期；短期利空持仓中的NVDA及相关AI芯片ETF。",
+      "source": "Yahoo Finance / OPB",
+      "verified": false,
+      "keywords": [
+        "英伟达",
+        "Nvidia",
+        "NVDA",
+        "AI芯片",
+        "出口管制",
+        "黄仁勋",
+        "Jensen Huang"
+      ],
+      "translated": false,
+      "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": false
+    },
+    {
       "id": "a0a28246b665140f",
       "tier": 1,
       "lang": "zh",
@@ -1657,194 +1471,6 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-11",
-      "is_new": false
-    },
-    {
-      "id": "c7df1bc92a661190",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "10:00",
-      "group": "大盘头条",
-      "title": "Anthropic（ANT.US）确认12月21日加入纳斯达克100，摩根大通估计将引逾120亿美元被动买盘",
-      "summary": "纳斯达克宣布Anthropic（代码ANT）将于12月21日纳入纳斯达克100指数，适用快速纳入规定（fast-entry rule），为继SpaceX之后第二例。纳斯达克将于12月11日收盘后公布完整年度调整名单。摩根大通分析师Min Moon在原文中估计相关被动基金将带来逾120亿美元的配置需求。",
-      "why": "Anthropic纳入纳斯达克100是AI板块里程碑事件，被动买盘将在12月21日前集中入场；对持有NVDA、谷歌等AI仓位有间接带动效应，同时可能推高AI板块整体波动率，影响相关sell put机会窗口。",
-      "source": "21财经",
-      "verified": true,
-      "keywords": [
-        "Anthropic",
-        "纳斯达克100",
-        "AI",
-        "美股",
-        "ANT"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261204/herald/da6f09856b1310724ec38a83ab8deba5.html",
-      "published_date": "2026-12-04",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "39db7fe568ae0074",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "07:00",
-      "group": "大盘头条",
-      "title": "【早报】美股光通信及存储板块夜盘全线大涨；特朗普呼吁美联储降息；黄金走强，原油大跌",
-      "summary": "21财经12月4日早报：美股夜盘，光通信及存储板块全线大涨；特朗普公开呼吁美联储应降低利率，与市场对12月9-10日议息会议加息的普遍预期形成对立；国际油价大幅下跌，黄金价格走强。",
-      "why": "光通信/存储大涨对SK海力士、美光等存储仓位有指引意义；特朗普促降息与美联储鹰派立场（当前利率3.75%-4.00%，市场普遍预期本月加息至4.00%-4.25%）形成博弈，12月议息会议前市场不确定性加大；黄金走强利好老铺黄金（06181.HK）。注：本轮英伟达听证（CNBC原文）及美联储加息预期（新浪财经原文）两条id已在seen.json中，导致大盘头条本轮实际新增4条，特此说明。",
-      "source": "21财经",
-      "verified": false,
-      "keywords": [
-        "美股",
-        "光通信",
-        "存储",
-        "特朗普",
-        "美联储",
-        "黄金",
-        "原油"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261204/herald/0f9ad58acf87bf3ff4af7010d5788bb5.html",
-      "published_date": "2026-12-04",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "c1d0af23140a1e1b",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "05:00",
-      "group": "大盘头条",
-      "title": "The U.S. shut a chip loophole. Could China's AI momentum stall?",
-      "summary": "New US export restrictions target the workaround Chinese AI firms used — accessing Nvidia chips via overseas data centers — by extending controls to foreign cloud providers serving Chinese entities. The rules close one of the last remaining grey-market pathways for restricted chip access.",
-      "why": "延续报道：此规则自11月30日出台后持续发酵，直接触发腾讯/阿里芯片预算转向（见个股条目）及Nomura 200亿美元市场测算；对英伟达出口收入及中国AI板块（腾讯、阿里云）均有重大影响。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "美国出口管制",
-        "英伟达",
-        "Nvidia",
-        "中国AI",
-        "芯片",
-        "云服务"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-      "published_date": "2026-11-30",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "dd0a13dd0d51f74b",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK",
-        "A"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "港股早报：央行12月4日开展8000亿元买断式逆回购操作",
-      "summary": "中国人民银行2026年12月4日以固定数量、利率招标、多重价位中标方式开展8000亿元买断式逆回购操作（3个月期），维持银行体系流动性充裕。",
-      "why": "大规模流动性投放提振市场流动性预期，对港股/A股短期情绪有正向支撑；与sell-put策略下跌风险管理相关。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "央行",
-        "PBOC",
-        "逆回购",
-        "流动性",
-        "货币政策"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/roll/2026-12-04/doc-inkaxnvq9893320.shtml",
-      "published_date": "2026-12-04",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "233de698fd78e95b",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "06:00",
-      "group": "个股",
-      "title": "Tesla CEO Elon Musk warns of Cybercab risks: 'Taxi life is a hard life'",
-      "summary": "At the Dec. 3 shareholder meeting, Musk said Tesla is not yet ready to sell Cybercab to the public, cautioning on safety and operating costs. He stated he is '99% confident' that Tesla's unsupervised FSD will work 'everywhere on Earth next year,' and confirmed Las Vegas, Jacksonville and Phoenix as the next three Robotaxi cities. A Dec. 10 Cybercab event in Miami was also confirmed.",
-      "why": "特斯拉Robotaxi进度是股价核心催化剂；马斯克'明年在全球运行'的表态支撑长期看多逻辑，但对未来数月sell-put期权定价的短期影响偏中性。12月10日Miami活动是下一个重要时间节点。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "特斯拉",
-        "Tesla",
-        "TSLA",
-        "Robotaxi",
-        "FSD",
-        "Cybercab",
-        "马斯克",
-        "Musk"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
-      "published_date": "2026-12-03",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "86599dd598a96770",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "HK"
-      ],
-      "time": "10:00",
-      "group": "大盘头条",
-      "title": "HKEX weighs 15½-hour trading day, proposes early morning and evening sessions in consultation paper",
-      "summary": "HKEX published a discussion paper on Dec 3 proposing to extend securities trading to up to 15.5 hours per day by adding an early morning session (6am-9am) and an evening session (6pm-1am next day), up from the current 5.5 hours. The public consultation closes January 29, 2027. No decision has been made yet.",
-      "why": "港交所交易时段延长将显著改善港股与美欧市场的价格联动效率，有望吸引更多国际机构参与；若获批，港股流动性将大幅提升，对长期持有港股仓位的投资者和港股期权市场均有正面意义；日内波动率分布结构也将发生变化。",
-      "source": "SCMP",
-      "verified": true,
-      "keywords": [
-        "港交所",
-        "HKEX",
-        "交易时段",
-        "港股",
-        "流动性"
-      ],
-      "translated": false,
-      "url": "https://www.scmp.com/business/markets/article/3376740/hkex-weighs-15-1/2-hour-trading-day-amid-turf-war-over-nasdaqs-nearly-round-clock-plan",
-      "published_date": "2026-12-03",
-      "still_developing": false,
-      "cross_ref": "https://m.21jingji.com/article/20261203/herald/2386bacd58f9b50d586eb5cebb859d28.html",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
       "is_new": false
     },
     {
@@ -2790,6 +2416,96 @@
       "is_new": false
     },
     {
+      "id": "620bea4dbf32b47a",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "13:00",
+      "group": "大盘头条",
+      "title": "港股午盘恒指跌逾1% 存储概念股走弱 受美联储鹰派加息外溢拖累",
+      "summary": "12月11日午盘，恒生指数下跌1.04%报22190.36点，恒生科技指数跌0.27%，国企指数跌0.32%。存储概念股走弱，但内需板块逆势走强，汽车股也明显上涨。",
+      "why": "港股继续消化美联储鹰派利率决议冲击，高PE科技股承压。内需板块涨跌分化，反映中央经济工作会议的政策预期对冲了外围压力。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "港股",
+        "恒生指数",
+        "恒指",
+        "HK",
+        "市场行情"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-11/doc-inkctqzt5025619.shtml",
+      "published_date": "2026-12-11",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": false
+    },
+    {
+      "id": "4c3ba5ce8799764a",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "11:00",
+      "group": "个股",
+      "title": "美团（3690.HK）港股大涨 受中央经济工作会议扩内需政策提振",
+      "summary": "12月11日，美团（3690.HK）盘中大幅上涨，受中央经济工作会议强调扩大内需政策提振，股价重回70港元关口上方。内需股普遍上扬，市场另有关注可灵AI业务分拆传闻（公司未证实）。",
+      "why": "扩内需政策直接催化外卖/到店等消费板块；美团作为内需核心标的获资金追捧。若政策落地加速，外卖减价战有望降温，改善利润预期。对持仓可留意covered call时机。",
+      "source": "长桥 / 新浪财经",
+      "verified": true,
+      "keywords": [
+        "美团",
+        "Meituan",
+        "3690.HK",
+        "内需",
+        "中央经济工作会议"
+      ],
+      "translated": false,
+      "url": "https://longbridge.com/zh-CN/news/308421175",
+      "published_date": "2026-12-11",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": false
+    },
+    {
+      "id": "bfda5d9d0ef99de5",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "10:00",
+      "group": "个股",
+      "title": "泡泡玛特跌超8% 摩根士丹利预测2026年Labubu收入增速将显著放缓",
+      "summary": "12月8日，泡泡玛特（09992.HK）港股盘中一度跌超8%，摩根士丹利下调预测，认为2026年Labubu收入增速将显著放缓，增长动力或转向非Labubu IP。Q3 2026营收年同比下滑约45-50%，美洲市场重挫70-75%。",
+      "why": "延续报道：公司11日继续回购30万股是对本轮股价下跌的直接回应；Labubu增长逻辑弱化将影响中期估值，sell put须留意下行空间；股价已较52周高点大幅回落。",
+      "source": "界面新闻",
+      "verified": true,
+      "keywords": [
+        "泡泡玛特",
+        "Pop Mart",
+        "9992.HK",
+        "Labubu",
+        "摩根士丹利"
+      ],
+      "translated": false,
+      "url": "https://www.jiemian.com/article/13732765.html",
+      "published_date": "2026-12-08",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
+      "is_new": false
+    },
+    {
       "id": "0b4878ecfe2cbfeb",
       "tier": 2,
       "lang": "zh",
@@ -2945,69 +2661,6 @@
       "is_new": false
     },
     {
-      "id": "841764d028e23fdc",
-      "tier": 3,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "11:00",
-      "group": "个股",
-      "title": "小米12月新品密集亮相：小米18系列本月发布，AI眼镜Pro或12月10日推出",
-      "summary": "小米集团卢伟冰确认小米18旗舰系列及4款家电旗舰新品将于本月集中发布；据报道小米AI眼镜Pro可能于12月10日推出，官方旗舰店已开启预约。此外，YU7 GT车型价格将于2027年1月1日起上涨2万元人民币。",
-      "why": "新品密集发布期通常带动1810.HK情绪短期走高；YU7 GT涨价反映定价力，可关注汽车业务对估值的正面信号；对持有小米仓位的covered call，需评估发布窗口期波动率上升风险。",
-      "source": "新浪财经",
-      "verified": false,
-      "keywords": [
-        "小米",
-        "Xiaomi",
-        "1810.HK",
-        "小米18",
-        "AI眼镜",
-        "YU7",
-        "雷军"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkaxtci1868227.shtml",
-      "published_date": "2026-12-04",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
-      "id": "3e4d2d81c2fd66a4",
-      "tier": 3,
-      "lang": "zh",
-      "markets": [
-        "HK",
-        "A"
-      ],
-      "time": "12:30",
-      "group": "大盘头条",
-      "title": "港股午评：恒指跌0.61% 科指跌0.9% 科网股低迷 应用软件板块逆势活跃",
-      "summary": "12月4日午盘，恒生指数跌0.61%报22400点，恒生科技指数跌0.9%，国企指数跌0.6%；科网股整体偏弱。A股三大指数冲高回落后集体翻绿，沪深京三市下跌个股超4300只，创业板指一度涨近1.5%后回落。",
-      "why": "港股/A股今日偏弱运行，科网核心持仓（腾讯、美团等）受压；监控sell-put行权价的安全边际。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "恒生指数",
-        "港股",
-        "A股",
-        "科技股",
-        "市场行情"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-04/doc-inkaxtcn9926263.shtml",
-      "published_date": "2026-12-04",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-04",
-      "is_new": false
-    },
-    {
       "id": "ac33bf8360a1463d",
       "tier": 3,
       "lang": "zh",
@@ -3126,6 +2779,38 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-09",
+      "is_new": false
+    },
+    {
+      "id": "f97f94f173fc6fae",
+      "tier": 3,
+      "lang": "en",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "09:00",
+      "group": "个股",
+      "title": "SK Hynix Plans Malaysia Back-End Plant for Commodity Memory Packaging and Testing",
+      "summary": "SK hynix announced on December 10 it will build a back-end facility in Malaysia for packaging, testing, and module assembly of commodity (non-HBM) memory. This is separate from its HBM4 capacity expansion and aims to diversify manufacturing outside Korea.",
+      "why": "扩产马来西亚标志SK海力士继续推进地缘分散化；对SK海力士港股ETF（CSOP 2x）和美股半导体板块参考意义适中。HBM4主线（Nvidia Rubin平台核心供应商地位）不受影响。",
+      "source": "Seoul Economic Daily",
+      "verified": false,
+      "keywords": [
+        "SK海力士",
+        "SK Hynix",
+        "HBM",
+        "DRAM",
+        "存储芯片",
+        "马来西亚"
+      ],
+      "translated": false,
+      "url": "https://en.sedaily.com/economy/2026/12/10/sk-hynix-plans-malaysia-back-end-plant-for-commodity-memory",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-11",
       "is_new": false
     }
   ]
