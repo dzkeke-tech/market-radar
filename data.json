@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-12 08:24 (北京时间)",
+  "updated_at": "2026-12-12 13:25 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,130 +9,71 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-12 08:24 (北京时间)",
-    "new_count": 4,
+    "at": "2026-12-12 13:25 (北京时间)",
+    "new_count": 2,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "f94fc7fd65e6ab3a",
+      "id": "02653f17093a8319",
       "tier": 1,
       "lang": "en",
       "markets": [
-        "US"
+        "HK",
+        "A"
       ],
-      "time": "21:30",
+      "time": "00:00",
       "group": "大盘头条",
-      "title": "U.S. November CPI rose 3.7% year over year, core CPI 2.9%; MoM declined 0.1%",
-      "summary": "November 2026 U.S. CPI rose 3.7% year-over-year (prior: 3.5%), with a month-over-month decline of 0.1%. Core CPI (ex-food & energy) rose 2.9% YoY. The hotter-than-expected headline print and sticky core reading reinforced the Fed's hawkish stance, pushing Treasury yields higher.",
-      "why": "高于预期的CPI数据支持美联储鹰派立场，推高美债收益率，港股/美股科技与消费类标的面临估值压力。对卖put策略而言，高波动率环境需控制delta敞口。",
-      "source": "CNBC",
-      "verified": true,
+      "title": "China's Politburo vows to secure jobs, stabilise economy ahead of 21st party congress",
+      "summary": "China's Politburo held its December meeting ahead of the Central Economic Work Conference, vowing to prioritise employment, stabilise domestic demand, and maintain proactive fiscal and monetary policy support heading into 2027. The meeting set the tone for China's economic agenda ahead of a key Communist Party congress.",
+      "why": "政治局12月会议定调2027年：稳就业、扩内需、维持积极财政货币政策，是中央经济工作会议前的重要信号；对A股/港股消费板块及互联网龙头（阿里、美团）估值修复逻辑有正面支撑；延续报道：中央经济工作会议下周召开，政策信号持续发酵。",
+      "source": "SCMP",
+      "verified": false,
       "keywords": [
-        "CPI",
-        "通胀",
-        "美国",
-        "美联储",
-        "利率"
+        "中国",
+        "政治局",
+        "宏观政策",
+        "内需",
+        "经济工作会议",
+        "A股",
+        "港股"
       ],
       "translated": false,
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "published_date": "2026-12-10",
-      "still_developing": false,
+      "url": "https://www.scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty",
+      "published_date": "2026-12-07",
+      "still_developing": true,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-12",
       "is_new": true
     },
     {
-      "id": "63d44585ae30bfef",
+      "id": "b93eaea31b0f05ab",
       "tier": 2,
       "lang": "zh",
       "markets": [
         "HK"
       ],
-      "time": "16:00",
-      "group": "大盘头条",
-      "title": "恒生指数12月11日跌0.88%收22,227点，盘中触21,892年内最低",
-      "summary": "恒生指数12月11日收跌0.88%至22,227点，盘中低点21,892点为年内最低。科技、消费板块领跌，全球科技股遭遇抛售（受美国CPI数据及英伟达合规问题拖累）叠加美元走强，港股资金外流压力加剧。",
-      "why": "港股全年跌幅超12%，年内新低预示技术面破位风险；持仓的腾讯、阿里、美团、小米等大市值科技消费股均受压，卖put需谨慎止损位设置。",
-      "source": "21经济网",
-      "verified": true,
+      "time": "00:00",
+      "group": "个股",
+      "title": "小米集团-W(01810.HK)12月11日回购200万股，耗资约4819万港元",
+      "summary": "12月11日，小米集团以每股23.98至24.2港元回购200万股，耗资约4819.7万港元。",
+      "why": "小米汽车业务仍处扩张亏损期，管理层以真金白银回购传达估值底部信心信号；当前股价约24港元区间，回购操作对sell put策略行权价下移提供一定支撑，可关注低行权价put机会。",
+      "source": "富途牛牛",
+      "verified": false,
       "keywords": [
-        "恒生指数",
-        "港股",
-        "年内新低",
-        "科技股",
-        "港股下跌"
+        "小米",
+        "Xiaomi",
+        "1810.HK",
+        "回购",
+        "SU7",
+        "YU7"
       ],
       "translated": false,
-      "url": "https://www.21jingji.com/article/20261211/herald/074afaa0c4f1895e134cfb4581e7f4a0.html",
+      "url": "https://news.futunn.com/post/1007154264/xiaomi-group-w-01810-hk-repurchased-2-million-shares-on",
       "published_date": "2026-12-11",
       "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": true
-    },
-    {
-      "id": "8c6a09812d5eb477",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "21:00",
-      "group": "大盘头条",
-      "title": "Gold drops ~3% after Fed rate hike and hawkish dot plot, intraday low near $3,710/oz",
-      "summary": "Gold spot fell approximately 3% on December 10, touching an intraday low near $3,710/oz, as the Fed's hawkish dot plot (fewer rate cuts projected for 2027) strengthened the U.S. dollar and lifted real yields. The selloff reversed some of gold's year-to-date gains.",
-      "why": "黄金大跌反映市场对更长时间高利率的重新定价，实际利率上升对无息资产不利。对持有黄金相关标的或以贵金属对冲的投资者，需重新评估期权保护策略。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "黄金",
-        "Gold",
-        "美联储",
-        "实际利率",
-        "大宗商品"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/10/gold-platinum-metals-federal-reserve.html",
-      "published_date": "2026-12-10",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": true
-    },
-    {
-      "id": "1bd709a839b4731d",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK",
-        "US"
-      ],
-      "time": "11:00",
-      "group": "个股",
-      "title": "阿里巴巴正式成立企业智能事业部，CEO吴泳铭全员信确立AI核心战略",
-      "summary": "阿里巴巴12月9日宣布成立企业智能事业部（Enterprise AI BU），由陈宇森担任负责人，向CEO吴泳铭直接汇报，丁宇、朋新宇等高管协同推进。此次重组将阿里云B端AI业务与钉钉整合，主攻大模型企业落地，吴泳铭在全员信中重申AI为第一优先战略。",
-      "why": "企业AI商业化是阿里估值重估的核心看点；独立BU设立强化执行优先级，有利于缩小与微软/Google企业AI市场份额差距；对持有9988.HK / BABA的投资者，可关注后续B端AI收入披露对估值的催化作用。延续报道：BU成立后市场反应及分析师评级调整仍在持续。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "阿里巴巴",
-        "AI",
-        "企业智能",
-        "吴泳铭",
-        "云计算",
-        "大模型"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/wm/2026-12-09/doc-inkcpiam2730553.shtml",
-      "published_date": "2026-12-09",
-      "still_developing": true,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-12",
@@ -1474,6 +1415,36 @@
       "is_new": false
     },
     {
+      "id": "f94fc7fd65e6ab3a",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "21:30",
+      "group": "大盘头条",
+      "title": "U.S. November CPI rose 3.7% year over year, core CPI 2.9%; MoM declined 0.1%",
+      "summary": "November 2026 U.S. CPI rose 3.7% year-over-year (prior: 3.5%), with a month-over-month decline of 0.1%. Core CPI (ex-food & energy) rose 2.9% YoY. The hotter-than-expected headline print and sticky core reading reinforced the Fed's hawkish stance, pushing Treasury yields higher.",
+      "why": "高于预期的CPI数据支持美联储鹰派立场，推高美债收益率，港股/美股科技与消费类标的面临估值压力。对卖put策略而言，高波动率环境需控制delta敞口。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "CPI",
+        "通胀",
+        "美国",
+        "美联储",
+        "利率"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-12",
+      "is_new": false
+    },
+    {
       "id": "80b7945bdc4381c4",
       "tier": 2,
       "lang": "en",
@@ -2658,6 +2629,99 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-11",
+      "is_new": false
+    },
+    {
+      "id": "63d44585ae30bfef",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "16:00",
+      "group": "大盘头条",
+      "title": "恒生指数12月11日跌0.88%收22,227点，盘中触21,892年内最低",
+      "summary": "恒生指数12月11日收跌0.88%至22,227点，盘中低点21,892点为年内最低。科技、消费板块领跌，全球科技股遭遇抛售（受美国CPI数据及英伟达合规问题拖累）叠加美元走强，港股资金外流压力加剧。",
+      "why": "港股全年跌幅超12%，年内新低预示技术面破位风险；持仓的腾讯、阿里、美团、小米等大市值科技消费股均受压，卖put需谨慎止损位设置。",
+      "source": "21经济网",
+      "verified": true,
+      "keywords": [
+        "恒生指数",
+        "港股",
+        "年内新低",
+        "科技股",
+        "港股下跌"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261211/herald/074afaa0c4f1895e134cfb4581e7f4a0.html",
+      "published_date": "2026-12-11",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-12",
+      "is_new": false
+    },
+    {
+      "id": "8c6a09812d5eb477",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "21:00",
+      "group": "大盘头条",
+      "title": "Gold drops ~3% after Fed rate hike and hawkish dot plot, intraday low near $3,710/oz",
+      "summary": "Gold spot fell approximately 3% on December 10, touching an intraday low near $3,710/oz, as the Fed's hawkish dot plot (fewer rate cuts projected for 2027) strengthened the U.S. dollar and lifted real yields. The selloff reversed some of gold's year-to-date gains.",
+      "why": "黄金大跌反映市场对更长时间高利率的重新定价，实际利率上升对无息资产不利。对持有黄金相关标的或以贵金属对冲的投资者，需重新评估期权保护策略。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "黄金",
+        "Gold",
+        "美联储",
+        "实际利率",
+        "大宗商品"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/10/gold-platinum-metals-federal-reserve.html",
+      "published_date": "2026-12-10",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-12",
+      "is_new": false
+    },
+    {
+      "id": "1bd709a839b4731d",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK",
+        "US"
+      ],
+      "time": "11:00",
+      "group": "个股",
+      "title": "阿里巴巴正式成立企业智能事业部，CEO吴泳铭全员信确立AI核心战略",
+      "summary": "阿里巴巴12月9日宣布成立企业智能事业部（Enterprise AI BU），由陈宇森担任负责人，向CEO吴泳铭直接汇报，丁宇、朋新宇等高管协同推进。此次重组将阿里云B端AI业务与钉钉整合，主攻大模型企业落地，吴泳铭在全员信中重申AI为第一优先战略。",
+      "why": "企业AI商业化是阿里估值重估的核心看点；独立BU设立强化执行优先级，有利于缩小与微软/Google企业AI市场份额差距；对持有9988.HK / BABA的投资者，可关注后续B端AI收入披露对估值的催化作用。延续报道：BU成立后市场反应及分析师评级调整仍在持续。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "阿里巴巴",
+        "AI",
+        "企业智能",
+        "吴泳铭",
+        "云计算",
+        "大模型"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/wm/2026-12-09/doc-inkcpiam2730553.shtml",
+      "published_date": "2026-12-09",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-12",
       "is_new": false
     },
     {
