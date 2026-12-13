@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-13 13:20 (北京时间)",
+  "updated_at": "2026-12-13 18:19 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,37 +9,38 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-13 13:20 (北京时间)",
+    "at": "2026-12-13 18:19 (北京时间)",
     "new_count": 3,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "b00d0f7c640e60a9",
+      "id": "ed967d2fe8551115",
       "tier": 1,
-      "lang": "zh",
+      "lang": "en",
       "markets": [
         "US"
       ],
-      "time": "05:30",
-      "group": "大盘头条",
-      "title": "美股三大指数大跌约3%：道指跌1586点失守5万点，美联储鹰派加息+CPI不退双重压制",
-      "summary": "受美联储12月9日加息25bp及美国11月CPI同比升3.7%双重压制，美股三大指数大幅下跌：道指跌3.13%（-1586点）至49148点，失守5万关口，纳指跌3.03%，标普500跌2.91%，为自11月5日以来最大单日跌幅。英伟达跌5.47%，半导体板块普跌；博通因Q4财报亮眼收涨1.4%。",
-      "why": "AI科技板块系统性回调，恒科指同日受压；鹰派利率路径打压成长股估值；高隐波环境利好sell put策略，建议重新评估持仓标的隐波水平",
-      "source": "新浪财经",
+      "time": "18:00",
+      "group": "个股",
+      "title": "FDIC Approves Final GENIUS Act Rule for Payment Stablecoins; ICE to Accept USDC as Crypto Futures Margin From Dec 21",
+      "summary": "FDIC董事会12月10日批准GENIUS法案最终规则：要求稳定币1:1储备支撑、2个工作日内赎回，以公司存款保险处理稳定币准备金。洲际交易所旗下ICE Futures U.S.确认从12月21日起接受Circle的USDC作为加密期货合约保证金（附加2%折价），并扩展至23/5交易时段，标志华尔街机构正式接受稳定币结算。",
+      "why": "GENIUS Act落地为Circle(CRCL)的核心USDC业务提供监管确定性，机构级期货保证金采用是重大里程碑；对Circle中长期增长逻辑构成积极催化；可关注CRCL期权隐含波动率是否随监管清晰度下降。",
+      "source": "The Block",
       "verified": true,
       "keywords": [
-        "美股",
-        "道指",
-        "纳指",
-        "AI芯片",
-        "美联储加息",
-        "CPI",
-        "英伟达"
+        "Circle",
+        "CRCL",
+        "USDC",
+        "GENIUS Act",
+        "稳定币",
+        "FDIC",
+        "ICE",
+        "期货保证金"
       ],
       "translated": false,
-      "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901dmw1",
+      "url": "https://theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
       "published_date": "2026-12-11",
       "still_developing": false,
       "cross_ref": "",
@@ -48,66 +49,62 @@
       "is_new": true
     },
     {
-      "id": "caeaeaed601b8b83",
-      "tier": 1,
-      "lang": "en",
+      "id": "b54079e284d89c96",
+      "tier": 2,
+      "lang": "zh",
       "markets": [
-        "US",
-        "HK",
-        "A"
+        "HK"
       ],
-      "time": "08:00",
+      "time": "15:00",
       "group": "大盘头条",
-      "title": "China summons GM, other US automakers over connected-vehicle security bill",
-      "summary": "China's commerce ministry summoned GM and other US automakers over the Connected Vehicle Security Act passed by the US House on Dec. 9. Beijing strongly opposes the bill—which would ban Chinese-connected vehicles from the US market through at least 2042—and urged automakers to safeguard global supply chains. Senate passage remains uncertain after Sen. Rand Paul blocked fast-track approval.",
-      "why": "中美汽车贸易摩擦升级；对小米汽车出海预期及汽车供应链持仓有潜在连锁影响；参议院走向是后续关键变量",
-      "source": "CNBC",
-      "verified": true,
+      "title": "港股上周（12月7-11日）：恒生科技指数涨2.63%，恒指小幅下跌0.2%，南向资金净买入逾50亿港元",
+      "summary": "上周港股表现分化：恒生科技指数上涨2.63%，恒生中国企业指数上涨1%，恒指微跌0.2%。南向资金合计净买入约50.71亿港元，AI与大模型板块领涨（MiniMax-W、智谱等），美联储鹰派加息对港股形成压制但科技股相对抗跌。",
+      "why": "港股科技优于大盘，本轮持仓核心标的腾讯(0700)、美团(3690)、阿里(9988)均在恒生科技成分内，科技相对强势有助covered call到期前维持内在价值。",
+      "source": "新浪财经",
+      "verified": false,
       "keywords": [
-        "Connected Vehicle Security Act",
-        "中美贸易",
-        "通用汽车",
-        "汽车供应链",
-        "小米汽车"
+        "港股",
+        "恒生科技",
+        "恒指",
+        "南向资金"
       ],
       "translated": false,
-      "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
-      "published_date": "2026-12-12",
-      "still_developing": true,
+      "url": "https://k.sina.cn/article_7857201856_1d45362c001908x4fx.html",
+      "published_date": "2026-12-13",
+      "still_developing": false,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-13",
       "is_new": true
     },
     {
-      "id": "96e7e10a424f9a77",
+      "id": "989c63da60d098d5",
       "tier": 2,
-      "lang": "en",
+      "lang": "zh",
       "markets": [
-        "HK",
-        "US"
+        "A"
       ],
-      "time": "07:00",
+      "time": "15:00",
       "group": "大盘头条",
-      "title": "AI Boom's Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
-      "summary": "Bloomberg's Dec. 13 account of the CSOP SK Hynix 2x Leveraged ETF's collapse: the fund grew to ~$17B in assets before falling more than 80%. Asian regulators including Hong Kong's SFC and South Korea's FSC tightened rules on single-stock leveraged products, restricting new listings and raising minimum investment thresholds.",
-      "why": "港股SK海力士杠杆ETF持有者需关注监管收紧；HBM/AI存储板块情绪受波及；对用杠杆ETF参与SK海力士行情的策略有重要参考意义",
-      "source": "Bloomberg",
+      "title": "A股上周（12月7-11日）：上证指数微涨0.29%收3629点，消费与半导体双获资金进攻，下周指数成分调整生效",
+      "summary": "A股上周整体震荡，上证指数收3629.10点（+0.29%），创业板指跌1.58%，沪深京三市合计成交约7.99万亿元，较前周缩量。资金流入消费与半导体板块，银行石油等防御板块反而流出。下周一（12月14日）起深证成指、创业板指等多个核心指数实施样本股定期调整。",
+      "why": "消费+科技双强的资金结构与本轮组合赛道契合；指数成分调整可能带来短期被动买卖，建议核查持仓A股标的是否在调整名单内。",
+      "source": "新浪财经",
       "verified": false,
       "keywords": [
-        "SK海力士",
-        "SK Hynix",
-        "杠杆ETF",
-        "CSOP",
-        "港股监管",
-        "HBM"
+        "A股",
+        "上证",
+        "创业板",
+        "消费",
+        "半导体",
+        "指数调整"
       ],
       "translated": false,
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+      "url": "https://k.sina.cn/article_7857201856_1d45362c001908x4ic.html",
       "published_date": "2026-12-13",
-      "still_developing": true,
-      "cross_ref": "https://scmp.com/business/markets/article/3362300/how-south-koreas-tech-rout-hit-hong-kong-and-why-regulators-stepped",
-      "_url_check": "主源 bloomberg.com 不可机检，cross_ref URLError",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-13",
       "is_new": true
     },
@@ -1417,6 +1414,70 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-12",
+      "is_new": false
+    },
+    {
+      "id": "b00d0f7c640e60a9",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "05:30",
+      "group": "大盘头条",
+      "title": "美股三大指数大跌约3%：道指跌1586点失守5万点，美联储鹰派加息+CPI不退双重压制",
+      "summary": "受美联储12月9日加息25bp及美国11月CPI同比升3.7%双重压制，美股三大指数大幅下跌：道指跌3.13%（-1586点）至49148点，失守5万关口，纳指跌3.03%，标普500跌2.91%，为自11月5日以来最大单日跌幅。英伟达跌5.47%，半导体板块普跌；博通因Q4财报亮眼收涨1.4%。",
+      "why": "AI科技板块系统性回调，恒科指同日受压；鹰派利率路径打压成长股估值；高隐波环境利好sell put策略，建议重新评估持仓标的隐波水平",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "美股",
+        "道指",
+        "纳指",
+        "AI芯片",
+        "美联储加息",
+        "CPI",
+        "英伟达"
+      ],
+      "translated": false,
+      "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901dmw1",
+      "published_date": "2026-12-11",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-13",
+      "is_new": false
+    },
+    {
+      "id": "caeaeaed601b8b83",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US",
+        "HK",
+        "A"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "China summons GM, other US automakers over connected-vehicle security bill",
+      "summary": "China's commerce ministry summoned GM and other US automakers over the Connected Vehicle Security Act passed by the US House on Dec. 9. Beijing strongly opposes the bill—which would ban Chinese-connected vehicles from the US market through at least 2042—and urged automakers to safeguard global supply chains. Senate passage remains uncertain after Sen. Rand Paul blocked fast-track approval.",
+      "why": "中美汽车贸易摩擦升级；对小米汽车出海预期及汽车供应链持仓有潜在连锁影响；参议院走向是后续关键变量",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "Connected Vehicle Security Act",
+        "中美贸易",
+        "通用汽车",
+        "汽车供应链",
+        "小米汽车"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
+      "published_date": "2026-12-12",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-13",
       "is_new": false
     },
     {
@@ -2795,6 +2856,38 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-12",
+      "is_new": false
+    },
+    {
+      "id": "96e7e10a424f9a77",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "HK",
+        "US"
+      ],
+      "time": "07:00",
+      "group": "大盘头条",
+      "title": "AI Boom's Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
+      "summary": "Bloomberg's Dec. 13 account of the CSOP SK Hynix 2x Leveraged ETF's collapse: the fund grew to ~$17B in assets before falling more than 80%. Asian regulators including Hong Kong's SFC and South Korea's FSC tightened rules on single-stock leveraged products, restricting new listings and raising minimum investment thresholds.",
+      "why": "港股SK海力士杠杆ETF持有者需关注监管收紧；HBM/AI存储板块情绪受波及；对用杠杆ETF参与SK海力士行情的策略有重要参考意义",
+      "source": "Bloomberg",
+      "verified": false,
+      "keywords": [
+        "SK海力士",
+        "SK Hynix",
+        "杠杆ETF",
+        "CSOP",
+        "港股监管",
+        "HBM"
+      ],
+      "translated": false,
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+      "published_date": "2026-12-13",
+      "still_developing": true,
+      "cross_ref": "https://scmp.com/business/markets/article/3362300/how-south-koreas-tech-rout-hit-hong-kong-and-why-regulators-stepped",
+      "_url_check": "主源 bloomberg.com 不可机检，cross_ref URLError",
+      "first_seen": "2026-12-13",
       "is_new": false
     },
     {
