@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-13 08:18 (北京时间)",
+  "updated_at": "2026-12-13 13:20 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,38 +9,70 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-13 08:18 (北京时间)",
-    "new_count": 2,
+    "at": "2026-12-13 13:20 (北京时间)",
+    "new_count": 3,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "f766bf9a12fa3cc2",
-      "tier": 2,
+      "id": "b00d0f7c640e60a9",
+      "tier": 1,
       "lang": "zh",
       "markets": [
-        "A",
-        "HK"
+        "US"
       ],
-      "time": "09:30",
+      "time": "05:30",
       "group": "大盘头条",
-      "title": "中国11月CPI同比+0.6%、PPI同比+5.3%，大宗商品价格拖累双双放缓",
-      "summary": "国家统计局12月9日公布11月通胀数据：CPI同比+0.6%（前值+0.7%），环比-0.2%；PPI同比+5.3%（前值+5.7%），略超市场预期5.2%，大宗商品价格（原油、金属）下跌是主因。核心CPI同比+0.8%，与10月持平。",
-      "why": "PPI-CPI剪刀差收窄利好下游消费企业利润率。CPI偏低反映内需修复仍偏慢，为消费板块中期风险；温和通胀为国内货币政策进一步宽松留有空间，对港股有轻微正面信号。",
-      "source": "South China Morning Post",
+      "title": "美股三大指数大跌约3%：道指跌1586点失守5万点，美联储鹰派加息+CPI不退双重压制",
+      "summary": "受美联储12月9日加息25bp及美国11月CPI同比升3.7%双重压制，美股三大指数大幅下跌：道指跌3.13%（-1586点）至49148点，失守5万关口，纳指跌3.03%，标普500跌2.91%，为自11月5日以来最大单日跌幅。英伟达跌5.47%，半导体板块普跌；博通因Q4财报亮眼收涨1.4%。",
+      "why": "AI科技板块系统性回调，恒科指同日受压；鹰派利率路径打压成长股估值；高隐波环境利好sell put策略，建议重新评估持仓标的隐波水平",
+      "source": "新浪财经",
       "verified": true,
       "keywords": [
+        "美股",
+        "道指",
+        "纳指",
+        "AI芯片",
+        "美联储加息",
         "CPI",
-        "PPI",
-        "中国通胀",
-        "宏观",
-        "消费",
-        "macro"
+        "英伟达"
       ],
       "translated": false,
-      "url": "https://scmp.com/economy/china-economy/article/3377051/falling-commodities-slow-chinas-factory-gate-inflation-consumer-prices-remain-subdued",
-      "published_date": "2026-12-09",
+      "url": "https://cj.sina.com.cn/articles/view/1702925432/6580947801901dmw1",
+      "published_date": "2026-12-11",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-13",
+      "is_new": true
+    },
+    {
+      "id": "caeaeaed601b8b83",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "US",
+        "HK",
+        "A"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "China summons GM, other US automakers over connected-vehicle security bill",
+      "summary": "China's commerce ministry summoned GM and other US automakers over the Connected Vehicle Security Act passed by the US House on Dec. 9. Beijing strongly opposes the bill—which would ban Chinese-connected vehicles from the US market through at least 2042—and urged automakers to safeguard global supply chains. Senate passage remains uncertain after Sen. Rand Paul blocked fast-track approval.",
+      "why": "中美汽车贸易摩擦升级；对小米汽车出海预期及汽车供应链持仓有潜在连锁影响；参议院走向是后续关键变量",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "Connected Vehicle Security Act",
+        "中美贸易",
+        "通用汽车",
+        "汽车供应链",
+        "小米汽车"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/12/china-summons-us-automakers-over-connected-vehicle-security-bill.html",
+      "published_date": "2026-12-12",
       "still_developing": true,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
@@ -48,34 +80,34 @@
       "is_new": true
     },
     {
-      "id": "9ff8c296f695e91e",
+      "id": "96e7e10a424f9a77",
       "tier": 2,
       "lang": "en",
       "markets": [
+        "HK",
         "US"
       ],
-      "time": "08:00",
+      "time": "07:00",
       "group": "大盘头条",
-      "title": "Anthropic bars Claude from crypto-breaking research; Bitcoin devs outline post-quantum roadmap",
-      "summary": "Anthropic restricted Claude from developing new cryptography-breaking methods; Bitcoin developers published a post-quantum upgrade roadmap in response to AI-driven encryption fears that sent BTC to roughly $41K. Dec 10 follow-up: CryptoQuant warns the quantum-resistant upgrade may take all of 2027 or longer; 83 crypto firms joined a post-quantum security coalition. Bitcoin recovered to roughly $47-51K. NSA is weighing restrictions on AI-powered cryptography research.",
-      "why": "比特币量子加密威胁短期有所缓和但长期风险持续。对Circle（CRCL/USDC）：稳定币储备安全性受关注，推动加密基础设施加速升级。整体加密市场波动率显著高于平时，期权策略需注意尾部风险。",
-      "source": "The Block",
-      "verified": true,
+      "title": "AI Boom's Biggest Leveraged ETF Bet Ends in Crash and Reckoning",
+      "summary": "Bloomberg's Dec. 13 account of the CSOP SK Hynix 2x Leveraged ETF's collapse: the fund grew to ~$17B in assets before falling more than 80%. Asian regulators including Hong Kong's SFC and South Korea's FSC tightened rules on single-stock leveraged products, restricting new listings and raising minimum investment thresholds.",
+      "why": "港股SK海力士杠杆ETF持有者需关注监管收紧；HBM/AI存储板块情绪受波及；对用杠杆ETF参与SK海力士行情的策略有重要参考意义",
+      "source": "Bloomberg",
+      "verified": false,
       "keywords": [
-        "Bitcoin",
-        "加密货币",
-        "quantum computing",
-        "cryptography",
-        "Circle",
-        "USDC",
-        "AI"
+        "SK海力士",
+        "SK Hynix",
+        "杠杆ETF",
+        "CSOP",
+        "港股监管",
+        "HBM"
       ],
       "translated": false,
-      "url": "https://theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
-      "published_date": "2026-12-09",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning",
+      "published_date": "2026-12-13",
       "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
+      "cross_ref": "https://scmp.com/business/markets/article/3362300/how-south-koreas-tech-rout-hit-hong-kong-and-why-regulators-stepped",
+      "_url_check": "主源 bloomberg.com 不可机检，cross_ref URLError",
       "first_seen": "2026-12-13",
       "is_new": true
     },
@@ -2763,6 +2795,70 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-12",
+      "is_new": false
+    },
+    {
+      "id": "f766bf9a12fa3cc2",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "A",
+        "HK"
+      ],
+      "time": "09:30",
+      "group": "大盘头条",
+      "title": "中国11月CPI同比+0.6%、PPI同比+5.3%，大宗商品价格拖累双双放缓",
+      "summary": "国家统计局12月9日公布11月通胀数据：CPI同比+0.6%（前值+0.7%），环比-0.2%；PPI同比+5.3%（前值+5.7%），略超市场预期5.2%，大宗商品价格（原油、金属）下跌是主因。核心CPI同比+0.8%，与10月持平。",
+      "why": "PPI-CPI剪刀差收窄利好下游消费企业利润率。CPI偏低反映内需修复仍偏慢，为消费板块中期风险；温和通胀为国内货币政策进一步宽松留有空间，对港股有轻微正面信号。",
+      "source": "South China Morning Post",
+      "verified": true,
+      "keywords": [
+        "CPI",
+        "PPI",
+        "中国通胀",
+        "宏观",
+        "消费",
+        "macro"
+      ],
+      "translated": false,
+      "url": "https://scmp.com/economy/china-economy/article/3377051/falling-commodities-slow-chinas-factory-gate-inflation-consumer-prices-remain-subdued",
+      "published_date": "2026-12-09",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-13",
+      "is_new": false
+    },
+    {
+      "id": "9ff8c296f695e91e",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "Anthropic bars Claude from crypto-breaking research; Bitcoin devs outline post-quantum roadmap",
+      "summary": "Anthropic restricted Claude from developing new cryptography-breaking methods; Bitcoin developers published a post-quantum upgrade roadmap in response to AI-driven encryption fears that sent BTC to roughly $41K. Dec 10 follow-up: CryptoQuant warns the quantum-resistant upgrade may take all of 2027 or longer; 83 crypto firms joined a post-quantum security coalition. Bitcoin recovered to roughly $47-51K. NSA is weighing restrictions on AI-powered cryptography research.",
+      "why": "比特币量子加密威胁短期有所缓和但长期风险持续。对Circle（CRCL/USDC）：稳定币储备安全性受关注，推动加密基础设施加速升级。整体加密市场波动率显著高于平时，期权策略需注意尾部风险。",
+      "source": "The Block",
+      "verified": true,
+      "keywords": [
+        "Bitcoin",
+        "加密货币",
+        "quantum computing",
+        "cryptography",
+        "Circle",
+        "USDC",
+        "AI"
+      ],
+      "translated": false,
+      "url": "https://theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+      "published_date": "2026-12-09",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-13",
       "is_new": false
     },
     {
