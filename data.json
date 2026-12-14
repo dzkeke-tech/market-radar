@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-14 08:31 (北京时间)",
+  "updated_at": "2026-12-14 08:33 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,141 +9,12 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-14 08:31 (北京时间)",
-    "new_count": 4,
-    "degraded": 2,
+    "at": "2026-12-14 08:33 (北京时间)",
+    "new_count": 0,
+    "degraded": 0,
     "input_missing": false
   },
   "items": [
-    {
-      "id": "ac11fe8bed9cedb9",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "CN",
-        "HK"
-      ],
-      "time": "08:02",
-      "group": "大盘头条",
-      "title": "中央经济工作会议闭幕：明年扩内需居六大任务首位，续行适度宽松货币政策",
-      "summary": "2026年中央经济工作会议12月9-10日在北京举行，部署2027年经济工作。会议将扩大内需战略和就业优先战略摆在突出位置，提出灵活运用降准降息等工具保持流动性充裕，稳住股市楼市，宏观政策基调延续适度宽松取向。",
-      "why": "CEWC基调决定2027年货币/财政松紧方向，直接影响港股及A股估值与流动性预期；降准降息预期利好持仓中消费及科技股，sell-put策略期权隐波率需关注政策预期切换时机。注：当日（12月14日周一早盘）新增大盘重大头条偏少，主要事件集中于12月9-11日，本轮均以发酵中收录。",
-      "source": "第一财经",
-      "verified": true,
-      "keywords": [
-        "中央经济工作会议",
-        "CEWC",
-        "货币政策",
-        "扩大内需",
-        "降准降息"
-      ],
-      "translated": false,
-      "url": "https://www.yicai.com/news/102946608.html",
-      "published_date": "2026-12-10",
-      "still_developing": true,
-      "cross_ref": "",
-      "_schema_issues": [
-        "markets 含非法值 ['CN']（只允许 HK/US/A）"
-      ],
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": true
-    },
-    {
-      "id": "9017f55ab8c0a5ef",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "HK",
-        "US"
-      ],
-      "time": "08:02",
-      "group": "大盘头条",
-      "title": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters",
-      "summary": "Hang Seng fell to a two-week low on Dec 11, tracking sharp US losses as AI infrastructure financing doubts (Nscale data-centre construction halt) collided with renewed rate-hike expectations. S&P 500 fell 2.9% on Dec 10, all 11 GICS sectors down more than 1.5%; Nvidia fell ~5.5%, Hang Seng closed at 22,227.",
-      "why": "AI融资疑虑叠加加息预期的双重压制是本周最大系统性风险；持仓的腾讯、美团等港股科技股及NVDA均承压，sell-put隐波率料短期抬升，有利于期权卖方；需关注AI基建叙事修复节点作为买入时机。",
-      "source": "SCMP",
-      "verified": true,
-      "keywords": [
-        "恒生指数",
-        "AI",
-        "科技股",
-        "港股",
-        "Nvidia",
-        "NVDA"
-      ],
-      "translated": false,
-      "url": "https://scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters",
-      "published_date": "2026-12-11",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": true
-    },
-    {
-      "id": "898eab1b2de8e7e0",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "HK"
-      ],
-      "time": "08:02",
-      "group": "大盘头条",
-      "title": "Hong Kong follows US Federal Reserve with second base rate increase of the year, to 4.5%",
-      "summary": "HKMA raised its Base Rate to 4.5% on Dec 10, following the Fed's 25bp hike. HSBC subsequently lifted its prime rate by 12.5bp to 5.125%, its first increase in three years effective Dec 11. This is the second HK rate hike in 2026.",
-      "why": "港元联系汇率机制下HKMA跟随美联储；HSBC三年来首次加最优惠利率直接推高HK按揭成本，压制本港楼市及消费信心；高利率环境对持仓港股消费板块（海底捞、蜜雪冰城等）折现率有负面影响，covered call到期时间价值料维持较高水平。",
-      "source": "SCMP",
-      "verified": true,
-      "keywords": [
-        "金管局",
-        "HKMA",
-        "加息",
-        "利率",
-        "港元",
-        "HSBC"
-      ],
-      "translated": false,
-      "url": "https://scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year",
-      "published_date": "2026-12-10",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": true
-    },
-    {
-      "id": "0f74c148c5582692",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "HK",
-        "US"
-      ],
-      "time": "08:02",
-      "group": "个股",
-      "title": "Alibaba Sets Up Enterprise AI BU With 34-Year-Old DingTalk CEO as Lead",
-      "summary": "Alibaba formed a new Enterprise AI business unit on Dec 9-10, merging DingTalk, QwenWork, Qoder (AI coding tool), and Lingyang (data unit) under Token Hub. Chen Yusen, formerly DingTalk CEO, will lead the unit, consolidating enterprise software and AI-agent offerings against Microsoft and ByteDance.",
-      "why": "企业AI整合是阿里巴巴继云业务扭亏后第二条增长曲线的关键动作；DingTalk+QwenWork融合有望提升企业软件ARR并改善BABA/9988估值；目前BABA隐波仍处中高位，sell-put策略可留意企业AI叙事能否催化估值重估。延续报道：12月10日宣布，AI战略整合持续演进中。",
-      "source": "Yicai Global",
-      "verified": true,
-      "keywords": [
-        "阿里巴巴",
-        "BABA",
-        "9988.HK",
-        "企业AI",
-        "DingTalk",
-        "QwenWork"
-      ],
-      "translated": false,
-      "url": "https://www.yicaiglobal.com/news/alibaba-sets-up-enterprise-ai-bu-with-34-year-old-dingtalk-ceo-as-lead",
-      "published_date": "2026-12-10",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": true
-    },
     {
       "id": "ffd58e225aff5b2c",
       "tier": 1,
@@ -1355,6 +1226,72 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-13",
+      "is_new": false
+    },
+    {
+      "id": "ac11fe8bed9cedb9",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "CN",
+        "HK"
+      ],
+      "time": "08:02",
+      "group": "大盘头条",
+      "title": "中央经济工作会议闭幕：明年扩内需居六大任务首位，续行适度宽松货币政策",
+      "summary": "2026年中央经济工作会议12月9-10日在北京举行，部署2027年经济工作。会议将扩大内需战略和就业优先战略摆在突出位置，提出灵活运用降准降息等工具保持流动性充裕，稳住股市楼市，宏观政策基调延续适度宽松取向。",
+      "why": "CEWC基调决定2027年货币/财政松紧方向，直接影响港股及A股估值与流动性预期；降准降息预期利好持仓中消费及科技股，sell-put策略期权隐波率需关注政策预期切换时机。注：当日（12月14日周一早盘）新增大盘重大头条偏少，主要事件集中于12月9-11日，本轮均以发酵中收录。",
+      "source": "第一财经",
+      "verified": true,
+      "keywords": [
+        "中央经济工作会议",
+        "CEWC",
+        "货币政策",
+        "扩大内需",
+        "降准降息"
+      ],
+      "translated": false,
+      "url": "https://www.yicai.com/news/102946608.html",
+      "published_date": "2026-12-10",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-14",
+      "is_new": false,
+      "_schema_issues": [
+        "markets 含非法值 ['CN']（只允许 HK/US/A）"
+      ]
+    },
+    {
+      "id": "9017f55ab8c0a5ef",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "HK",
+        "US"
+      ],
+      "time": "08:02",
+      "group": "大盘头条",
+      "title": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters",
+      "summary": "Hang Seng fell to a two-week low on Dec 11, tracking sharp US losses as AI infrastructure financing doubts (Nscale data-centre construction halt) collided with renewed rate-hike expectations. S&P 500 fell 2.9% on Dec 10, all 11 GICS sectors down more than 1.5%; Nvidia fell ~5.5%, Hang Seng closed at 22,227.",
+      "why": "AI融资疑虑叠加加息预期的双重压制是本周最大系统性风险；持仓的腾讯、美团等港股科技股及NVDA均承压，sell-put隐波率料短期抬升，有利于期权卖方；需关注AI基建叙事修复节点作为买入时机。",
+      "source": "SCMP",
+      "verified": true,
+      "keywords": [
+        "恒生指数",
+        "AI",
+        "科技股",
+        "港股",
+        "Nvidia",
+        "NVDA"
+      ],
+      "translated": false,
+      "url": "https://scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters",
+      "published_date": "2026-12-11",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-14",
       "is_new": false
     },
     {
@@ -2608,6 +2545,69 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-13",
+      "is_new": false
+    },
+    {
+      "id": "898eab1b2de8e7e0",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "HK"
+      ],
+      "time": "08:02",
+      "group": "大盘头条",
+      "title": "Hong Kong follows US Federal Reserve with second base rate increase of the year, to 4.5%",
+      "summary": "HKMA raised its Base Rate to 4.5% on Dec 10, following the Fed's 25bp hike. HSBC subsequently lifted its prime rate by 12.5bp to 5.125%, its first increase in three years effective Dec 11. This is the second HK rate hike in 2026.",
+      "why": "港元联系汇率机制下HKMA跟随美联储；HSBC三年来首次加最优惠利率直接推高HK按揭成本，压制本港楼市及消费信心；高利率环境对持仓港股消费板块（海底捞、蜜雪冰城等）折现率有负面影响，covered call到期时间价值料维持较高水平。",
+      "source": "SCMP",
+      "verified": true,
+      "keywords": [
+        "金管局",
+        "HKMA",
+        "加息",
+        "利率",
+        "港元",
+        "HSBC"
+      ],
+      "translated": false,
+      "url": "https://scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year",
+      "published_date": "2026-12-10",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-14",
+      "is_new": false
+    },
+    {
+      "id": "0f74c148c5582692",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "HK",
+        "US"
+      ],
+      "time": "08:02",
+      "group": "个股",
+      "title": "Alibaba Sets Up Enterprise AI BU With 34-Year-Old DingTalk CEO as Lead",
+      "summary": "Alibaba formed a new Enterprise AI business unit on Dec 9-10, merging DingTalk, QwenWork, Qoder (AI coding tool), and Lingyang (data unit) under Token Hub. Chen Yusen, formerly DingTalk CEO, will lead the unit, consolidating enterprise software and AI-agent offerings against Microsoft and ByteDance.",
+      "why": "企业AI整合是阿里巴巴继云业务扭亏后第二条增长曲线的关键动作；DingTalk+QwenWork融合有望提升企业软件ARR并改善BABA/9988估值；目前BABA隐波仍处中高位，sell-put策略可留意企业AI叙事能否催化估值重估。延续报道：12月10日宣布，AI战略整合持续演进中。",
+      "source": "Yicai Global",
+      "verified": true,
+      "keywords": [
+        "阿里巴巴",
+        "BABA",
+        "9988.HK",
+        "企业AI",
+        "DingTalk",
+        "QwenWork"
+      ],
+      "translated": false,
+      "url": "https://www.yicaiglobal.com/news/alibaba-sets-up-enterprise-ai-bu-with-34-year-old-dingtalk-ceo-as-lead",
+      "published_date": "2026-12-10",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-14",
       "is_new": false
     },
     {
