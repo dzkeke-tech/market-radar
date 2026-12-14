@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-14 13:17 (北京时间)",
+  "updated_at": "2026-12-14 13:18 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,12 +9,140 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-14 13:17 (北京时间)",
-    "new_count": 0,
+    "at": "2026-12-14 13:18 (北京时间)",
+    "new_count": 4,
     "degraded": 0,
-    "input_missing": true
+    "input_missing": false
   },
   "items": [
+    {
+      "id": "1c5484b46d13500e",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "HK",
+        "A",
+        "US"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "Trump says US will extend China trade truce ahead of G20 Xi meeting in Miami; summit opens today",
+      "summary": "Trump said on Dec 10 the US will extend its trade truce with China past the January 10 deadline, ahead of a planned bilateral meeting with Xi at the G20 Miami summit (Dec 14-15). Beijing confirmed Xi's attendance but declined to officially confirm the extension. An extended truce would keep China's rare earth export control suspension in place and preserve current tariff caps.",
+      "why": "延续报道：G20峰会今日（12/14）正式开幕，美中贸易休战延期将成峰会谈判核心焦点；若休战顺利续期，短期内降低中美贸易摩擦升级风险，对以中国内需消费/科技为主的港股（腾讯、阿里、美团等）及Temu出海标的（拼多多）有短期正面支撑；关税不确定性下降有助于港股情绪。",
+      "source": "SCMP",
+      "verified": true,
+      "keywords": [
+        "G20",
+        "美中贸易",
+        "关税",
+        "贸易休战",
+        "Trump",
+        "Xi",
+        "地缘"
+      ],
+      "translated": false,
+      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami",
+      "published_date": "2026-12-10",
+      "still_developing": true,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-14",
+      "is_new": true
+    },
+    {
+      "id": "9fec95059a7dc7de",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "A"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "深交所指数今日大调整生效：深证成指、创业板指等多指数换仓，同日逾37亿元限售股解禁",
+      "summary": "12月14日起，深交所对深证成指、创业板指、深证100、创业板50等指数实施定期样本股调整，合计更换10只成分股，德明利、大族激光、光迅科技等调入。同日，11家公司共计约37.73亿元市值限售股正式解禁。",
+      "why": "指数换仓可能引发被动资金跟踪调仓，调入标的短期受到支撑；解禁股压力需关注对相关个股走势的潜在影响；对持有A股或跟踪A股指数ETF的仓位有参考价值。",
+      "source": "21世纪经济报道",
+      "verified": false,
+      "keywords": [
+        "深交所",
+        "指数调整",
+        "创业板",
+        "A股",
+        "限售解禁"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261213/herald/db7fa167e1ac22ceba5233dfa98863c6.html",
+      "published_date": "2026-12-13",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-14",
+      "is_new": true
+    },
+    {
+      "id": "8f58468fc6578ace",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "美股科技股上周五急速反弹，半导体领涨；纳斯达克综合指数较10月高点仍累跌逾16%",
+      "summary": "上周五（12月11日），美股技术股在前一日大幅下挫后出现强劲反弹，以半导体股为主要领涨力量。然而纳斯达克综合指数较10月历史高点仍累计下跌逾16%。资金同时大举涌入金融、能源、工业等「旧经济」板块，市场担忧AI基建放缓与美联储鹰派加息的双重压力。",
+      "why": "半导体板块急速回弹或为技术性修复而非基本面转向，纳指距高点仍有较大差距；对portfolio中半导体相关标的（英伟达、SK海力士、美光）的隐含波动率和sell-put策略执行时机影响显著，高波动率环境下期权溢价仍然丰厚。",
+      "source": "21世纪经济报道",
+      "verified": false,
+      "keywords": [
+        "科技股",
+        "半导体",
+        "纳斯达克",
+        "美股",
+        "AI",
+        "费城半导体"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261214/herald/2919010a1e2aa7c17da0d171a89ba2e3.html",
+      "published_date": "2026-12-14",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-14",
+      "is_new": true
+    },
+    {
+      "id": "35a4e001fe7e1f84",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "08:00",
+      "group": "个股",
+      "title": "拼多多创始人黄峥向SEC提交Form 144，拟出售约380万股A类普通股，6年来首次主动变动持股",
+      "summary": "12月11日，黄峥关联持股主体Walnut Street Investment向SEC提交Form 144通知，拟通过花旗全球市场出售约95万份ADS（对应380万股A类普通股），按12月10日收盘价计算市值约8308.7万美元，约占其个人持股的0.27%。黄峥仍是拼多多第一大股东（持股约24.8%），这是其2020年卸任董事长后6年来首次申报主动减持。",
+      "why": "Form 144为减持意向通知（非实际成交），规模仅0.27%，市场影响有限；但大股东首次减持申报可能引发短期情绪压力，PDD今年已累跌约19%；对持有PDD仓位或拟sell-put者，需关注后续是否实际执行及执行节奏。",
+      "source": "新浪财经",
+      "verified": true,
+      "keywords": [
+        "拼多多",
+        "PDD",
+        "黄峥",
+        "减持",
+        "Form 144",
+        "创始人",
+        "大股东"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcyuce4558598.shtml",
+      "published_date": "2026-12-13",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-14",
+      "is_new": true
+    },
     {
       "id": "ffd58e225aff5b2c",
       "tier": 1,
