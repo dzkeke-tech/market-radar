@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-17 13:34 (北京时间)",
+  "updated_at": "2026-12-17 18:24 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,39 +9,130 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-17 13:34 (北京时间)",
-    "new_count": 2,
+    "at": "2026-12-17 18:24 (北京时间)",
+    "new_count": 5,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "d8efcd4fbbc4339d",
+      "id": "cceb57bee261625b",
       "tier": 1,
       "lang": "en",
       "markets": [
-        "HK",
         "US",
-        "A"
+        "HK"
       ],
-      "time": "08:00",
+      "time": "18:07",
       "group": "大盘头条",
-      "title": "Trump tells Xi that US is willing to export more chips to China",
-      "summary": "Trump told Xi at a Dec 15 Doral meeting that the US is willing to export more \"non-elite chips\" to China; the trade truce was extended to Jan 10, 2027. No formal US policy document was released, and Beijing's foreign ministry issued a statement.",
-      "why": "中美芯片政策立场出现模糊信号：若正式落地将利好港股和美股科技/半导体板块；若政策不确定性持续，英伟达等相关标的的隐含波动率可能维持高位，卖出put需谨慎。本轮前段Nvidia停运中国芯片一事已于前轮收录（本轮id去重丢弃）。大盘头条本轮偏少：NVDA停运中国芯片及中国11月经济数据等重大头条均已在前轮纳入seen.json。",
+      "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on Dec. 17 as senators demand answers on whether U.S. export enforcement was too slow to block Nvidia AI chips from reaching Chinese entities. The hearing comes amid bipartisan calls to revoke Nvidia export licenses and follows Beijing's claim that Trump offered to ease chip export restrictions at the G20 summit.",
+      "why": "芯片出口政策走向左右英伟达(NVDA)中国市场收入预期，质询结果可能触发新一轮出口限制或放开，直接影响NVDA及全链路半导体持仓，本周隐含波动率偏高，期权策略需保持弹性。",
       "source": "CNBC",
       "verified": true,
       "keywords": [
-        "美中贸易",
-        "芯片出口",
-        "特朗普",
-        "习近平",
         "英伟达",
         "Nvidia",
-        "NVDA"
+        "NVDA",
+        "出口管制",
+        "AI芯片",
+        "美国国会",
+        "Lutnick"
       ],
       "translated": false,
-      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html",
+      "published_date": "2026-12-17",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-17",
+      "is_new": true
+    },
+    {
+      "id": "bbc18847235f5938",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "A"
+      ],
+      "time": "18:07",
+      "group": "大盘头条",
+      "title": "A股两融保证金下限下调，机构测算理论增量资金近4000亿元",
+      "summary": "监管层下调融资融券保证金比例下限，多家机构测算此举可在理论上向市场释放近4000亿元增量资金，有望为A股市场提供额外流动性支撑。12月17日A股三大指数涨跌分化，成交量较上日缩量。",
+      "why": "融资融券门槛降低利好A股消费与科技板块流动性，对持仓港股及A股的卖出期权隐含波动率有一定压缩效应；若增量资金入市，科技消费龙头受益较大。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "A股",
+        "两融",
+        "保证金",
+        "流动性",
+        "融资融券"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.com.cn/stock/cpbd/2026-12-17/doc-inkekszv1659151.shtml",
+      "published_date": "2026-12-17",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-17",
+      "is_new": true
+    },
+    {
+      "id": "ec8e69c0c4bc3519",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "US"
+      ],
+      "time": "18:07",
+      "group": "大盘头条",
+      "title": "美股12月16日大幅反弹，费城半导体指数涨约6%创三周最大涨幅",
+      "summary": "受中美芯片出口谈判预期改善消息提振，美股12月16日强劲反弹，费城半导体指数涨幅约6%，创三周来最大单日涨幅，纳指及标普500同步上涨，芯片股领涨大盘。",
+      "why": "美股半导体板块强力反弹对英伟达、美光等持仓形成支撑；高波动环境下卖出看跌期权时间价值加速消耗，但需警惕政策面反复带来的再波动风险。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "美股",
+        "半导体",
+        "费城半导体指数",
+        "AI芯片",
+        "科技股"
+      ],
+      "translated": false,
+      "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xdzs.html",
+      "published_date": "2026-12-17",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-17",
+      "is_new": true
+    },
+    {
+      "id": "d352cf00588bfca7",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "18:07",
+      "group": "个股",
+      "title": "Google unveils Gemini Titanium cybersecurity AI model, distributed via Wiz to select partners",
+      "summary": "Alphabet launched Gemini Titanium on Dec. 16, its most advanced AI model tailored for cybersecurity teams, delivering it through its $32 billion Wiz acquisition. In a 48-hour early test, researchers uncovered more than 100 previously unknown critical vulnerabilities. Access is initially restricted to a small group of vetted partners.",
+      "why": "Gemini Titanium标志谷歌将AI能力深度嵌入企业安全市场，Wiz收购协同效应开始体现，强化GOOGL云与企业AI变现能力；网络安全AI化加速，或提升Alphabet整体估值逻辑。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "谷歌",
+        "Google",
+        "Alphabet",
+        "GOOGL",
+        "Gemini",
+        "网络安全",
+        "Wiz"
+      ],
+      "translated": false,
+      "url": "https://cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
       "published_date": "2026-12-16",
       "still_developing": false,
       "cross_ref": "",
@@ -50,31 +141,31 @@
       "is_new": true
     },
     {
-      "id": "391bedace700a63d",
-      "tier": 2,
-      "lang": "zh",
+      "id": "46f3f06781353626",
+      "tier": 3,
+      "lang": "en",
       "markets": [
-        "HK"
+        "US"
       ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "港股收评：三大指数齐挫，恒指跌近400点，黄金股大跌",
-      "summary": "12月16日港股市场，恒指、国企指数、科技指数三大指数全线下跌，恒指跌幅近400点，触及年内低位；黄金股领跌，科技板块集体承压。",
-      "why": "恒指逼近年内低位，整体情绪偏弱；持仓中老铺黄金、小米、美团、腾讯等港股个股面临进一步下行压力；卖出put仓位须关注支撑位是否有效。注：发布日期根据收评文章时效性推断为2026-12-16，未能直接从原文页面核对，标verified:false。",
-      "source": "格隆汇",
-      "verified": false,
+      "time": "18:07",
+      "group": "个股",
+      "title": "Google overhauls Gemini AI agent to shop, call businesses and manage schedules on users' behalf",
+      "summary": "Google launched a redesigned Gemini AI agent on Dec. 14 that can purchase items, call merchants and sort inboxes autonomously for users. It is free in four markets at launch; purchase and call functions are U.S.-only initially. Users set a spending budget the agent cannot exceed.",
+      "why": "延续报道：Gemini智能体自12月14日发布后持续获市场关注，代购/代通话功能将Google AI直接嵌入消费决策链，有望拓宽GOOGL广告与AI订阅收入边界；市场仍在评估对搜索广告模式的替代效应。",
+      "source": "CNBC",
+      "verified": true,
       "keywords": [
-        "港股",
-        "恒生指数",
-        "HSI",
-        "大盘",
-        "金价",
-        "黄金股"
+        "谷歌",
+        "Google",
+        "Alphabet",
+        "GOOGL",
+        "Gemini",
+        "AI智能体"
       ],
       "translated": false,
-      "url": "https://m.gelonghui.com/news/5135592",
-      "published_date": "2026-12-16",
-      "still_developing": false,
+      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+      "published_date": "2026-12-14",
+      "still_developing": true,
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-17",
@@ -1463,6 +1554,40 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-16",
+      "is_new": false
+    },
+    {
+      "id": "d8efcd4fbbc4339d",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "HK",
+        "US",
+        "A"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "Trump tells Xi that US is willing to export more chips to China",
+      "summary": "Trump told Xi at a Dec 15 Doral meeting that the US is willing to export more \"non-elite chips\" to China; the trade truce was extended to Jan 10, 2027. No formal US policy document was released, and Beijing's foreign ministry issued a statement.",
+      "why": "中美芯片政策立场出现模糊信号：若正式落地将利好港股和美股科技/半导体板块；若政策不确定性持续，英伟达等相关标的的隐含波动率可能维持高位，卖出put需谨慎。本轮前段Nvidia停运中国芯片一事已于前轮收录（本轮id去重丢弃）。大盘头条本轮偏少：NVDA停运中国芯片及中国11月经济数据等重大头条均已在前轮纳入seen.json。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "美中贸易",
+        "芯片出口",
+        "特朗普",
+        "习近平",
+        "英伟达",
+        "Nvidia",
+        "NVDA"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "published_date": "2026-12-16",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-17",
       "is_new": false
     },
     {
@@ -2996,6 +3121,37 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-16",
+      "is_new": false
+    },
+    {
+      "id": "391bedace700a63d",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "港股收评：三大指数齐挫，恒指跌近400点，黄金股大跌",
+      "summary": "12月16日港股市场，恒指、国企指数、科技指数三大指数全线下跌，恒指跌幅近400点，触及年内低位；黄金股领跌，科技板块集体承压。",
+      "why": "恒指逼近年内低位，整体情绪偏弱；持仓中老铺黄金、小米、美团、腾讯等港股个股面临进一步下行压力；卖出put仓位须关注支撑位是否有效。注：发布日期根据收评文章时效性推断为2026-12-16，未能直接从原文页面核对，标verified:false。",
+      "source": "格隆汇",
+      "verified": false,
+      "keywords": [
+        "港股",
+        "恒生指数",
+        "HSI",
+        "大盘",
+        "金价",
+        "黄金股"
+      ],
+      "translated": false,
+      "url": "https://m.gelonghui.com/news/5135592",
+      "published_date": "2026-12-16",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-17",
       "is_new": false
     },
     {
