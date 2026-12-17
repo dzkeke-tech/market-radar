@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-17 08:24 (北京时间)",
+  "updated_at": "2026-12-17 13:34 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,12 +9,77 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-17 08:24 (北京时间)",
-    "new_count": 0,
+    "at": "2026-12-17 13:34 (北京时间)",
+    "new_count": 2,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
+    {
+      "id": "d8efcd4fbbc4339d",
+      "tier": 1,
+      "lang": "en",
+      "markets": [
+        "HK",
+        "US",
+        "A"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "Trump tells Xi that US is willing to export more chips to China",
+      "summary": "Trump told Xi at a Dec 15 Doral meeting that the US is willing to export more \"non-elite chips\" to China; the trade truce was extended to Jan 10, 2027. No formal US policy document was released, and Beijing's foreign ministry issued a statement.",
+      "why": "中美芯片政策立场出现模糊信号：若正式落地将利好港股和美股科技/半导体板块；若政策不确定性持续，英伟达等相关标的的隐含波动率可能维持高位，卖出put需谨慎。本轮前段Nvidia停运中国芯片一事已于前轮收录（本轮id去重丢弃）。大盘头条本轮偏少：NVDA停运中国芯片及中国11月经济数据等重大头条均已在前轮纳入seen.json。",
+      "source": "CNBC",
+      "verified": true,
+      "keywords": [
+        "美中贸易",
+        "芯片出口",
+        "特朗普",
+        "习近平",
+        "英伟达",
+        "Nvidia",
+        "NVDA"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+      "published_date": "2026-12-16",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-17",
+      "is_new": true
+    },
+    {
+      "id": "391bedace700a63d",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "港股收评：三大指数齐挫，恒指跌近400点，黄金股大跌",
+      "summary": "12月16日港股市场，恒指、国企指数、科技指数三大指数全线下跌，恒指跌幅近400点，触及年内低位；黄金股领跌，科技板块集体承压。",
+      "why": "恒指逼近年内低位，整体情绪偏弱；持仓中老铺黄金、小米、美团、腾讯等港股个股面临进一步下行压力；卖出put仓位须关注支撑位是否有效。注：发布日期根据收评文章时效性推断为2026-12-16，未能直接从原文页面核对，标verified:false。",
+      "source": "格隆汇",
+      "verified": false,
+      "keywords": [
+        "港股",
+        "恒生指数",
+        "HSI",
+        "大盘",
+        "金价",
+        "黄金股"
+      ],
+      "translated": false,
+      "url": "https://m.gelonghui.com/news/5135592",
+      "published_date": "2026-12-16",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-17",
+      "is_new": true
+    },
     {
       "id": "e761496d2471c8e6",
       "tier": 1,
