@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-19 18:07 (北京时间)",
+  "updated_at": "2026-12-20 08:08 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,193 +9,66 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-19 18:07 (北京时间)",
-    "new_count": 1,
+    "at": "2026-12-20 08:08 (北京时间)",
+    "new_count": 2,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "b347381c77792889",
       "tier": 2,
       "lang": "en",
       "markets": [
         "US"
       ],
-      "time": "18:00",
+      "time": "08:08",
       "group": "大盘头条",
-      "title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses",
-      "summary": "美股三大指数连续第三个交易日上涨，缓解12月以来的跌幅；美光财报后芯片股盘中波动，科技权重股走强。",
-      "why": "延续本周科技股反弹行情，对美股科技/半导体持仓及sell put的波动率环境有参考意义；本轮无法打开原文核对具体点位与时间戳（网络限制），发布日期取自链接标识的12月18日，故标待核实且不写具体数字。",
-      "source": "Yahoo Finance",
+      "title": "The Fed 'dot plot' could change in 2027. Here's what's at stake",
+      "summary": "CNBC reports that the Federal Reserve is weighing changes to how its dot plot of interest-rate projections is used in 2027.",
+      "why": "美联储沟通方式与点阵图可能调整，影响利率预期的定价方式；对sell put的隐含波动率与行权价选择有参考意义。本轮无法打开原文，仅凭检索摘要与链接日期收录，故标待核实。",
+      "source": "CNBC",
       "verified": false,
       "keywords": [
-        "美股",
-        "纳指",
-        "美光"
+        "美联储",
+        "点阵图"
       ],
       "translated": false,
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
       "published_date": "2026-12-18",
       "still_developing": false,
       "cross_ref": "",
+      "id": "21b5efdd529090ee",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-19",
+      "first_seen": "2026-12-20",
       "is_new": true
     },
     {
-      "id": "f95d43462cdc4638",
-      "tier": 1,
+      "tier": 2,
       "lang": "zh",
       "markets": [
-        "US"
+        "A",
+        "HK"
       ],
-      "time": "02:00",
+      "time": "08:08",
       "group": "大盘头条",
-      "title": "美联储年内第二次加息25bp，联邦基金利率目标区间升至4.00%–4.25%",
-      "summary": "美联储以12-0全票通过12月议息决议，上调基准利率25个基点至4.00%–4.25%。最新点阵图将2027年末利率预测中值从4.1%上调至4.6%，暗示明年或再加息两次。这是2026年9月重启加息周期后的第二次上调。",
-      "why": "利率上行压制成长股估值，当前 sell put 仓位的行权价安全边际收窄；点阵图鹰派上修意味着2027年流动性仍将收紧，对期权 vega 敞口影响需密切关注。",
+      "title": "国务院常务会议召开，住房消费政策“组合拳”持续发力",
+      "summary": "财联社12月19日电，当日《新闻联播》要闻提到国务院常务会议召开，并提及住房消费政策持续发力。",
+      "why": "稳增长与内需政策信号，利好A股/港股消费与地产链情绪；本轮无法打开原文，仅凭检索摘要收录，细节待核实。",
       "source": "财联社",
-      "verified": true,
-      "keywords": [
-        "美联储",
-        "加息",
-        "利率决议",
-        "宏观",
-        "利率"
-      ],
-      "translated": false,
-      "url": "https://www.cls.cn/detail/2557900",
-      "published_date": "2026-12-10",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "id": "1cf53d89c745a3d6",
-      "tier": 1,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "09:30",
-      "group": "大盘头条",
-      "title": "美国11月CPI同比3.7%符合预期，联储加息叠加鹰派点阵图推升抛售，美股三大指数重挫约3%",
-      "summary": "美国11月CPI同比3.7%、核心CPI同比2.9%，均符合市场预期，但未能缓解市场对2027年再加息的担忧。道指、标普500、纳指均下跌约3%，科技股领跌，纳指系2026年第五大单日跌幅；10年期美债收益率走高，美元指数走强。",
-      "why": "美股大跌直接冲击持仓估值；若2027年两次加息预期持续，各标的隐含波动率将抬高，sell put/covered call 滚动成本将上升，需审慎新建期权头寸。",
-      "source": "东方财富",
-      "verified": true,
-      "keywords": [
-        "CPI",
-        "美股",
-        "加息预期",
-        "通胀",
-        "宏观"
-      ],
-      "translated": false,
-      "url": "https://finance.eastmoney.com/a/202612103952706949.html",
-      "published_date": "2026-12-10",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "id": "d50b83645d3c2290",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "09:00",
-      "group": "个股",
-      "title": "Tesla Ends Talks to Combine With SpaceX, Unable to Agree Terms",
-      "summary": "Tesla ended merger discussions with SpaceX on Dec 7 after failing to agree on valuation and other terms. The collapse wiped out the premium markets had priced in on merger speculation. Meanwhile, Tesla's Cybercab began public rides in Miami on Dec 10, priced at $5/ride, marking its first expansion outside Texas.",
-      "why": "延续报道：SpaceX合并谈判破裂（12月7日），Cybercab Miami上线（12月10日）提供新叙事支撑，两者合计构成TSLA近期最重要的估值驱动因素。期权隐含波动率在此类反转事件后往往迅速压缩，是做空波动率的窗口。",
-      "source": "Bloomberg",
       "verified": false,
       "keywords": [
-        "特斯拉",
-        "Tesla",
-        "TSLA",
-        "SpaceX",
-        "合并",
-        "Cybercab"
+        "国务院常务会议",
+        "住房消费"
       ],
       "translated": false,
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms",
-      "published_date": "2026-12-07",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "主源 bloomberg.com 不可机检且未提供 cross_ref",
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "id": "02653f17093a8319",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "HK",
-        "A"
-      ],
-      "time": "00:00",
-      "group": "大盘头条",
-      "title": "China's Politburo vows to secure jobs, stabilise economy ahead of 21st party congress",
-      "summary": "China's Politburo held its December meeting ahead of the Central Economic Work Conference, vowing to prioritise employment, stabilise domestic demand, and maintain proactive fiscal and monetary policy support heading into 2027. The meeting set the tone for China's economic agenda ahead of a key Communist Party congress.",
-      "why": "政治局12月会议定调2027年：稳就业、扩内需、维持积极财政货币政策，是中央经济工作会议前的重要信号；对A股/港股消费板块及互联网龙头（阿里、美团）估值修复逻辑有正面支撑；延续报道：中央经济工作会议下周召开，政策信号持续发酵。",
-      "source": "SCMP",
-      "verified": false,
-      "keywords": [
-        "中国",
-        "政治局",
-        "宏观政策",
-        "内需",
-        "经济工作会议",
-        "A股",
-        "港股"
-      ],
-      "translated": false,
-      "url": "https://www.scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty",
-      "published_date": "2026-12-07",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "id": "f94fc7fd65e6ab3a",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "21:30",
-      "group": "大盘头条",
-      "title": "U.S. November CPI rose 3.7% year over year, core CPI 2.9%; MoM declined 0.1%",
-      "summary": "November 2026 U.S. CPI rose 3.7% year-over-year (prior: 3.5%), with a month-over-month decline of 0.1%. Core CPI (ex-food & energy) rose 2.9% YoY. The hotter-than-expected headline print and sticky core reading reinforced the Fed's hawkish stance, pushing Treasury yields higher.",
-      "why": "高于预期的CPI数据支持美联储鹰派立场，推高美债收益率，港股/美股科技与消费类标的面临估值压力。对卖put策略而言，高波动率环境需控制delta敞口。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "CPI",
-        "通胀",
-        "美国",
-        "美联储",
-        "利率"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "published_date": "2026-12-10",
+      "url": "https://www.cls.cn/detail/2566863",
+      "published_date": "2026-12-19",
       "still_developing": false,
       "cross_ref": "",
+      "id": "5b69f7907f1b48a4",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": false
+      "first_seen": "2026-12-20",
+      "is_new": true
     },
     {
       "id": "ed967d2fe8551115",
@@ -1116,255 +989,6 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-18",
-      "is_new": false
-    },
-    {
-      "id": "a09c5ce2e7819755",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "09:00",
-      "group": "个股",
-      "title": "小米 SU7 & YU7 双车 OTA 1.20 全量推送，城市领航辅助门槛降至100公里，新增 iPhone 数字钥匙",
-      "summary": "2026年12月12日，小米汽车正式推送OTA 1.20版本（适用于SU7及YU7），城市领航辅助功能所需累计安全里程门槛从300公里下调至100公里，同时新增iPhone数字钥匙支持。YU7 GT将于2027年1月1日起售价上调，12月31日前下定可享原价。",
-      "why": "OTA降低用户门槛有助于年末冲量；YU7 GT涨价通知制造购买窗口期，12月交付预期偏正面。若12月销量数据超预期，可关注1810.HK的 sell put 机会。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "小米",
-        "1810.HK",
-        "YU7",
-        "SU7",
-        "OTA",
-        "小米汽车",
-        "自动驾驶"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-12/doc-inkcvtyv5945153.shtml",
-      "published_date": "2026-12-12",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "id": "9ba4e36578b442f4",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "09:00",
-      "group": "个股",
-      "title": "Bringing the Gemini agent to businesses everywhere",
-      "summary": "Google globally launched its Gemini business agent on Dec 9, expanding to organizations of all sizes via Google Workspace. The agent can run multi-step tasks and now supports Anthropic's Claude and OpenAI models alongside Gemini. Google also introduced 'Minis' — specialized subagents employees can configure for recurring tasks without code. OpenAI model integration was planned for the following week.",
-      "why": "延续报道：Gemini智能体全球上线3天，OpenAI模型集成本周上线，功能持续扩展。Google在企业AI市场对Microsoft/Copilot发起正面挑战；平台化战略（同时支持Claude/OpenAI）值得关注。对GOOGL估值逻辑偏正面。",
-      "source": "Google Blog",
-      "verified": true,
-      "keywords": [
-        "谷歌",
-        "Google",
-        "Alphabet",
-        "GOOGL",
-        "Gemini",
-        "AI智能体",
-        "AI"
-      ],
-      "translated": false,
-      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
-      "published_date": "2026-12-09",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "id": "4f144fb7d13f3bb9",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "09:00",
-      "group": "个股",
-      "title": "Palantir AIPCon 12: Thinking Machines partnership, Inkling 2 models, sovereign AI expansion",
-      "summary": "At AIPCon 12 (Dec 10), Palantir announced a partnership with Thinking Machines Lab to offer no-code model fine-tuning within AIP, letting enterprises own their fine-tuned model weights. Inkling 2 Mini and Small are now available on Palantir Model Studio. The conference emphasized sovereign AI and new government contracts across the US Army, UK Ministry of Defence, and commercial enterprise customers.",
-      "why": "Palantir以主权AI和政府客户为护城河，Model Studio细化功能提升商业黏性。但PLTR估值已高，AIPCon发布实质意义需与市场预期对比。高估值下 sell put 时须留意Delta风险，优先等回调机会。",
-      "source": "Palantir Official",
-      "verified": true,
-      "keywords": [
-        "Palantir",
-        "PLTR",
-        "AIPCon",
-        "AI",
-        "主权AI",
-        "模型微调"
-      ],
-      "translated": false,
-      "url": "https://www.palantir.com/docs/foundry/announcements/2026-12",
-      "published_date": "2026-12-10",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "id": "0c0b104310337981",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "HK"
-      ],
-      "time": "09:00",
-      "group": "个股",
-      "title": "Hong Kong stock market update — Laopu Gold (06181) falls over 5% as spot gold tumbles",
-      "summary": "Laopu Gold (06181.HK) fell over 5% intraday on Dec 11 to around HK$257.6, tracking a sharp decline in spot gold prices after the Fed rate hike and hawkish dot-plot update. Citigroup maintained a Buy rating with a target price of HK$310, noting the sell-off may be a buying opportunity given Laopu's premium brand positioning in the Chinese luxury gold jewelry market.",
-      "why": "金价大跌是老铺黄金最直接的估值压力来源；花旗维持买入且目标310港元提供支撑叙事。若金价企稳，可关注6181.HK的 sell put 机会，行权价设于近期支撑位附近。",
-      "source": "Futu News",
-      "verified": false,
-      "keywords": [
-        "老铺黄金",
-        "Laopu Gold",
-        "6181.HK",
-        "黄金",
-        "金价"
-      ],
-      "translated": false,
-      "url": "https://news.futunn.com/en/post/1007113440/hong-kong-stock-market-update-laopu-gold-06181-falls-over",
-      "published_date": "2026-12-11",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "id": "b93eaea31b0f05ab",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "00:00",
-      "group": "个股",
-      "title": "小米集团-W(01810.HK)12月11日回购200万股，耗资约4819万港元",
-      "summary": "12月11日，小米集团以每股23.98至24.2港元回购200万股，耗资约4819.7万港元。",
-      "why": "小米汽车业务仍处扩张亏损期，管理层以真金白银回购传达估值底部信心信号；当前股价约24港元区间，回购操作对sell put策略行权价下移提供一定支撑，可关注低行权价put机会。",
-      "source": "富途牛牛",
-      "verified": false,
-      "keywords": [
-        "小米",
-        "Xiaomi",
-        "1810.HK",
-        "回购",
-        "SU7",
-        "YU7"
-      ],
-      "translated": false,
-      "url": "https://news.futunn.com/post/1007154264/xiaomi-group-w-01810-hk-repurchased-2-million-shares-on",
-      "published_date": "2026-12-11",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "id": "63d44585ae30bfef",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "16:00",
-      "group": "大盘头条",
-      "title": "恒生指数12月11日跌0.88%收22,227点，盘中触21,892年内最低",
-      "summary": "恒生指数12月11日收跌0.88%至22,227点，盘中低点21,892点为年内最低。科技、消费板块领跌，全球科技股遭遇抛售（受美国CPI数据及英伟达合规问题拖累）叠加美元走强，港股资金外流压力加剧。",
-      "why": "港股全年跌幅超12%，年内新低预示技术面破位风险；持仓的腾讯、阿里、美团、小米等大市值科技消费股均受压，卖put需谨慎止损位设置。",
-      "source": "21经济网",
-      "verified": true,
-      "keywords": [
-        "恒生指数",
-        "港股",
-        "年内新低",
-        "科技股",
-        "港股下跌"
-      ],
-      "translated": false,
-      "url": "https://www.21jingji.com/article/20261211/herald/074afaa0c4f1895e134cfb4581e7f4a0.html",
-      "published_date": "2026-12-11",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "id": "8c6a09812d5eb477",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "21:00",
-      "group": "大盘头条",
-      "title": "Gold drops ~3% after Fed rate hike and hawkish dot plot, intraday low near $3,710/oz",
-      "summary": "Gold spot fell approximately 3% on December 10, touching an intraday low near $3,710/oz, as the Fed's hawkish dot plot (fewer rate cuts projected for 2027) strengthened the U.S. dollar and lifted real yields. The selloff reversed some of gold's year-to-date gains.",
-      "why": "黄金大跌反映市场对更长时间高利率的重新定价，实际利率上升对无息资产不利。对持有黄金相关标的或以贵金属对冲的投资者，需重新评估期权保护策略。",
-      "source": "CNBC",
-      "verified": true,
-      "keywords": [
-        "黄金",
-        "Gold",
-        "美联储",
-        "实际利率",
-        "大宗商品"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/10/gold-platinum-metals-federal-reserve.html",
-      "published_date": "2026-12-10",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
-      "is_new": false
-    },
-    {
-      "id": "1bd709a839b4731d",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK",
-        "US"
-      ],
-      "time": "11:00",
-      "group": "个股",
-      "title": "阿里巴巴正式成立企业智能事业部，CEO吴泳铭全员信确立AI核心战略",
-      "summary": "阿里巴巴12月9日宣布成立企业智能事业部（Enterprise AI BU），由陈宇森担任负责人，向CEO吴泳铭直接汇报，丁宇、朋新宇等高管协同推进。此次重组将阿里云B端AI业务与钉钉整合，主攻大模型企业落地，吴泳铭在全员信中重申AI为第一优先战略。",
-      "why": "企业AI商业化是阿里估值重估的核心看点；独立BU设立强化执行优先级，有利于缩小与微软/Google企业AI市场份额差距；对持有9988.HK / BABA的投资者，可关注后续B端AI收入披露对估值的催化作用。延续报道：BU成立后市场反应及分析师评级调整仍在持续。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "阿里巴巴",
-        "AI",
-        "企业智能",
-        "吴泳铭",
-        "云计算",
-        "大模型"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/wm/2026-12-09/doc-inkcpiam2730553.shtml",
-      "published_date": "2026-12-09",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-12",
       "is_new": false
     },
     {
@@ -2420,6 +2044,34 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-18",
+      "is_new": false
+    },
+    {
+      "id": "b347381c77792889",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "18:00",
+      "group": "大盘头条",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day, easing December losses",
+      "summary": "美股三大指数连续第三个交易日上涨，缓解12月以来的跌幅；美光财报后芯片股盘中波动，科技权重股走强。",
+      "why": "延续本周科技股反弹行情，对美股科技/半导体持仓及sell put的波动率环境有参考意义；本轮无法打开原文核对具体点位与时间戳（网络限制），发布日期取自链接标识的12月18日，故标待核实且不写具体数字。",
+      "source": "Yahoo Finance",
+      "verified": false,
+      "keywords": [
+        "美股",
+        "纳指",
+        "美光"
+      ],
+      "translated": false,
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+      "published_date": "2026-12-18",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-19",
       "is_new": false
     },
     {
