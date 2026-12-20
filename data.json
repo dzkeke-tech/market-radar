@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-20 08:08 (北京时间)",
+  "updated_at": "2026-12-20 13:08 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,67 +9,12 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-20 08:08 (北京时间)",
-    "new_count": 2,
+    "at": "2026-12-20 13:08 (北京时间)",
+    "new_count": 0,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
-    {
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "08:08",
-      "group": "大盘头条",
-      "title": "The Fed 'dot plot' could change in 2027. Here's what's at stake",
-      "summary": "CNBC reports that the Federal Reserve is weighing changes to how its dot plot of interest-rate projections is used in 2027.",
-      "why": "美联储沟通方式与点阵图可能调整，影响利率预期的定价方式；对sell put的隐含波动率与行权价选择有参考意义。本轮无法打开原文，仅凭检索摘要与链接日期收录，故标待核实。",
-      "source": "CNBC",
-      "verified": false,
-      "keywords": [
-        "美联储",
-        "点阵图"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "published_date": "2026-12-18",
-      "still_developing": false,
-      "cross_ref": "",
-      "id": "21b5efdd529090ee",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-20",
-      "is_new": true
-    },
-    {
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "A",
-        "HK"
-      ],
-      "time": "08:08",
-      "group": "大盘头条",
-      "title": "国务院常务会议召开，住房消费政策“组合拳”持续发力",
-      "summary": "财联社12月19日电，当日《新闻联播》要闻提到国务院常务会议召开，并提及住房消费政策持续发力。",
-      "why": "稳增长与内需政策信号，利好A股/港股消费与地产链情绪；本轮无法打开原文，仅凭检索摘要收录，细节待核实。",
-      "source": "财联社",
-      "verified": false,
-      "keywords": [
-        "国务院常务会议",
-        "住房消费"
-      ],
-      "translated": false,
-      "url": "https://www.cls.cn/detail/2566863",
-      "published_date": "2026-12-19",
-      "still_developing": false,
-      "cross_ref": "",
-      "id": "5b69f7907f1b48a4",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-20",
-      "is_new": true
-    },
     {
       "id": "ed967d2fe8551115",
       "tier": 1,
@@ -2072,6 +2017,61 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-19",
+      "is_new": false
+    },
+    {
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "08:08",
+      "group": "大盘头条",
+      "title": "The Fed 'dot plot' could change in 2027. Here's what's at stake",
+      "summary": "CNBC reports that the Federal Reserve is weighing changes to how its dot plot of interest-rate projections is used in 2027.",
+      "why": "美联储沟通方式与点阵图可能调整，影响利率预期的定价方式；对sell put的隐含波动率与行权价选择有参考意义。本轮无法打开原文，仅凭检索摘要与链接日期收录，故标待核实。",
+      "source": "CNBC",
+      "verified": false,
+      "keywords": [
+        "美联储",
+        "点阵图"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "published_date": "2026-12-18",
+      "still_developing": false,
+      "cross_ref": "",
+      "id": "21b5efdd529090ee",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-20",
+      "is_new": false
+    },
+    {
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "A",
+        "HK"
+      ],
+      "time": "08:08",
+      "group": "大盘头条",
+      "title": "国务院常务会议召开，住房消费政策“组合拳”持续发力",
+      "summary": "财联社12月19日电，当日《新闻联播》要闻提到国务院常务会议召开，并提及住房消费政策持续发力。",
+      "why": "稳增长与内需政策信号，利好A股/港股消费与地产链情绪；本轮无法打开原文，仅凭检索摘要收录，细节待核实。",
+      "source": "财联社",
+      "verified": false,
+      "keywords": [
+        "国务院常务会议",
+        "住房消费"
+      ],
+      "translated": false,
+      "url": "https://www.cls.cn/detail/2566863",
+      "published_date": "2026-12-19",
+      "still_developing": false,
+      "cross_ref": "",
+      "id": "5b69f7907f1b48a4",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-20",
       "is_new": false
     },
     {
