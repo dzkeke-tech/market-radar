@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-21 18:08 (北京时间)",
+  "updated_at": "2026-12-22 08:09 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,204 +9,100 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-21 18:08 (北京时间)",
-    "new_count": 1,
+    "at": "2026-12-22 08:09 (北京时间)",
+    "new_count": 3,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
     {
-      "id": "2f24a95be487d5d0",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "A"
-      ],
-      "time": "15:30",
-      "group": "大盘头条",
-      "title": "A股收评：沪指涨0.12%、创业板指涨1.15%，全市场超4700股上涨，网络安全概念爆发",
-      "summary": "三大指数集体收涨，沪指涨0.12%报3624.26点，创业板指涨1.15%；网络安全、AI安全概念走强，贵金属、银行、半导体回落。",
-      "why": "A股情绪回暖但科创50下跌、半导体与黄金板块走弱，关注科技与黄金相关标的波动；当日重大头条偏少。注：原文页面本环境无法打开，数字取自搜索摘要，标待核实。",
-      "source": "21世纪经济报道",
-      "verified": false,
-      "keywords": [
-        "A股",
-        "沪指",
-        "创业板指"
-      ],
-      "translated": false,
-      "url": "https://www.21jingji.com/article/20261221/herald/a9171c55310ca997b339653d7ef469c7.html",
-      "published_date": "2026-12-21",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-21",
-      "is_new": true
-    },
-    {
-      "id": "9fdb4455353a2d9e",
       "tier": 1,
-      "lang": "zh",
+      "lang": "en",
       "markets": [
         "US",
-        "HK",
-        "A"
+        "HK"
       ],
-      "time": "08:00",
+      "time": "07:30",
       "group": "大盘头条",
-      "title": "G20迈阿密峰会今日开幕，特朗普预计与习近平会面，美越贸易协议将签署",
-      "summary": "二十国集团领导人峰会12月14日至15日在迈阿密特朗普国家多拉尔举行。特朗普预计与习近平共进晚餐，但分析人士预计不会达成重大中美协议。美越贸易协议预计在峰会期间签署；美中贸易休战将于2027年1月10日到期，外界期望升温但外交官坦言大协议无望。",
-      "why": "G20美中领导人会面为贸易关系提供观察窗口；贸易休战1月到期若无进展，将加大中概股和港股消费/科技持仓的不确定性，sell put仓位需关注潜在地缘风险。",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+      "summary": "美国参议院于12月20日以一致同意方式通过AI芯片出口管制相关法案，要求追踪芯片流向、限制盟友向中国出售更多芯片制造设备，法案交由众议院审议。",
+      "why": "直接影响英伟达、美光、SK海力士等AI芯片链及港股中概科技的政策风险；众议院表决结果将左右半导体持仓的短期波动，卖出期权需留意隐含波动率抬升。本轮可核验头条偏少。",
       "source": "CNBC",
       "verified": true,
       "keywords": [
-        "G20",
-        "贸易",
-        "美中",
-        "宏观",
-        "macro"
+        "英伟达",
+        "Nvidia",
+        "出口管制",
+        "芯片"
       ],
       "translated": false,
-      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-      "published_date": "2026-12-12",
-      "still_developing": true,
-      "cross_ref": "",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "published_date": "2026-12-20",
+      "still_developing": false,
+      "cross_ref": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+      "id": "4c2dbfcacf0b45b9",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false
+      "first_seen": "2026-12-22",
+      "is_new": true
     },
     {
-      "id": "a425c1c2bf9057b6",
       "tier": 1,
-      "lang": "zh",
+      "lang": "en",
       "markets": [
-        "US",
-        "HK",
-        "A"
+        "US"
       ],
-      "time": "08:00",
+      "time": "07:30",
       "group": "大盘头条",
-      "title": "美BIS扩大量子计算与先进芯片出口管制，12月15日起全球生效",
-      "summary": "美国商务部工业与安全局（BIS）宣布将大型液氦制冷系统、低温芯片EDA软件、芯片背面供电技术及量子谐振腔纳入全球出口许可证要求，12月15日起生效，逐案申请制。台湾、以色列、新加坡不在豁免国之列。措施同时被纳入2027财年《国防授权法案》磋商。",
-      "why": "新规将AI芯片供应链全栈（设计工具+先进封装+量子器件）纳入管控，英伟达、SK海力士、三星、美光等持仓及相关期权需评估许可证申请对交货周期和成本的影响；A股半导体国产替代主题短期受关注。",
-      "source": "21世纪经济报道",
-      "verified": true,
+      "title": "10-year Treasury yield retakes 5%. Why it's rising before the holidays",
+      "summary": "CNBC报道，圣诞假期周美债收益率走高，10年期美债收益率重回5%上方，市场关注本周公布的通胀数据与美联储政策路径。",
+      "why": "长端利率处于高位压制成长股估值，对科技与消费持仓的估值及卖出看跌期权的权利金、行权安全边际有直接影响。",
+      "source": "CNBC",
+      "verified": false,
       "keywords": [
-        "半导体",
-        "出口管制",
-        "BIS",
-        "量子计算",
-        "AI芯片",
-        "宏观"
+        "美债收益率",
+        "10年期",
+        "美联储"
       ],
       "translated": false,
-      "url": "https://21jingji.com/article/20261214/herald/6274d4aeea788ba350907898cab1b4ec.html",
-      "published_date": "2026-12-14",
+      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "published_date": "2026-12-21",
       "still_developing": false,
       "cross_ref": "",
+      "id": "61edfb8c4c283d3b",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false
+      "first_seen": "2026-12-22",
+      "is_new": true
     },
     {
-      "id": "1c5484b46d13500e",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
-        "HK",
-        "A",
-        "US"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "Trump says US will extend China trade truce ahead of G20 Xi meeting in Miami; summit opens today",
-      "summary": "Trump said on Dec 10 the US will extend its trade truce with China past the January 10 deadline, ahead of a planned bilateral meeting with Xi at the G20 Miami summit (Dec 14-15). Beijing confirmed Xi's attendance but declined to officially confirm the extension. An extended truce would keep China's rare earth export control suspension in place and preserve current tariff caps.",
-      "why": "延续报道：G20峰会今日（12/14）正式开幕，美中贸易休战延期将成峰会谈判核心焦点；若休战顺利续期，短期内降低中美贸易摩擦升级风险，对以中国内需消费/科技为主的港股（腾讯、阿里、美团等）及Temu出海标的（拼多多）有短期正面支撑；关税不确定性下降有助于港股情绪。",
-      "source": "SCMP",
-      "verified": true,
-      "keywords": [
-        "G20",
-        "美中贸易",
-        "关税",
-        "贸易休战",
-        "Trump",
-        "Xi",
-        "地缘"
-      ],
-      "translated": false,
-      "url": "https://www.scmp.com/news/us/economy-trade-business/article/3377639/trump-says-us-will-extend-china-trade-truce-ahead-g20-meeting-xi-miami",
-      "published_date": "2026-12-10",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false
-    },
-    {
-      "id": "ac11fe8bed9cedb9",
-      "tier": 1,
+      "tier": 2,
       "lang": "zh",
       "markets": [
-        "CN",
-        "HK"
-      ],
-      "time": "08:02",
-      "group": "大盘头条",
-      "title": "中央经济工作会议闭幕：明年扩内需居六大任务首位，续行适度宽松货币政策",
-      "summary": "2026年中央经济工作会议12月9-10日在北京举行，部署2027年经济工作。会议将扩大内需战略和就业优先战略摆在突出位置，提出灵活运用降准降息等工具保持流动性充裕，稳住股市楼市，宏观政策基调延续适度宽松取向。",
-      "why": "CEWC基调决定2027年货币/财政松紧方向，直接影响港股及A股估值与流动性预期；降准降息预期利好持仓中消费及科技股，sell-put策略期权隐波率需关注政策预期切换时机。注：当日（12月14日周一早盘）新增大盘重大头条偏少，主要事件集中于12月9-11日，本轮均以发酵中收录。",
-      "source": "第一财经",
-      "verified": true,
-      "keywords": [
-        "中央经济工作会议",
-        "CEWC",
-        "货币政策",
-        "扩大内需",
-        "降准降息"
-      ],
-      "translated": false,
-      "url": "https://www.yicai.com/news/102946608.html",
-      "published_date": "2026-12-10",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false,
-      "_schema_issues": [
-        "markets 含非法值 ['CN']（只允许 HK/US/A）"
-      ]
-    },
-    {
-      "id": "9017f55ab8c0a5ef",
-      "tier": 1,
-      "lang": "en",
-      "markets": [
         "HK",
         "US"
       ],
-      "time": "08:02",
+      "time": "07:30",
       "group": "大盘头条",
-      "title": "Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters",
-      "summary": "Hang Seng fell to a two-week low on Dec 11, tracking sharp US losses as AI infrastructure financing doubts (Nscale data-centre construction halt) collided with renewed rate-hike expectations. S&P 500 fell 2.9% on Dec 10, all 11 GICS sectors down more than 1.5%; Nvidia fell ~5.5%, Hang Seng closed at 22,227.",
-      "why": "AI融资疑虑叠加加息预期的双重压制是本周最大系统性风险；持仓的腾讯、美团等港股科技股及NVDA均承压，sell-put隐波率料短期抬升，有利于期权卖方；需关注AI基建叙事修复节点作为买入时机。",
-      "source": "SCMP",
-      "verified": true,
+      "title": "港股AI概念股大涨：Anthropic市值首破2万亿美元点燃情绪，深演智能一度涨超70%",
+      "summary": "受美股Anthropic市值首次突破2万亿美元带动，12月21日港股AI应用概念股集体拉升，深演智能盘中一度涨超70%，快手等科网股同步走强。",
+      "why": "AI应用情绪升温带动港股科网股估值修复（腾讯、阿里、快手等），但个股多为题材映射、与Anthropic并无股权关系，追高需谨慎。",
+      "source": "21世纪经济报道",
+      "verified": false,
       "keywords": [
-        "恒生指数",
-        "AI",
-        "科技股",
-        "港股",
-        "Nvidia",
-        "NVDA"
+        "AI应用",
+        "Anthropic",
+        "快手",
+        "腾讯",
+        "阿里巴巴"
       ],
       "translated": false,
-      "url": "https://scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters",
-      "published_date": "2026-12-11",
-      "still_developing": true,
+      "url": "https://www.21jingji.com/article/20261221/herald/103692900676cdfca11093979275e7c4.html",
+      "published_date": "2026-12-21",
+      "still_developing": false,
       "cross_ref": "",
+      "id": "b9993eac7f889ded",
       "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false
+      "first_seen": "2026-12-22",
+      "is_new": true
     },
     {
       "id": "d0ee258eca89954b",
@@ -865,286 +761,6 @@
       "cross_ref": "",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-18",
-      "is_new": false
-    },
-    {
-      "id": "c8de0b130b176fcb",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "HK",
-        "A"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "Asian shares mostly gain after Wall Street halts a global sell-off",
-      "summary": "Asian stocks rebounded Monday after the Fed's Dec 9 rate hike triggered a sharp global sell-off last week (S&P 500 fell 3.2% for the week). Hong Kong's Hang Seng gained broadly, Tokyo's Nikkei rose sharply as the BoJ's quarterly 'tankan' survey showed improved business sentiment, and Shanghai edged higher. Brent crude fell sharply as well, aiding airlines.",
-      "why": "港股/A股小幅反弹，但美联储鹰派加息引发的流动性收紧预期未消散；消费科技持仓估值压力仍存，sell put仓位关注隐含波动率是否随市场趋稳而回落。",
-      "source": "AP Business",
-      "verified": true,
-      "keywords": [
-        "恒生指数",
-        "A股",
-        "宏观",
-        "macro",
-        "Federal Reserve",
-        "market"
-      ],
-      "translated": false,
-      "url": "https://www.news4jax.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/",
-      "published_date": "2026-12-14",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false
-    },
-    {
-      "id": "2ba247e55bd3d97c",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "港交所咨询文件拟将创业板并入主板，新设18D章为中小企保留上市渠道",
-      "summary": "港交所12月11日发布咨询文件，建议将GEM创业板并入主板，同时在主板新增第18D章，为中小企设立低门槛上市路径。现有303家GEM公司若获批全部转入主板并保留原股份代号；第18D章企业不纳入恒生综合指数及港股通。咨询期至2027年2月12日。",
-      "why": "港股市场结构性改革，有望提升整体流动性；第18D章路径可能引入更多中小市值标的，对港股深度的长期格局有影响；短期内GEM中持有相关仓位须关注公司转板进程。",
-      "source": "21世纪经济报道",
-      "verified": true,
-      "keywords": [
-        "港股",
-        "港交所",
-        "创业板",
-        "GEM",
-        "上市改革"
-      ],
-      "translated": false,
-      "url": "https://m.21jingji.com/article/20261211/herald/1407708b344b3eefe9d6b4728b1a51c3.html",
-      "published_date": "2026-12-11",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false
-    },
-    {
-      "id": "df788bfb862b1d5e",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "A"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "A股深证成指、创业板指等指数样本股定期调整今日起正式实施",
-      "summary": "深证成指、创业板指、深证100、创业板50等指数今日（12月14日）正式实施样本股定期调整，创业板50调入国瓷材料、太辰光等5只个股。",
-      "why": "指数调整触发被动资金买卖调仓，新进创业板50成分股短期可能有资金流入效应，今日开盘值得跟踪关注是否影响A股相关仓位。",
-      "source": "21世纪经济报道",
-      "verified": true,
-      "keywords": [
-        "A股",
-        "创业板",
-        "指数",
-        "深证成指",
-        "样本股"
-      ],
-      "translated": false,
-      "url": "https://21jingji.com/article/20261214/herald/b0a05cd1f36d501bbcc7a777417c8833.html",
-      "published_date": "2026-12-14",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false
-    },
-    {
-      "id": "1b0056c1953b447f",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "HK"
-      ],
-      "time": "08:00",
-      "group": "个股",
-      "title": "Samsung pulls HBM4E mass production launch forward by three months",
-      "summary": "Samsung Electronics advanced its HBM4E mass production launch by three months, aiming to retake AI memory market leadership from SK Hynix. Samsung's HBM4 sales had already tripled in the period. Meanwhile SK Hynix leads with ~44% HBM market share and began full-scale HBM4 production in Q3, with HBM4 expected to surpass HBM3E in revenue share in Q4. HBM4E is projected to roughly triple bandwidth per stack over HBM3E.",
-      "why": "三星HBM4E提速对SK海力士（000660/CSOP两倍做多仓位）和美光（MU）均有影响：竞争加剧可能压缩SK海力士的高溢价窗口，但整体HBM需求结构仍强劲（产能预定至2029年）；sell put仓位关注存储板块波动率。来源为首尔经济日报（非白名单媒体），待核实。",
-      "source": "Seoul Economic Daily",
-      "verified": false,
-      "keywords": [
-        "SK海力士",
-        "三星",
-        "HBM4E",
-        "HBM",
-        "存储芯片",
-        "AI芯片"
-      ],
-      "translated": false,
-      "url": "https://en.sedaily.com/business/2026/12/14/samsung-pulls-hbm4e-launch-forward-by-three-months-to",
-      "published_date": "2026-12-14",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false
-    },
-    {
-      "id": "9fec95059a7dc7de",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "A"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "深交所指数今日大调整生效：深证成指、创业板指等多指数换仓，同日逾37亿元限售股解禁",
-      "summary": "12月14日起，深交所对深证成指、创业板指、深证100、创业板50等指数实施定期样本股调整，合计更换10只成分股，德明利、大族激光、光迅科技等调入。同日，11家公司共计约37.73亿元市值限售股正式解禁。",
-      "why": "指数换仓可能引发被动资金跟踪调仓，调入标的短期受到支撑；解禁股压力需关注对相关个股走势的潜在影响；对持有A股或跟踪A股指数ETF的仓位有参考价值。",
-      "source": "21世纪经济报道",
-      "verified": false,
-      "keywords": [
-        "深交所",
-        "指数调整",
-        "创业板",
-        "A股",
-        "限售解禁"
-      ],
-      "translated": false,
-      "url": "https://www.21jingji.com/article/20261213/herald/db7fa167e1ac22ceba5233dfa98863c6.html",
-      "published_date": "2026-12-13",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false
-    },
-    {
-      "id": "8f58468fc6578ace",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "US",
-        "HK"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "美股科技股上周五急速反弹，半导体领涨；纳斯达克综合指数较10月高点仍累跌逾16%",
-      "summary": "上周五（12月11日），美股技术股在前一日大幅下挫后出现强劲反弹，以半导体股为主要领涨力量。然而纳斯达克综合指数较10月历史高点仍累计下跌逾16%。资金同时大举涌入金融、能源、工业等「旧经济」板块，市场担忧AI基建放缓与美联储鹰派加息的双重压力。",
-      "why": "半导体板块急速回弹或为技术性修复而非基本面转向，纳指距高点仍有较大差距；对portfolio中半导体相关标的（英伟达、SK海力士、美光）的隐含波动率和sell-put策略执行时机影响显著，高波动率环境下期权溢价仍然丰厚。",
-      "source": "21世纪经济报道",
-      "verified": false,
-      "keywords": [
-        "科技股",
-        "半导体",
-        "纳斯达克",
-        "美股",
-        "AI",
-        "费城半导体"
-      ],
-      "translated": false,
-      "url": "https://www.21jingji.com/article/20261214/herald/2919010a1e2aa7c17da0d171a89ba2e3.html",
-      "published_date": "2026-12-14",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false
-    },
-    {
-      "id": "35a4e001fe7e1f84",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "US"
-      ],
-      "time": "08:00",
-      "group": "个股",
-      "title": "拼多多创始人黄峥向SEC提交Form 144，拟出售约380万股A类普通股，6年来首次主动变动持股",
-      "summary": "12月11日，黄峥关联持股主体Walnut Street Investment向SEC提交Form 144通知，拟通过花旗全球市场出售约95万份ADS（对应380万股A类普通股），按12月10日收盘价计算市值约8308.7万美元，约占其个人持股的0.27%。黄峥仍是拼多多第一大股东（持股约24.8%），这是其2020年卸任董事长后6年来首次申报主动减持。",
-      "why": "Form 144为减持意向通知（非实际成交），规模仅0.27%，市场影响有限；但大股东首次减持申报可能引发短期情绪压力，PDD今年已累跌约19%；对持有PDD仓位或拟sell-put者，需关注后续是否实际执行及执行节奏。",
-      "source": "新浪财经",
-      "verified": true,
-      "keywords": [
-        "拼多多",
-        "PDD",
-        "黄峥",
-        "减持",
-        "Form 144",
-        "创始人",
-        "大股东"
-      ],
-      "translated": false,
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcyuce4558598.shtml",
-      "published_date": "2026-12-13",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false
-    },
-    {
-      "id": "898eab1b2de8e7e0",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "HK"
-      ],
-      "time": "08:02",
-      "group": "大盘头条",
-      "title": "Hong Kong follows US Federal Reserve with second base rate increase of the year, to 4.5%",
-      "summary": "HKMA raised its Base Rate to 4.5% on Dec 10, following the Fed's 25bp hike. HSBC subsequently lifted its prime rate by 12.5bp to 5.125%, its first increase in three years effective Dec 11. This is the second HK rate hike in 2026.",
-      "why": "港元联系汇率机制下HKMA跟随美联储；HSBC三年来首次加最优惠利率直接推高HK按揭成本，压制本港楼市及消费信心；高利率环境对持仓港股消费板块（海底捞、蜜雪冰城等）折现率有负面影响，covered call到期时间价值料维持较高水平。",
-      "source": "SCMP",
-      "verified": true,
-      "keywords": [
-        "金管局",
-        "HKMA",
-        "加息",
-        "利率",
-        "港元",
-        "HSBC"
-      ],
-      "translated": false,
-      "url": "https://scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year",
-      "published_date": "2026-12-10",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
-      "is_new": false
-    },
-    {
-      "id": "0f74c148c5582692",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "HK",
-        "US"
-      ],
-      "time": "08:02",
-      "group": "个股",
-      "title": "Alibaba Sets Up Enterprise AI BU With 34-Year-Old DingTalk CEO as Lead",
-      "summary": "Alibaba formed a new Enterprise AI business unit on Dec 9-10, merging DingTalk, QwenWork, Qoder (AI coding tool), and Lingyang (data unit) under Token Hub. Chen Yusen, formerly DingTalk CEO, will lead the unit, consolidating enterprise software and AI-agent offerings against Microsoft and ByteDance.",
-      "why": "企业AI整合是阿里巴巴继云业务扭亏后第二条增长曲线的关键动作；DingTalk+QwenWork融合有望提升企业软件ARR并改善BABA/9988估值；目前BABA隐波仍处中高位，sell-put策略可留意企业AI叙事能否催化估值重估。延续报道：12月10日宣布，AI战略整合持续演进中。",
-      "source": "Yicai Global",
-      "verified": true,
-      "keywords": [
-        "阿里巴巴",
-        "BABA",
-        "9988.HK",
-        "企业AI",
-        "DingTalk",
-        "QwenWork"
-      ],
-      "translated": false,
-      "url": "https://www.yicaiglobal.com/news/alibaba-sets-up-enterprise-ai-bu-with-34-year-old-dingtalk-ceo-as-lead",
-      "published_date": "2026-12-10",
-      "still_developing": true,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-14",
       "is_new": false
     },
     {
@@ -1847,6 +1463,34 @@
       "id": "5b69f7907f1b48a4",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-20",
+      "is_new": false
+    },
+    {
+      "id": "2f24a95be487d5d0",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "A"
+      ],
+      "time": "15:30",
+      "group": "大盘头条",
+      "title": "A股收评：沪指涨0.12%、创业板指涨1.15%，全市场超4700股上涨，网络安全概念爆发",
+      "summary": "三大指数集体收涨，沪指涨0.12%报3624.26点，创业板指涨1.15%；网络安全、AI安全概念走强，贵金属、银行、半导体回落。",
+      "why": "A股情绪回暖但科创50下跌、半导体与黄金板块走弱，关注科技与黄金相关标的波动；当日重大头条偏少。注：原文页面本环境无法打开，数字取自搜索摘要，标待核实。",
+      "source": "21世纪经济报道",
+      "verified": false,
+      "keywords": [
+        "A股",
+        "沪指",
+        "创业板指"
+      ],
+      "translated": false,
+      "url": "https://www.21jingji.com/article/20261221/herald/a9171c55310ca997b339653d7ef469c7.html",
+      "published_date": "2026-12-21",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-21",
       "is_new": false
     },
     {
