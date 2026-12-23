@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-23 08:08 (北京时间)",
+  "updated_at": "2026-12-23 13:07 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,68 +9,12 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-23 08:08 (北京时间)",
-    "new_count": 2,
+    "at": "2026-12-23 13:07 (北京时间)",
+    "new_count": 0,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
-    {
-      "id": "6e9b2879fabec446",
-      "tier": 2,
-      "lang": "zh",
-      "markets": [
-        "HK"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "港股收盘：恒指微涨0.07%，恒生科技指数跌2.66%，AI硬件与应用软件股领跌",
-      "summary": "12月22日恒指收报22230.68点，涨0.07%；恒生科技指数收报3545.74点，跌2.66%；国企指数跌0.3%。成交额1698.75亿港元，南向资金净卖出14.08亿港元。光通信、PCB等AI硬件方向领跌，智谱跌超13%，内银与房地产服务板块活跃。",
-      "why": "科技指数大幅走弱而恒指持平，结构分化明显，持有科技类标的的sell put仓位需留意隐含波动率抬升；当日重大头条偏少，且本轮因网络限制未能打开原文逐字核对，仅依据多家媒体一致的检索结果。",
-      "source": "富途牛牛",
-      "verified": false,
-      "keywords": [
-        "恒生科技指数",
-        "港股收盘",
-        "智谱"
-      ],
-      "translated": false,
-      "url": "https://news.futunn.com/post/1008012843/hong-kong-stock-market-close-dec-22-hang-seng-index",
-      "published_date": "2026-12-22",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-23",
-      "is_new": true
-    },
-    {
-      "id": "7acb239ad75416f8",
-      "tier": 2,
-      "lang": "en",
-      "markets": [
-        "US"
-      ],
-      "time": "08:00",
-      "group": "大盘头条",
-      "title": "Wall Street ends mixed Dec 22: Nasdaq falls 1.1% as chip stocks slide after Congress passes China chip-curb bill",
-      "summary": "S&P 500 closed down about 0.4% at 7,318.07, its first loss in five days; Nasdaq fell 1.1% to 24,745.98; Dow slipped 18.60 points to 49,781.23. Chip stocks sold off after Congress approved a bill aimed at keeping the most advanced U.S. chips out of China.",
-      "why": "美国国会通过限制先进芯片流向中国的法案，利空英伟达、美光等半导体持仓并推高相关期权隐含波动率；CNBC摘要与正文对道指涨跌描述不一致，此处采用与AP一致的数字，且未能打开原文核对，故标待核实。",
-      "source": "CNBC",
-      "verified": false,
-      "keywords": [
-        "Nasdaq",
-        "chip stocks",
-        "export controls"
-      ],
-      "translated": false,
-      "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-      "published_date": "2026-12-22",
-      "still_developing": false,
-      "cross_ref": "",
-      "_url_check": "未能机检（URLError）",
-      "first_seen": "2026-12-23",
-      "is_new": true
-    },
     {
       "id": "201af831a46cb18e",
       "tier": 1,
@@ -941,6 +885,62 @@
       "id": "b9993eac7f889ded",
       "_url_check": "未能机检（URLError）",
       "first_seen": "2026-12-22",
+      "is_new": false
+    },
+    {
+      "id": "6e9b2879fabec446",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "港股收盘：恒指微涨0.07%，恒生科技指数跌2.66%，AI硬件与应用软件股领跌",
+      "summary": "12月22日恒指收报22230.68点，涨0.07%；恒生科技指数收报3545.74点，跌2.66%；国企指数跌0.3%。成交额1698.75亿港元，南向资金净卖出14.08亿港元。光通信、PCB等AI硬件方向领跌，智谱跌超13%，内银与房地产服务板块活跃。",
+      "why": "科技指数大幅走弱而恒指持平，结构分化明显，持有科技类标的的sell put仓位需留意隐含波动率抬升；当日重大头条偏少，且本轮因网络限制未能打开原文逐字核对，仅依据多家媒体一致的检索结果。",
+      "source": "富途牛牛",
+      "verified": false,
+      "keywords": [
+        "恒生科技指数",
+        "港股收盘",
+        "智谱"
+      ],
+      "translated": false,
+      "url": "https://news.futunn.com/post/1008012843/hong-kong-stock-market-close-dec-22-hang-seng-index",
+      "published_date": "2026-12-22",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-23",
+      "is_new": false
+    },
+    {
+      "id": "7acb239ad75416f8",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "08:00",
+      "group": "大盘头条",
+      "title": "Wall Street ends mixed Dec 22: Nasdaq falls 1.1% as chip stocks slide after Congress passes China chip-curb bill",
+      "summary": "S&P 500 closed down about 0.4% at 7,318.07, its first loss in five days; Nasdaq fell 1.1% to 24,745.98; Dow slipped 18.60 points to 49,781.23. Chip stocks sold off after Congress approved a bill aimed at keeping the most advanced U.S. chips out of China.",
+      "why": "美国国会通过限制先进芯片流向中国的法案，利空英伟达、美光等半导体持仓并推高相关期权隐含波动率；CNBC摘要与正文对道指涨跌描述不一致，此处采用与AP一致的数字，且未能打开原文核对，故标待核实。",
+      "source": "CNBC",
+      "verified": false,
+      "keywords": [
+        "Nasdaq",
+        "chip stocks",
+        "export controls"
+      ],
+      "translated": false,
+      "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+      "published_date": "2026-12-22",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-23",
       "is_new": false
     },
     {
