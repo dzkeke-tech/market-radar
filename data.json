@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-24 08:07 (北京时间)",
+  "updated_at": "2026-12-24 13:08 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,12 +9,70 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-24 08:07 (北京时间)",
-    "new_count": 0,
+    "at": "2026-12-24 13:08 (北京时间)",
+    "new_count": 2,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
+    {
+      "id": "311596f720c4ca04",
+      "tier": 1,
+      "lang": "zh",
+      "markets": [
+        "US",
+        "HK"
+      ],
+      "time": "13:08",
+      "group": "大盘头条",
+      "title": "美国众议院通过芯片出口管制法案，美股芯片股12月22日领跌",
+      "summary": "据新浪财经美股报道及多家媒体搜索摘要，美国国会通过加强AI芯片出口管制的法案，要求芯片追踪并限制对华销售，等待总统签署；芯片板块当日大幅走弱，结束此前连涨。",
+      "why": "当日重大头条偏少且本轮无法打开原文逐条核对数字，故仅作定性描述。对英伟达、美光、英特尔、SK海力士等持仓：芯片板块波动与隐含波动率可能抬升，sell put 需关注行权价安全垫；新信息：此前12月20日参议院通过，本条为众议院通过及市场反应。",
+      "source": "新浪财经",
+      "verified": false,
+      "keywords": [
+        "英伟达",
+        "美光",
+        "出口管制",
+        "英特尔"
+      ],
+      "translated": false,
+      "url": "https://finance.sina.cn/usstock/mggd/2026-12-22/detail-inkezqvq1779388.d.html",
+      "published_date": "2026-12-22",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-24",
+      "is_new": true
+    },
+    {
+      "id": "850b74dfc76e8c50",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "13:08",
+      "group": "大盘头条",
+      "title": "12月23日港股收盘：恒指涨1.63% 恒生科技指数涨1.32%",
+      "summary": "港股12月23日收盘，恒指涨1.63%，恒生科技指数涨1.32%；据搜索摘要，软件服务板块走强，腾讯、美团、网易涨幅居前，半导体与硬件设备板块下跌。",
+      "why": "当日重大头条偏少，且未能打开原文，细节仅据搜索摘要，标存疑。腾讯、美团走强而芯片股走弱，港股内部风格分化，利于互联网类 sell put 持仓。",
+      "source": "东方财富网",
+      "verified": false,
+      "keywords": [
+        "腾讯",
+        "美团",
+        "恒生科技"
+      ],
+      "translated": false,
+      "url": "https://finance.eastmoney.com/a/202612233962305913.html",
+      "published_date": "2026-12-23",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-24",
+      "is_new": true
+    },
     {
       "id": "cceb57bee261625b",
       "tier": 1,
