@@ -1,6 +1,6 @@
 {
   "is_sample": false,
-  "updated_at": "2026-12-31 08:07 (北京时间)",
+  "updated_at": "2026-12-31 13:08 (北京时间)",
   "next_runs": [
     "08:00",
     "13:00",
@@ -9,12 +9,69 @@
   "watchlist": [],
   "positions": [],
   "last_run": {
-    "at": "2026-12-31 08:07 (北京时间)",
-    "new_count": 0,
+    "at": "2026-12-31 13:08 (北京时间)",
+    "new_count": 2,
     "degraded": 0,
     "input_missing": false
   },
   "items": [
+    {
+      "id": "d079ad7d12b93fed",
+      "tier": 2,
+      "lang": "en",
+      "markets": [
+        "US"
+      ],
+      "time": "13:08",
+      "group": "大盘头条",
+      "title": "How major US stock indexes fared Wednesday 12/30/2026",
+      "summary": "AP收盘报道：标普500跌61.96点（0.8%）至7,331.44，道指跌493.43点（1%）至49,962.51，纳指跌206.51点（0.8%）至24,729.82，罗素2000跌1.5%。科技股领跌。",
+      "why": "美股年末三大指数同步走弱、科技领跌，关系到持有的美股科技/存储标的的sell put行权价安全边际与隐含波动率；本轮未能打开原文页面（环境网络限制），数字仅来自搜索摘要，故标存疑。当日重大头条偏少。",
+      "source": "AP (U.S. News)",
+      "verified": false,
+      "keywords": [
+        "美股",
+        "标普500",
+        "纳指",
+        "科技股"
+      ],
+      "translated": false,
+      "url": "https://www.usnews.com/news/business/articles/2026-12-30/how-major-us-stock-indexes-fared-wednesday-12-30-2026",
+      "published_date": "2026-12-30",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-31",
+      "is_new": true
+    },
+    {
+      "id": "e71f86079ba39322",
+      "tier": 2,
+      "lang": "zh",
+      "markets": [
+        "HK"
+      ],
+      "time": "13:08",
+      "group": "大盘头条",
+      "title": "12月30日港股收盘：恒指涨1.01% 比亚迪股份领涨成分股",
+      "summary": "恒指收涨227.72点（1.01%）报22723.81点，恒生科技指数涨0.37%；汽车、内银领涨，大模型概念股MINIMAX、智谱大幅回落。当日为年内最后一个全日交易日，12月31日为半日市。",
+      "why": "港股年内最后全日市恒指回升但科技指数涨幅有限、大模型概念股分化，影响腾讯、阿里、美团等持仓的情绪与期权定价；本轮未能打开原文页面，数字仅来自搜索摘要与多家转载一致，故标存疑。当日重大头条偏少。",
+      "source": "天天基金网（东方财富）",
+      "verified": false,
+      "keywords": [
+        "恒指",
+        "恒生科技",
+        "港股收盘"
+      ],
+      "translated": false,
+      "url": "https://fund.eastmoney.com/a/202612303967995459.html",
+      "published_date": "2026-12-30",
+      "still_developing": false,
+      "cross_ref": "",
+      "_url_check": "未能机检（URLError）",
+      "first_seen": "2026-12-31",
+      "is_new": true
+    },
     {
       "id": "311596f720c4ca04",
       "tier": 1,
